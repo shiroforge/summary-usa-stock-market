@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "date": "2026-12-02",
- "generated_at": "2026-12-02T22:00:59.030227Z",
+ "generated_at": "2026-12-02T22:42:23.665341Z",
  "sources": [
   "yfinance",
   "S&P500構成銘柄のウエイト: SPDR S&P 500 ETF の保有比率（2026-11-30時点）",
@@ -286,13 +286,13 @@
    "name": "S&P500先物",
    "ticker": "ES=F",
    "category": "futures_vol",
-   "close": 7405.5,
-   "change": -9.75,
-   "change_pct": -0.13,
+   "close": 7405.0,
+   "change": -10.25,
+   "change_pct": -0.14,
    "change_5d_pct": 2.6,
    "change_20d_pct": -2.52,
-   "change_5d": 188.0,
-   "change_20d": -191.25,
+   "change_5d": 187.5,
+   "change_20d": -191.75,
    "spark": [
     7720.5,
     7383.0,
@@ -313,7 +313,7 @@
     7308.25,
     7351.0,
     7415.25,
-    7405.5
+    7405.0
    ],
    "as_of": "2026-12-02",
    "is_proxy": false,
@@ -324,13 +324,13 @@
    "name": "NASDAQ100先物",
    "ticker": "NQ=F",
    "category": "futures_vol",
-   "close": 27366.5,
-   "change": -196.75,
-   "change_pct": -0.71,
-   "change_5d_pct": 4.15,
-   "change_20d_pct": -3.32,
-   "change_5d": 1090.75,
-   "change_20d": -939.25,
+   "close": 27377.0,
+   "change": -186.25,
+   "change_pct": -0.68,
+   "change_5d_pct": 4.19,
+   "change_20d_pct": -3.28,
+   "change_5d": 1101.25,
+   "change_20d": -928.75,
    "spark": [
     28566.75,
     26752.0,
@@ -351,7 +351,7 @@
     26765.0,
     27100.5,
     27563.25,
-    27366.5
+    27377.0
    ],
    "as_of": "2026-12-02",
    "is_proxy": false,
@@ -362,13 +362,13 @@
    "name": "ドル円",
    "ticker": "USDJPY=X",
    "category": "fx",
-   "close": 160.8,
-   "change": 1.185,
-   "change_pct": 0.74,
-   "change_5d_pct": 0.96,
-   "change_20d_pct": 1.47,
-   "change_5d": 1.534,
-   "change_20d": 2.327,
+   "close": 160.76,
+   "change": 1.145,
+   "change_pct": 0.72,
+   "change_5d_pct": 0.94,
+   "change_20d_pct": 1.44,
+   "change_5d": 1.494,
+   "change_20d": 2.287,
    "spark": [
     158.357,
     157.498,
@@ -389,7 +389,7 @@
     159.281,
     159.561,
     159.611,
-    160.796
+    160.756
    ],
    "as_of": "2026-12-02",
    "is_proxy": false,
@@ -400,13 +400,13 @@
    "name": "ユーロドル",
    "ticker": "EURUSD=X",
    "category": "fx",
-   "close": 1.084,
-   "change": -0.0043,
-   "change_pct": -0.39,
-   "change_5d_pct": -1.11,
-   "change_20d_pct": -3.28,
-   "change_5d": -0.0122,
-   "change_20d": -0.0367,
+   "close": 1.0845,
+   "change": -0.0038,
+   "change_pct": -0.35,
+   "change_5d_pct": -1.07,
+   "change_20d_pct": -3.23,
+   "change_5d": -0.0117,
+   "change_20d": -0.0362,
    "spark": [
     1.1235,
     1.1228,
@@ -427,7 +427,7 @@
     1.0972,
     1.0933,
     1.0883,
-    1.084
+    1.0845
    ],
    "as_of": "2026-12-02",
    "is_proxy": false,
@@ -438,13 +438,13 @@
    "name": "ドル指数",
    "ticker": "DX-Y.NYB",
    "category": "fx",
-   "close": 104.84,
-   "change": 0.124,
-   "change_pct": 0.12,
-   "change_5d_pct": 1.0,
-   "change_20d_pct": 2.92,
-   "change_5d": 1.034,
-   "change_20d": 2.974,
+   "close": 104.83,
+   "change": 0.108,
+   "change_pct": 0.1,
+   "change_5d_pct": 0.98,
+   "change_20d_pct": 2.9,
+   "change_5d": 1.018,
+   "change_20d": 2.958,
    "spark": [
     101.51,
     101.55,
@@ -465,7 +465,7 @@
     104.01,
     104.39,
     104.72,
-    104.844
+    104.828
    ],
    "as_of": "2026-12-02",
    "is_proxy": false,
@@ -894,13 +894,13 @@
    "name": "WTI原油",
    "ticker": "CL=F",
    "category": "commodity",
-   "close": 87.5,
-   "change": 1.09,
-   "change_pct": 1.26,
-   "change_5d_pct": 6.64,
-   "change_20d_pct": -8.94,
-   "change_5d": 5.45,
-   "change_20d": -8.59,
+   "close": 87.44,
+   "change": 1.03,
+   "change_pct": 1.19,
+   "change_5d_pct": 6.57,
+   "change_20d_pct": -9.0,
+   "change_5d": 5.39,
+   "change_20d": -8.65,
    "spark": [
     88.12,
     90.52,
@@ -921,7 +921,7 @@
     83.08,
     82.4,
     86.41,
-    87.5
+    87.44
    ],
    "as_of": "2026-12-02",
    "is_proxy": false,
@@ -932,13 +932,13 @@
    "name": "金",
    "ticker": "GC=F",
    "category": "commodity",
-   "close": 3687.2,
-   "change": 59.5,
-   "change_pct": 1.64,
-   "change_5d_pct": 3.52,
-   "change_20d_pct": -6.43,
-   "change_5d": 125.3,
-   "change_20d": -253.2,
+   "close": 3686.1,
+   "change": 58.4001,
+   "change_pct": 1.61,
+   "change_5d_pct": 3.49,
+   "change_20d_pct": -6.45,
+   "change_5d": 124.2002,
+   "change_20d": -254.2998,
    "spark": [
     4073.0,
     4113.5,
@@ -959,7 +959,7 @@
     3639.6001,
     3665.8,
     3627.7,
-    3687.2
+    3686.1001
    ],
    "as_of": "2026-12-02",
    "is_proxy": false,
@@ -1008,13 +1008,13 @@
    "name": "天然ガス",
    "ticker": "NG=F",
    "category": "commodity",
-   "close": 3.517,
-   "change": 0.032,
-   "change_pct": 0.92,
-   "change_5d_pct": 5.84,
-   "change_20d_pct": 21.49,
-   "change_5d": 0.194,
-   "change_20d": 0.622,
+   "close": 3.512,
+   "change": 0.027,
+   "change_pct": 0.77,
+   "change_5d_pct": 5.69,
+   "change_20d_pct": 21.31,
+   "change_5d": 0.189,
+   "change_20d": 0.617,
    "spark": [
     2.959,
     2.947,
@@ -1035,7 +1035,7 @@
     3.491,
     3.383,
     3.485,
-    3.517
+    3.512
    ],
    "as_of": "2026-12-02",
    "is_proxy": false,
@@ -1046,13 +1046,13 @@
    "name": "ビットコイン",
    "ticker": "BTC-USD",
    "category": "commodity",
-   "close": 59153.7,
-   "change": -467.8828,
-   "change_pct": -0.78,
-   "change_5d_pct": -1.19,
-   "change_20d_pct": -17.09,
-   "change_5d": -712.6719,
-   "change_20d": -12189.2695,
+   "close": 59146.48,
+   "change": -475.1016,
+   "change_pct": -0.8,
+   "change_5d_pct": -1.2,
+   "change_20d_pct": -17.1,
+   "change_5d": -719.8906,
+   "change_20d": -12196.4883,
    "spark": [
     68249.2734,
     64128.0508,
@@ -1073,7 +1073,7 @@
     59959.4844,
     59535.6602,
     59621.582,
-    59153.6992
+    59146.4805
    ],
    "as_of": "2026-12-02",
    "is_proxy": false,
@@ -5505,7 +5505,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 5
+   "news_count": 8
   },
   {
    "key": "travel",
@@ -6235,7 +6235,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   },
   {
    "key": "ai_infra",
@@ -6723,7 +6723,7 @@
      ]
     }
    ],
-   "news_count": 4
+   "news_count": 3
   },
   {
    "key": "optical",
@@ -7078,7 +7078,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 15
+   "news_count": 18
   },
   {
    "key": "ev_autonomy",
@@ -7351,7 +7351,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "memory",
@@ -8023,20 +8023,29 @@
    ]
   },
   {
-   "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQjVCREhXWW9BT3A2RkVJYnlfLVptSVRMZjVFQlF5a1dVTGp2Vnh4SG81VGN3bGdmVFhWdEc2TDh6djVoOUM4ZFRVMDBscEtidExpT1BNSzJFVGtWQmxDYUFINy1JQl9sVGxLTnUtV2UtcDg4V0Y5S1daSlZWSGp2dUltZzNRR0xBd0M2bEhTdmx0em1YcUVHTFprY1FnaFR0S0tQVl9PS2V1dDd4ZWsyUHpwR01iYnhmcXZNZFBSdm9ObEU1NEJIWGlkQWtaTEZLRTF3UGxzWE80SkVZay1sUmFlMTc2Xzl3Y0NfWHhNOA?oc=5",
-   "source": "Investor's Business Daily",
-   "published_at": "2026-12-02T21:35:00Z",
-   "tags": [
-    "semiconductor",
-    "software"
-   ]
-  },
-  {
    "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
    "source": "Reuters",
    "published_at": "2026-12-02T21:18:49Z",
+   "tags": [
+    "semiconductor",
+    "megabanks"
+   ]
+  },
+  {
+   "title": "Stock Market Today, Dec. 2: Dow Jumps More Than 300 Points as Tech Stocks Slide. Is Wall Street Rotating Away From AI?",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcHB4Sm5rdGRJYU9iRWY0Z01GOTd0dmptckNtTXpxUERQVDFTeVh4ai1ZV3hYLUw4eXZVcHpJZlVQTG04V2FKeUhrRURqZEQ2MVdjUG94Qi01OHNMRm90bkhIXzJQZDNNZnVCRGlZOF82dmVQWFpwUC1hM2oxVmZJNkhRNGVxRkFKNDBTV194b0FaRzBBVDh6R1M2enJBR3VvS3MyQllPQURWTVo5SHJldmN6SDdObUVnbmlPRnUwSjQ4M3V3dDhPMl9RU1V4WXZHOVQ0WGV0YUJFSXNOaG02V0sxdjZ3dnI5WnlxbTVoSHlOMnFmcFpxUkM0Vi1PUVlCQ1ZweA?oc=5",
+   "source": "The Motley Fool",
+   "published_at": "2026-12-02T22:03:09Z",
+   "tags": [
+    "megabanks"
+   ]
+  },
+  {
+   "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQ1lnVDFGQko5RjlXU0h4SzZnZnNLb3N3dHhuS0xvcm42ZVA1ZWI2dC10c1dJelhZZ183Tmd1eC1YVkVQVWNnelZTVS10ajl3eVJhLVdmNmtyYTFyXzhibzNCSDVqb0JYY3dBTGFsQUlhcU9ScEVTUGdOSExtV1dkcEhDSEhHS3NhelVsbUZtbG9BcXNyQUYwMDgzeGZLUl9WVnloMjVGSlFLUU9aV09LbVlqQmVkc3RCQnMzRm5EVlZjY3p6WV80VEdtWTdid3kwOEM2eC1JYnJHUkhZODJjMVVodFA3cThpMlNsZWtuUHF3RUt1VEFhRW5UNHFjSHg4T3NqZFFfZ09CYW8?oc=5",
+   "source": "Bozeman Daily Chronicle",
+   "published_at": "2026-12-02T21:49:00Z",
    "tags": [
     "semiconductor",
     "megabanks"
@@ -8072,10 +8081,39 @@
    ]
   },
   {
+   "title": "メタプラネット、ナスダックで「Superplanet」を上場、スーパーリーグへの2,100ビットコイン投資を完了",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOME9JUTNRang5ekEzT3h5X2RWQjQ1Und6M3Rhc3p1RER4bFZoTnU4MkEzNE95NTgzZGwyWkFYTW1QbU1TeXVXUTJ3TzhkeXpubVZvV0Jtak9fc1hLcDl4dlZjNWRIVk1zWUQ1ZWsyalIySTBxVV9nNlhTSDBiS2lmanlDWHFSRWx3WUo1UFZ6LTdfQnp1cGxxSWdHY2hpdGp1WnFTb3lwODFWa0hMMEFsdkdMTVBrVXRoUGFBLVgweGVFenA1Y2c?oc=5",
+   "source": "Moomoo",
+   "published_at": "2026-12-02T13:00:02Z",
+   "tags": [
+    "crypto",
+    "ipo"
+   ]
+  },
+  {
+   "title": "This Will Be Nvidia's Stock Price in 2030, According to a Wall Street Analyst (Hint: It May Shock You)",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbnpzVnVmM1ZFUi1RdHVEOE5ZbjhBTkhJZGxIb2ExUS12TUdqOEppamwwdEViNGdxXzNrQWt4RFBQc1R4d1hhR0l0R29SVlR5RW14ODhoanJYcUNQNWF5cXpYVGY1b1k3ZUxIZTQwY3UyUWwxZGJnaUNVNDk1cWN6MmNISFQxcUtvNEpab3BGZ05DQU1YZTNsSEFIYWxJWlNCREgzdFY0RHBocFhtcURWRHFteEtjZW8?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-02T10:32:00Z",
+   "tags": [
+    "semiconductor",
+    "megabanks"
+   ]
+  },
+  {
    "title": "【先読み東京市場】NYダウ続伸し111ドル高、AI・半導体に買い ナスダック続伸",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10ZUhyaEFnZmp1ZWVWTVFlVWIxQzJBMWpHcjJWVWFzUktFcWJIdHJGVGk3VTF5cnF2NTFXbHBGTWhhUTlYWUs4X2gxODRqUGRQbGZtVQ?oc=5",
    "source": "日経CNBC online",
    "published_at": "2026-12-01T23:39:02Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "【米国株式】ＮＹダウ７日続伸、ＡＩ・半導体株は反落――セールスフォース増収増益、ＡＩ関連株の選別進む - https://kabu-ir.com/",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uM0ZkR2JaVXd3ZWJSd1ZHX0c3TEVfQi1DdlFiV1BtWVdTeWd2RjJsUlBEVE9obnFOb282N05CdDNqbXN0djNkRkZsQlZfQmZ1VkxYbg?oc=5",
+   "source": "Google News 米国株",
+   "published_at": "2026-12-02T22:27:49Z",
    "tags": [
     "semiconductor"
    ]
@@ -8099,39 +8137,10 @@
    ]
   },
   {
-   "title": "ASML vs. Intel: Which Semiconductor Stock Is a Better Buy for 2027?",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRTZoLTl0R1ZRZ2E1WXJvRXQ0MmRSdjRfZ3ZVR0l2UUZyUkMtcWFlM2RQRlZkdkVtV0pDNWFNcm8wVHRvWmNhTEt5amNOVFQtVm1nV29lbDNGdFVJM2Mxd0NiRWE5ZVB6OENtQWV3LTR3Rmh0NlpYUjBYanREV0x6NXdSMV9NbWs0VEFnTVBFWUd2aXFJTVhQTHI3dGdxYnRPeElsaE1Bc1E4dVF3M2duRXJNTjZ2enJX?oc=5",
-   "source": "The Motley Fool",
-   "published_at": "2026-12-02T21:00:02Z",
-   "tags": [
-    "semiconductor",
-    "semi_equipment"
-   ]
-  },
-  {
-   "title": "Investors Watch For Tesla, SpaceX Merger",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-02/investors-watch-for-tesla-spacex-merger-video",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-02T20:47:20Z",
-   "tags": [
-    "space",
-    "ev_autonomy"
-   ]
-  },
-  {
-   "title": "Metaplanet Expands Into U.S. With Nasdaq-Listed Bitcoin Treasury Superplanet",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUm9oa2FtQjNCNGlZeHJzcVRCYVE2Y1ZOcENodjZDeEl0NzVWZl9GNVIzVndkWUdCbHVCMTY0VXI3RVo1RTJOLUZ4UjllUVZveC1GcFhJeEFPelNCSmpIMnhJNDUtUE9fQ2g2QWtLcVJZLUFEa1ROM2lWWHQ5RzAxV2twQmpQZGdiT0xkNVJra25ZQ0N2ZlhkOVlLZzBodTFl?oc=5",
-   "source": "Yahoo Finance",
-   "published_at": "2026-12-02T20:14:00Z",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
    "title": "Anthropic IPO: 3 ETFs That Could Soon Include ANT Stock",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOEdGbC1Nd1FlejRpd2RfYXdtcHd0NHJEVDlTRmk2MFI0al84TEZMbHFsQzB3R01RUnhpbFh1Wkg3TWROR0k4am0tZ09vcVE0UFNsSDBWM21VTFctT0NWd2psbjJPYVdvZ083eGhneFNlNm43eDIzWHpJM09iTDFhc1NTV19BejJrZGxyeUZXc1Mwd3FhUFVv?oc=5",
-   "source": "The Motley Fool",
-   "published_at": "2026-12-02T19:17:11Z",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN19KT0NaczJ3LWdsb2paV3dsMTA0cEtfc0d4SFNvc0ZDMjEtXzZPNVdpbkN5T21PYUk3eVpBWVVfaVhOTk1WTzRKRlpqaEZxUEktcTdSeXg5QUItd01sSVNQUGxmOUkwUGI0NDl1VVdKRXhtaDhJVURWekV2M2RhZmxxaGc5THFK?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-02T19:37:00Z",
    "tags": [
     "ai_software",
     "ipo"
@@ -8147,6 +8156,16 @@
    ]
   },
   {
+   "title": "Not Nvidia. Not Apple. This Is My Top \"Magnificent Seven\" Stock for 2027.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYWdudGdWM3RFQmtReEhGaGVOeVFYRVdWZS1XZmFodlphem9KUlN4OXFoQkRjMERKUFdqWVZfX0hQUHBYTEFrd2Zuem9kZ1lYTWU0LUQxdEpFM0kxY3ZhVXZNbUdtT1lOekZGTDNUenFhVW9FcXptOFBTUGZyZ05kS2FnNnM2M2tET3JqQVIzVkl0UQ?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-02T18:20:00Z",
+   "tags": [
+    "mag7",
+    "semiconductor"
+   ]
+  },
+  {
    "title": "Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRjZUMGZNejFjci11dlMzQk94Nm1TMkJldGJNR203MmtPZmlCaTdCclNIT1dWLVlncGNjeUpqYlA4M3JXZTdzZHpNWTMwWEJsZnQ2OVlvRUpzRHNvd21YQUVKeHpKY2FQODN4b3d5Yy04aGdqOUhhRXQ1eFdCRjVNYjVVWWE4X3ZwNk5GNzZEeEowaTU0SEpWRTBuRQ?oc=5",
    "source": "Nasdaq",
@@ -8157,10 +8176,28 @@
    ]
   },
   {
+   "title": "Rocket to join S&P 500 index, and its stock price jumps",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVjkwajZJYnhGMG4tWnVYWXNQQXJUcG83YkxNbDEzM051SjJkazFpeENVSmI1RlcwOE9ia2UwN3V5Ni1tT2pFS1dUaFRJanFiT0JFTnJYNEhJXzEzemZLZjY5WFRFQk95SVl4MVp6QVBCckFuSXZqZUhrZThFb3dDZ1B6dmtCRTN3?oc=5",
+   "source": "Crain's Cleveland",
+   "published_at": "2026-12-02T17:11:00Z",
+   "tags": [
+    "space"
+   ]
+  },
+  {
    "title": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbnZERnoyYThpWmFlYTRBS09yelpNNUc1S04wZE90TjlQVnY4SDFRUXFES1JScFNyaUk4NXl6YnBMWllEbzVvT1B5MjFGRTB5cnhCLTE3UFZOckVaaDFUNEI0cGFUWDItYnJkMXdLU0lNWFQ5MzhmWmp5RE1uQ2ZjVkNXeUthQ29Nd3RkNzN4VGRfYnZ5SUk2NGIyU25ockpaNU9wcUo5Z0wxRFBXaEpseDlaOXRJYkRYMjF5dXlJa2pNalFIMTl0OFhqczg0elhRTlhWWmI5LTRnUQ?oc=5",
    "source": "Yahoo Finance",
    "published_at": "2026-12-02T15:52:58Z",
+   "tags": [
+    "space"
+   ]
+  },
+  {
+   "title": "Rocket Companies to Join S&P 500: Can It Fuel Stock Recovery?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUVNHbEhhZzV1T2l5b2ZwR3ZVMmVXeFpLcXVuSlVvMzluV0lSTDdoQ2tLbWczeklSMzV5TXJfdGtWck1zQXZzY2NVb3Q4V1Q5R04zb1l0VDZqSS16UjFGSGp4UzFVeThfRGxyVFV6RDBwMjMtUE96QTFOMFhPRTEzOUxWVWo1RHpudVFvQ21hQlRMUG1QY3Bz?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-12-02T15:41:00Z",
    "tags": [
     "space"
    ]
@@ -8183,13 +8220,6 @@
    "tags": []
   },
   {
-   "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails ‘Most Significant Bipartisan",
-   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeThyZzJiV1k3U2UweG5fZElzY0JDNkVxc2gtbU50bHBkdHFUZUd2azZ4ZnJObW9XdURsWnZQMF81azdfVVVxWlR1cnRiU3J5ODM0d2FlSnNmMDlTaWdmV09VVmx4aU1CaWJsczFXcDlRX3A2MFd1eE4wSWhOdTBWbUpzV0hPMUFLNC12NUoyR1N5aFpSVThra2VNUkNFSERMVW9GdzMyQ2xTSFNpQnRwQ05xSEFQX005dU9GMWxJbGVNaFpFc0NtZmhmTlpBbk1McjVMYy1MU3g4cXMyc2g0U0d5b2w0YmdJMG5VMkVEb2VTWVJRY2hQQXRtX0g4QnkzYzVIamdqWTg2d1lqcldaRjJWWThaejBGM3JqcEFmVV9pMjB2YnFCSEtUZVJXajh4bjl3amV3UmJjdWVk?oc=5",
-   "source": "Benzinga",
-   "published_at": "2026-12-02T13:32:00Z",
-   "tags": []
-  },
-  {
    "title": "S&P 500 Muted as Nvidia’s Huang Triggers Rotation Out of Tech",
    "url": "https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss",
    "source": "Bloomberg Markets",
@@ -8206,6 +8236,34 @@
    "tags": [
     "ai_software",
     "ipo"
+   ]
+  },
+  {
+   "title": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeWRFRjljVkZfcGwzWUN0cExKRlo0OEk4S1lubUk0WU9FX1c5NVVPR2NHZGwyelNybkdUVmNnMHp0Y0xsMzE4UURxUXFzemJKd2VpZ2Jyd1hWcF9BRGJDOHFNeDNBbG1XY2xpN011ZllzbDZ4SE41bnRZNDBsS3JXenlxYlo1NW9taXhhUV81T2pZS2JVZVJvTlI4Q2RwZWRtWTR4UzNBb0JTVTBFMVRWN3loa2JXdHM4YVpj?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-02T07:07:00Z",
+   "tags": [
+    "space",
+    "ev_autonomy"
+   ]
+  },
+  {
+   "title": "Rocket CompaniesがS&P 500指数に採用、12月4日寄り付き前に発効",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pblBDQmcyZGQ0TVFkZ3d1bkZDbDM2ZkRJcU9vVGhFa1pTbHNSbm96OU9qM2FWUTJyZVhJRzhNRlptbFE5bWZRZlJNSmZubGwxQWdqelR6d3NKUlVRWjJVMWd2WXdEM0l2b05fS1U3bWF3bVlB?oc=5",
+   "source": "BigGo ファイナンス",
+   "published_at": "2026-12-02T00:26:00Z",
+   "tags": [
+    "space"
+   ]
+  },
+  {
+   "title": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-02T22:03:46Z",
+   "tags": [
+    "semiconductor"
    ]
   },
   {
@@ -8244,9 +8302,9 @@
   },
   {
    "title": "2 S&P 500 Stocks That Doubled in 2026 and Could Do It Again Next Year",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlJ5cHgwWG8teTFQdFFiMzBPaVN6cjgtSnBsMTctZ2V5cnpMc0VhOVVhZG12WWxyQWpWbE9Lc19UWW5fM0wyVjNlbVBYTGVyUFpKb2xuQ3VsS3hZZi1fYVZPQjYyOUt6M25CZm04dmJhNDRlQ2tFWG9aMG12RzRkbk9JOURsbThhbldPd000ZkEteG9nR2dhbnpjUUlxem44aV9mY3ZtczJZVUN1T213ZThHNWVzX2M?oc=5",
-   "source": "The Motley Fool",
-   "published_at": "2026-12-02T20:30:02Z",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYzJRVUJodXRYTS1PdFdzc2NGVU52dWEycU94OTJqWktVbTBqQUU0M1VDM3dDRGh0dTJINTI2aE9pNks4dUtkbjRJNkhDbmJiQ2JLZFd5N1RaaWl5VmEyeEprZFBoSE1wTmRNZFNsblpZS0VrY0lZVm1vVVRjdE1TVTFxNmRfdkNRMUpvb2N4aS0?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-12-02T20:50:02Z",
    "tags": []
   },
   {
@@ -8259,21 +8317,21 @@
    ]
   },
   {
+   "title": "Down 66%, Is Rocket Lab Stock a Buy for 2027?",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tbXB4cGc3UTlPbDZEeDFGTUctUkJjbmYyN0FoWExMWjQ2SE9WSkYxTk5CeG9ZVUJnc1VBb3dyODQyaDZsTkFhUVhRWVlLTWpjTDhlbUs1U2VnbFpOblNUZXBMaFRSa3BqaXFSWW5GMFhKXzA?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-02T20:01:00Z",
+   "tags": [
+    "space"
+   ]
+  },
+  {
    "title": "エヌビディア、米上院議員が会計処理を問題視＝米国株個別(株探ニュース)",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOENTU0hkOGJDOXVGd1ZWV0hKUzFRWUpTbFBhM2lJRmNSeGcwRF9iVVA1cHBJbEI2Z2FHUXJadVZIM2xWMzFVTDBpUTI5RFMzcE1reDlIeFhXTC11NmZrcVRHN0ctMEJ0LU1NOVNQZnBybXQwN0dZOHJNdEpxbmNjel9PbE52MXc?oc=5",
    "source": "Yahoo!ファイナンス",
    "published_at": "2026-12-02T19:44:44Z",
    "tags": [
     "semiconductor"
-   ]
-  },
-  {
-   "title": "Down 66%, Is Rocket Lab Stock a Buy for 2027?",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2JvTnQ4MnZ0SkFTUHNxdDdLejBYVGlFUm5JTnZRZzFxSWhLSFJiNDVDUzRxYXhWV2NTb0p0Vl9aVHozLUpFUE42LVdEVmV4SGRIZ0xuTXAyYnJEYWdpS1QwQk1lWGZ0TUo3RVl5N2lCSHg4eFg0TU5SSUlBT1NvRkd2dXYxVVdOQkdzUGlR?oc=5",
-   "source": "The Motley Fool",
-   "published_at": "2026-12-02T19:41:32Z",
-   "tags": [
-    "space"
    ]
   },
   {
@@ -8286,20 +8344,22 @@
    ]
   },
   {
-   "title": "Why Sandisk Stock Is Down Today",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLUJpdHhtRE1qYWY5Sy1vT3lGNE93VEY0d1g0aFg2SEJMZzVZZ0NnZkJvNTd6cG9sUGx5ZS1xZUJ4bFk5MGhkc1BKbkdlYTFuYUZ0WmZpbk9ZSV9XeGg1a0NqY0l4dUU3QTctYXFYQmpHQjF4ZlVzejZDMnljdU1PMnBKcWJHWEVOYVBObVdieDVXZWFoQ3hiRw?oc=5",
-   "source": "Yahoo Finance",
-   "published_at": "2026-12-02T18:02:02Z",
+   "title": "Stocks Pressured by Weakness in Chipmakers and AI Stocks",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQemM3b2RPSXNtdXdya2QwRDhFSkF3ZmxhTEg5NC03bzMtWVNGU3BPYlZGTkRyRFNJXzZOQ2NqUHZFeFlobF9JZC10ZE00ZjBUdHRfQ2NRcGNIQ3FtN0ZZdTF0N0swVTMybUpNbUhUNjltZFRPbDhLY2pNY2t0cTFoNlNSa21NbkVUc0E?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-02T18:29:00Z",
    "tags": [
-    "memory"
+    "semiconductor"
    ]
   },
   {
-   "title": "Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMl96VUE1Y21vOUxGWU5XT0JicnJYUXY4WjFDYTRUM2QwVWxzcnhncVNTSkowUTFqNVNRdkFTUjA1MkF0V2JGWXRNWjdlY3JQSlQ3dlBSekoySG9qSnk1Uk12M0UzbF9SaXpjcGY0MUh6MlVLNzBLdDYtQndrNExrNTM1aGVzMUFCZEdZeVNIVGd5cDg?oc=5",
-   "source": "Yahoo Finance",
-   "published_at": "2026-12-02T17:40:28Z",
-   "tags": []
+   "title": "Why Sandisk Stock Is Down Today",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBySXVNQV83MnJUNFF6a3hMVFRwYXZoNG94REY2VFg4VkU1WGRmdWk1bDhRNng0QlBqWGh5MU15akFxWXJnZ0RNaVIyM1BDU3JtRFVNOVd2S01fSmQ1eTliYUNadEdEOHI2Qk1RZw?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-02T18:02:00Z",
+   "tags": [
+    "memory"
+   ]
   },
   {
    "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
@@ -8311,65 +8371,13 @@
    ]
   },
   {
-   "title": "Why Nvidia Stock Is Down Today",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LTVBiR1JfUjlMSnQ1Rk9vLTRYOU1aSjRQVEswM3A0RHhETm90UWh0SWV5dm5UcjlSWDZWMVFfNFRvY2lPNWFpeHVUYTV1U3E4bms0S2xPR2tDeFZmUFIxSWNtS290cWVPQ05xR0FR?oc=5",
+   "title": "Stocks Mixed as Investors Rotate Out of Chipmakers and AI Stocks",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGpHS1Q1ZGFqT05oU19OMFVqZjlremZzZ3psV0QyMm5FR0duYi02U2pXQzFPRkxoS1U4eEdPYzlaUVZUUDVUTG9fTGRxOFJMVTU1QzJOUE1FVGt5b1ZQMUZVNFBXMHRBcWxaalZlT002WkJOTmFLZVVJT3o3LUZRWFJicTV2SFBNaVVOdlAyQ3hrODQx?oc=5",
    "source": "Nasdaq",
-   "published_at": "2026-12-02T17:37:00Z",
+   "published_at": "2026-12-02T17:38:00Z",
    "tags": [
     "semiconductor"
    ]
-  },
-  {
-   "title": "米ロケット・カンパニーズ株が急伸、S&P500採用接近で指数ファンドが16億ドル買いとの見方",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81ekx1Z3Q4eFdLaXJpWG1ycG9IU1FFVWNKUmdVQUJTWUdJcGFsOW1Ec2gtV3NScG1CeTBmNUIwZjdVcDdmOTNIMEZsQ1N4c3NKQjNNVnZCOG1SV2FPa0xCcnNFdEtTOEY2dmpNTm82dm5XbTJT?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-02T17:05:00Z",
-   "tags": [
-    "space"
-   ]
-  },
-  {
-   "title": "メタプラネット、2,100BTCの拠出取引を完了 スーパープラネットが「SUPA」としてナスダック上場へ",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzMzJPcHJYZFJfNW5FLVVqNTRNVHBjQ2NSLVZ0Y3JRdlFfbG8yLUhKR0FhT1B1ZjBXdlplang1M3lTSDJaaFZPd3JHY183RHJKMnJERVYyLWNJS1h2NXJSOGhhaU4yNW1tcktyVVhwUE9iY2NR?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-02T17:05:00Z",
-   "tags": [
-    "ipo"
-   ]
-  },
-  {
-   "title": "ナスダック100が下落、半導体株の上げ一服－ディフェンシブ株に買い",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdWlCWm9raWRsNFFFSHF3QUZFSWdEeXlpR3VQOHVoVWV3aGFqWUlnYllQSGNva1VTYnBBQlpITHlNa2tGWVpyMFlqUXFhaXp5ckNSQk8wUFZ6S0pqbTNMakQyS3JCT19DZXBnRXJOcENxRmYwQ2s2aXRPbnV3VUliTHBuamppbnNZZkZ0c0JR?oc=5",
-   "source": "Bloomberg.com",
-   "published_at": "2026-12-02T16:11:22Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "ロケットが上昇 Ｓ＆Ｐ５００の算出銘柄に採用＝米国株個別(株探ニュース)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOFlGblVQenRyeUdHUWo2MG1EdHdXSnRBZDJPQzhvRzJNckZVSTFvR0pzOTVpTkh6STdoVXVyc0pZLXFveGRUeGp1ZTZjeGRRa2RRTXFhYWJzYUdkcVlPN2Z3bm1JRHc5WVFQMGRKVWphLW5IMVpmWFpDaURMUjhqbHJmN1lPemc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-02T15:50:01Z",
-   "tags": [
-    "space"
-   ]
-  },
-  {
-   "title": "ロケットが上昇 Ｓ＆Ｐ５００の算出銘柄に採用＝米国株個別",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SaTBZekE5VkJRdXM0aGl2S2VjN1paTmNTNHZmMjEzTzlrdUpLOVdXM0Y0VDNPWkcyRE4xeHRTMzRvZDJ4QXg4LTA5OGZtT2h3c1E?oc=5",
-   "source": "株探",
-   "published_at": "2026-12-02T15:50:00Z",
-   "tags": [
-    "space"
-   ]
-  },
-  {
-   "title": "ダウ平均は７日続伸の一方、ナスダックは下落 ＡＩ関連株の買戻し一服＝米国株序盤",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RMTNXakptM2trUEFKdUd4dXBmdFhjLThaVFFsLWJ6RkJvak1JWGhYTmhzcVlldTdjb1k3WmF3NmdnelowQUNMME9NWGtaLS1OTnc?oc=5",
-   "source": "株探",
-   "published_at": "2026-12-02T15:36:00Z",
-   "tags": []
   }
  ],
  "disclosures_session": [
@@ -8900,10 +8908,29 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": -10.3,
+   "move_pct": -10.08,
    "move_basis": "ah",
-   "ah_price": 172.55,
-   "ah_time": "2026-12-02T17:00:00-05:00"
+   "ah_price": 172.98,
+   "ah_time": "2026-12-02T17:40:00-05:00"
+  },
+  {
+   "code": "VTR",
+   "name": "Ventas",
+   "time": "2026-12-02T17:20:26-05:00",
+   "title": "8.01 Other Events",
+   "url": "https://www.sec.gov/Archives/edgar/data/740260/000110465926133884/0001104659-26-133884-index.htm",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "tags": [
+    "その他の重要事項"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": "ah",
+   "ah_price": null,
+   "ah_time": null
   },
   {
    "code": "IRM",
@@ -8939,10 +8966,10 @@
     "重要な契約"
    ],
    "tone": "neutral",
-   "move_pct": null,
+   "move_pct": 0.16,
    "move_basis": "ah",
-   "ah_price": null,
-   "ah_time": null
+   "ah_price": 31.35,
+   "ah_time": "2026-12-02T16:30:00-05:00"
   },
   {
    "code": "CHRW",
@@ -8955,6 +8982,27 @@
     "9.01"
    ],
    "tags": [
+    "その他の重要事項"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": "ah",
+   "ah_price": null,
+   "ah_time": null
+  },
+  {
+   "code": "LFTO",
+   "name": "Liftoff Mobile",
+   "time": "2026-12-02T17:13:30-05:00",
+   "title": "1.01 Entry into a Material Definitive Agreement; 8.01 Other Events",
+   "url": "https://www.sec.gov/Archives/edgar/data/1850351/000119312526485448/0001193125-26-485448-index.htm",
+   "items": [
+    "1.01",
+    "8.01",
+    "9.01"
+   ],
+   "tags": [
+    "重要な契約",
     "その他の重要事項"
    ],
    "tone": "neutral",
@@ -8998,10 +9046,10 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": -19.51,
+   "move_pct": -17.68,
    "move_basis": "ah",
-   "ah_price": 8.83,
-   "ah_time": "2026-12-02T17:00:00-05:00"
+   "ah_price": 9.03,
+   "ah_time": "2026-12-02T17:40:00-05:00"
   },
   {
    "code": "SNOW",
@@ -9019,10 +9067,10 @@
     "Reg FD開示"
    ],
    "tone": "neutral",
-   "move_pct": 8.37,
+   "move_pct": 7.16,
    "move_basis": "ah",
-   "ah_price": 323.75,
-   "ah_time": "2026-12-02T17:00:00-05:00"
+   "ah_price": 320.14,
+   "ah_time": "2026-12-02T17:40:00-05:00"
   },
   {
    "code": "SNOW",
@@ -9038,15 +9086,15 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": 8.37,
+   "move_pct": 7.16,
    "move_basis": "ah",
-   "ah_price": 323.75,
-   "ah_time": "2026-12-02T17:00:00-05:00"
+   "ah_price": 320.14,
+   "ah_time": "2026-12-02T17:40:00-05:00"
   }
  ],
  "disclosure_counts": {
   "session": 26,
-  "after": 8,
+  "after": 10,
   "edgar": 1,
   "ah_unavailable": 0
  },
