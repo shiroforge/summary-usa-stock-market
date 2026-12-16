@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "date": "2026-12-15",
- "generated_at": "2026-12-15T22:01:01.689227Z",
+ "generated_at": "2026-12-16T12:21:31.796624Z",
  "sources": [
   "yfinance",
   "S&P500構成銘柄のウエイト: SPDR S&P 500 ETF の保有比率（2026-12-14時点）",
@@ -286,13 +286,13 @@
    "name": "S&P500先物",
    "ticker": "ES=F",
    "category": "futures_vol",
-   "close": 6966.25,
-   "change": -25.5,
-   "change_pct": -0.36,
-   "change_5d_pct": -4.07,
-   "change_20d_pct": -6.36,
-   "change_5d": -295.25,
-   "change_20d": -472.75,
+   "close": 6899.0,
+   "change": -92.75,
+   "change_pct": -1.33,
+   "change_5d_pct": -4.99,
+   "change_20d_pct": -7.26,
+   "change_5d": -362.5,
+   "change_20d": -540.0,
    "spark": [
     7359.0,
     7340.5,
@@ -313,7 +313,7 @@
     7053.0,
     7068.75,
     6991.75,
-    6966.25
+    6899.0
    ],
    "as_of": "2026-12-15",
    "is_proxy": false,
@@ -324,13 +324,13 @@
    "name": "NASDAQ100先物",
    "ticker": "NQ=F",
    "category": "futures_vol",
-   "close": 26066.75,
-   "change": 79.5,
-   "change_pct": 0.31,
-   "change_5d_pct": -2.42,
-   "change_20d_pct": -4.46,
-   "change_5d": -646.25,
-   "change_20d": -1217.5,
+   "close": 25748.5,
+   "change": -238.75,
+   "change_pct": -0.92,
+   "change_5d_pct": -3.61,
+   "change_20d_pct": -5.63,
+   "change_5d": -964.5,
+   "change_20d": -1535.75,
    "spark": [
     27075.5,
     27186.75,
@@ -351,7 +351,7 @@
     26015.0,
     26322.5,
     25987.25,
-    26066.75
+    25748.5
    ],
    "as_of": "2026-12-15",
    "is_proxy": false,
@@ -362,13 +362,13 @@
    "name": "ドル円",
    "ticker": "USDJPY=X",
    "category": "fx",
-   "close": 161.79,
-   "change": 0.385,
-   "change_pct": 0.24,
-   "change_5d_pct": 0.91,
-   "change_20d_pct": 1.42,
-   "change_5d": 1.463,
-   "change_20d": 2.272,
+   "close": 161.76,
+   "change": 0.352,
+   "change_pct": 0.22,
+   "change_5d_pct": 0.89,
+   "change_20d_pct": 1.4,
+   "change_5d": 1.43,
+   "change_20d": 2.239,
    "spark": [
     159.504,
     159.381,
@@ -389,7 +389,7 @@
     161.094,
     161.56,
     161.41,
-    161.795
+    161.762
    ],
    "as_of": "2026-12-15",
    "is_proxy": false,
@@ -400,13 +400,13 @@
    "name": "ユーロドル",
    "ticker": "EURUSD=X",
    "category": "fx",
-   "close": 1.0769,
-   "change": -0.0016,
-   "change_pct": -0.15,
-   "change_5d_pct": -0.94,
-   "change_20d_pct": -2.08,
-   "change_5d": -0.0103,
-   "change_20d": -0.0229,
+   "close": 1.0743,
+   "change": -0.0042,
+   "change_pct": -0.39,
+   "change_5d_pct": -1.18,
+   "change_20d_pct": -2.32,
+   "change_5d": -0.0128,
+   "change_20d": -0.0255,
    "spark": [
     1.0993,
     1.0972,
@@ -427,7 +427,7 @@
     1.0892,
     1.0762,
     1.0785,
-    1.0769
+    1.0743
    ],
    "as_of": "2026-12-15",
    "is_proxy": false,
@@ -894,13 +894,13 @@
    "name": "WTI原油",
    "ticker": "CL=F",
    "category": "commodity",
-   "close": 76.1,
-   "change": -1.42,
-   "change_pct": -1.83,
-   "change_5d_pct": -7.52,
-   "change_20d_pct": -11.22,
-   "change_5d": -6.19,
-   "change_20d": -9.62,
+   "close": 76.08,
+   "change": -1.44,
+   "change_pct": -1.86,
+   "change_5d_pct": -7.55,
+   "change_20d_pct": -11.25,
+   "change_5d": -6.21,
+   "change_20d": -9.64,
    "spark": [
     86.01,
     83.26,
@@ -921,7 +921,7 @@
     81.91,
     77.2,
     77.52,
-    76.1
+    76.08
    ],
    "as_of": "2026-12-15",
    "is_proxy": false,
@@ -932,13 +932,13 @@
    "name": "金",
    "ticker": "GC=F",
    "category": "commodity",
-   "close": 3727.4,
-   "change": 37.7998,
-   "change_pct": 1.02,
-   "change_5d_pct": -1.84,
-   "change_20d_pct": -3.26,
-   "change_5d": -69.7002,
-   "change_20d": -125.6001,
+   "close": 3738.1,
+   "change": 48.5,
+   "change_pct": 1.31,
+   "change_5d_pct": -1.55,
+   "change_20d_pct": -2.98,
+   "change_5d": -59.0,
+   "change_20d": -114.8999,
    "spark": [
     3864.2,
     3741.8999,
@@ -959,7 +959,7 @@
     3745.8,
     3743.7,
     3689.6001,
-    3727.3999
+    3738.1001
    ],
    "as_of": "2026-12-15",
    "is_proxy": false,
@@ -970,13 +970,13 @@
    "name": "銅",
    "ticker": "HG=F",
    "category": "commodity",
-   "close": 5.3145,
-   "change": 0.0795,
-   "change_pct": 1.52,
-   "change_5d_pct": -3.42,
-   "change_20d_pct": -11.39,
-   "change_5d": -0.188,
-   "change_20d": -0.683,
+   "close": 5.2435,
+   "change": 0.0085,
+   "change_pct": 0.16,
+   "change_5d_pct": -4.71,
+   "change_20d_pct": -12.57,
+   "change_5d": -0.259,
+   "change_20d": -0.754,
    "spark": [
     5.976,
     5.6595,
@@ -997,7 +997,7 @@
     5.475,
     5.389,
     5.235,
-    5.3145
+    5.2435
    ],
    "as_of": "2026-12-15",
    "is_proxy": false,
@@ -1008,13 +1008,13 @@
    "name": "天然ガス",
    "ticker": "NG=F",
    "category": "commodity",
-   "close": 3.872,
-   "change": -0.067,
-   "change_pct": -1.7,
-   "change_5d_pct": 7.35,
-   "change_20d_pct": 24.02,
-   "change_5d": 0.265,
-   "change_20d": 0.75,
+   "close": 3.852,
+   "change": -0.087,
+   "change_pct": -2.21,
+   "change_5d_pct": 6.79,
+   "change_20d_pct": 23.38,
+   "change_5d": 0.245,
+   "change_20d": 0.73,
    "spark": [
     3.208,
     3.372,
@@ -1035,7 +1035,7 @@
     3.974,
     3.971,
     3.939,
-    3.872
+    3.852
    ],
    "as_of": "2026-12-15",
    "is_proxy": false,
@@ -1046,13 +1046,13 @@
    "name": "ビットコイン",
    "ticker": "BTC-USD",
    "category": "commodity",
-   "close": 45086.66,
-   "change": -609.9805,
-   "change_pct": -1.33,
-   "change_5d_pct": -3.82,
-   "change_20d_pct": -25.33,
-   "change_5d": -1789.9688,
-   "change_20d": -15291.5391,
+   "close": 44234.39,
+   "change": -1462.2461,
+   "change_pct": -3.2,
+   "change_5d_pct": -5.64,
+   "change_20d_pct": -26.74,
+   "change_5d": -2642.2344,
+   "change_20d": -16143.8047,
    "spark": [
     60494.7109,
     59866.3711,
@@ -1073,7 +1073,7 @@
     47602.0625,
     47585.7734,
     45696.6406,
-    45086.6602
+    44234.3945
    ],
    "as_of": "2026-12-15",
    "is_proxy": false,
@@ -2124,7 +2124,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 0
   },
   {
    "key": "quantum",
@@ -2409,7 +2409,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "software",
@@ -2595,7 +2595,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 4
+   "news_count": 2
   },
   {
    "key": "optical",
@@ -3086,7 +3086,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 8
+   "news_count": 9
   },
   {
    "key": "dc_power",
@@ -3223,7 +3223,7 @@
      "close": 411.92,
      "change_pct": -2.79,
      "turnover": 147000000.0,
-     "volume": 356033.0,
+     "volume": 355830.0,
      "volume_ratio": 0.69,
      "disclosures": []
     },
@@ -4365,7 +4365,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 4
   },
   {
    "key": "semi_equipment",
@@ -4518,7 +4518,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "clean_energy",
@@ -4758,7 +4758,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 4
+   "news_count": 3
   },
   {
    "key": "internet_media",
@@ -5096,7 +5096,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "mag7",
@@ -5270,7 +5270,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 6
+   "news_count": 8
   },
   {
    "key": "crypto",
@@ -5565,7 +5565,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "space",
@@ -5696,7 +5696,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 1
   },
   {
    "key": "china_adr",
@@ -5827,7 +5827,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 4
   },
   {
    "key": "big_pharma",
@@ -6120,7 +6120,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 3
+   "news_count": 0
   },
   {
    "key": "robotics",
@@ -6502,7 +6502,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 3
+   "news_count": 1
   },
   {
    "key": "travel",
@@ -6633,7 +6633,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "oil_gas",
@@ -6925,7 +6925,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "ev_autonomy",
@@ -7088,7 +7088,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "homebuilders",
@@ -7833,13 +7833,13 @@
  },
  "news": [
   {
-   "title": "JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGZ4X1VYTDdYVUhmbGlHeDE3SkpmeER2X3BEYU5TTVk3WkJYWF8xYm13MlB3NVA2VHUtekUtWV9SbnNFZzN2QVc5WU9YYV9vUXliTDYxUU55Wl9LWUs2UmJpX2FyY01fSjFONlJmZzZLaENJRWFXand0cGN1TmxhbE9fVHZoM2Rnd2daQUxDNlYtM3dKczczSzJXR0lzZw?oc=5",
-   "source": "Yahoo Finance",
-   "published_at": "2026-12-15T19:13:29Z",
+   "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Backs Jensen Huang Amid China Chip Probe — H",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZFlYYUIxbzh1RHhWQVdDaEZ3Wk40eXBzY2RBdDYzNGFMN2c5UGtmb1hmbWFXU1pXa0N6SUtxQ3dRbDJ3TnpydmhXS2stbDlweE1vWS14VW1DMEZacG5LdmpUNjNuT2lJak5JMDctOXlWN0tHcXJBUWZ1X09OT3Vwb3ZqcUdFbkRQMFJBVFZwMk9GQ21HbkpKcUx5T3o0ekRmRWVYa09tQ2k5bUhnU2VSNmY3ZUJFaFpBbHdleFB5YkN4ZExPRlBoNGtuaWF4YXFjd3U2RFZEUkJJcFIxcTJVLTJFOTYtazlzMUlVR1lCelRrdUZyQkN3ZUNiMThyb2VpTGV0dWxpbzJOdw?oc=5",
+   "source": "Benzinga",
+   "published_at": "2026-12-16T10:00:12Z",
    "tags": [
-    "megabanks",
-    "retail"
+    "semiconductor",
+    "china_adr"
    ]
   },
   {
@@ -7861,64 +7861,104 @@
    ]
   },
   {
-   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-   "source": "CNBC Top News",
-   "published_at": "2026-12-15T18:28:58Z",
-   "tags": [
-    "ai_software",
-    "cyber_security",
-    "defense"
-   ]
-  },
-  {
-   "title": "Zacks Investment Ideas feature highlights: SpaceX, Nvidia, Anthropic, Nebius and CoreWeave",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRTBvNk1OalRXRVJvRkgtb0NZNl9XX0wwU1VkcFN3UVBZcmxETEotUmNreVoxU1ZSWG9MYmx3ZHVabEh0c0hMU0xsUVpXU3pGRDkweTJhcEozOW9SU3dSYTBITWtWYnUzLWw1WUNsYl9Db09odHpuanFpTjQ5c0FqaWhPNG1yWklNSDRlVFIwRzg2LWhLSENFSkV2ck1NQmZPM3FyNmk1VXFSLU5mdi1mV2NfWlNEWXZKa2c?oc=5",
+   "title": "If Wall Street Is Right, SpaceX Stock Will Be Worth This Much in 2027",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2ZjNVNjdFU0enNzVEVDcmdCai1hd3RxNmdUNGFhR2dpbzZUbHpETDMwMDdhV1MwS2pEZjNJaDMyS2FFU0tweFZTRDlHdndIVzBWX002aS1jdHAtUXoxMHg2S0JaSDJpNXk3ZGVMV2htSzl3ZjJ6eEhWT1JiT01BS0xQeFB4Zm5tVUZHQktvS2hGVmc?oc=5",
    "source": "Nasdaq",
-   "published_at": "2026-12-15T17:40:00Z",
-   "tags": [
-    "semiconductor",
-    "ai_software",
-    "space"
-   ]
-  },
-  {
-   "title": "JPMorgan Slashes 2027 S&P 500 Target to 7,700 on AI Risks",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-15T16:18:47Z",
-   "tags": [
-    "megabanks",
-    "retail"
-   ]
-  },
-  {
-   "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Mulls Sending American Crude to",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMUZmeUgzcFNFZ2xjZjBGQWdiTERRVEEtMEpiSnl2b3BwY3dFOURNaTdPR1RTZDB2N3dZTE5CU1R5MFBUNVFvU2llRXExbUFEVTBxV2E5djI0R3JIeEVWZjFVY19Ma29LbndkVXdLT1Y2LUZKUmFnTjVqYUJJWVVmTmhvODZrcTh6R0JuZzRRNnNvMlNQb1NzSk91TXgwZ3dHSktucktSOEZqR2hDWkt1ZUQzc0ZpcmpveDJTQk8xVmgtY2g2OUloRGt6a3JBUnN0NU8tWnBsZERDcEJTN3Z0d0p6LVlUU3NNUWJOTnR6eTF5Y2JKeXk3Y01BWUhnRFF2Z0J3Rzg1eUFpMFdUSkVKUUdVLU5tZzlF?oc=5",
-   "source": "Benzinga",
-   "published_at": "2026-12-15T13:41:00Z",
-   "tags": [
-    "oil_gas"
-   ]
-  },
-  {
-   "title": "Micron’s earnings will put a new memory-chip debate on display as downturn fears creep in",
-   "url": "https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published_at": "2026-12-15T20:37:00Z",
-   "tags": [
-    "semiconductor",
-    "memory"
-   ]
-  },
-  {
-   "title": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbjJtQ3pqMk9idUp1dTRud0JRUmNQS2hjMDdIOXpHSGpSb2FzY0gxRGJhZDJMNWQ5SkQzekFKVGRMMW41aWl2anhrTnQ4ZzlUVEx3UTV6WEVXQkZsQ25CZlFHS1ZhczJHVEl1U3dWRHhQREh2dV9iTElfbUVSc2hKRFdYS3ZRclRUVGNSXw?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-15T21:15:00Z",
+   "published_at": "2026-12-16T10:39:00Z",
    "tags": [
     "space",
-    "ev_autonomy"
+    "megabanks"
+   ]
+  },
+  {
+   "title": "エヌビディア、クラウドフレア 海外市場ビュー&米国株ピックアップ（12月16日）",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Od0t1Z3pmS1VxdXhmNzcxZXZQRUNweFlxWXViazI2bHlNdWNwOE9pV0RnS1lvbVNGcHZQclU4dS1UY01IMkFfcnphdmdUaDh5NURrNzFnYnAtM3FTYzhXSjdUcVZwUWdYQUpjVERRRmFnaHkwNm9PR1BRVHRIZw?oc=5",
+   "source": "日本経済新聞",
+   "published_at": "2026-12-16T01:20:48Z",
+   "tags": [
+    "semiconductor",
+    "software"
+   ]
+  },
+  {
+   "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1lYVEQ0S2k5anVQTXpvMG54RGpRNmVQOW9WOVI0b3pBZ1ZjZjI2X0NIUm9XeDFhTnUwRWdRWWFMTkhnTW0zOEtHWFBkQzY3QjZYeEVDSDloZHZaQ2R0a21PQXFHLXVyYlV5VWsxb0J3XzF3U1Y3dERXdUVXakNHZUtjenctTmkwcFlyc0lZTDhZWXJ0dzMyTlFuMHd0cnpZZnFUMFliU0tsN3d5YS1Tc2QtbngySnlYV3YyN0xFcU1VTzV2Y1BCLQ?oc=5",
+   "source": "Investor's Business Daily",
+   "published_at": "2026-12-15T21:31:00Z",
+   "tags": [
+    "semiconductor",
+    "china_adr"
+   ]
+  },
+  {
+   "title": "上場インデックスファンド米国株式(S&P500)【1547】：株価・株式情報（夜間PTS含む）",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HekxwX1ctNnY1Wi11ZzBnV3N6UWtGRm41OVkybzBMN3M2bDJhbEJmczFLYmdlVUdtZm4tRmN4Z0VWaEROTXVYWGc1a1JxS1dBdUE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "published_at": "2026-12-16T10:37:34Z",
+   "tags": [
+    "ipo"
+   ]
+  },
+  {
+   "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
+   "url": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published_at": "2026-12-16T10:11:00Z",
+   "tags": [
+    "oil_gas",
+    "metals_mining"
+   ]
+  },
+  {
+   "title": "The Nasdaq Is in Correction Territory, While the S&P 500 and Dow Are Bordering on It -- and History Says None of These Stock Indexes Is Close to a Bottom",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0xwYmQ0dmlaejJVOUhLQ25OVWZxUmNEaENkek14bmNYQV9DSThXc0RLaE9xa1JWS2xEcEM1NkRYVVVkMjVDY3l3S1hrNmFyQzBmWm5vcHNHeURXbVdWTjJEdTFSNmstU0U2MEI1NU04TWJkdThIOHExR2IyWXN3MlhxdTBBbU4xRXQyMVU3MXdFc2NWN2ZmNVlON19wU1h0QXc?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-12-16T09:25:01Z",
+   "tags": []
+  },
+  {
+   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-16T07:58:06Z",
+   "tags": [
+    "semiconductor",
+    "china_adr"
+   ]
+  },
+  {
+   "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-16T03:22:41Z",
+   "tags": [
+    "metals_mining",
+    "china_adr"
+   ]
+  },
+  {
+   "title": "[写真]15日の米国株続落、ダウは年初来マイナスに―エヌビディアの目標株価引き下げ相次ぐ",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uVmRGY3RyMVNOVkhGUVB2d1pQdlZXNUxqSzRXR0lIc1A0UjdJOW1pZlB0VGdNR0RMZ1ZGQm9NbXY0dTNNb0VhTlhMQjRJXzh0S0dwQw?oc=5",
+   "source": "財経新聞",
+   "published_at": "2026-12-16T01:37:00Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "【先読み東京市場】NYダウ大幅続落し8カ月ぶり安値、追加利上げ観測くすぶる ナスダックも続落",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SM0ZoSkpneEQ2NXNaR0pnV09uVmJzRDZpZHp2TnpiZXhxV2M5Rktac2JQZFRVU1l0N0lQUDA4WXBlWEVhUl9DQWlaSTFqcjZYeXRBMw?oc=5",
+   "source": "日経CNBC online",
+   "published_at": "2026-12-15T23:31:26Z",
+   "tags": []
+  },
+  {
+   "title": "米国株式市場、ＮＹダウ５日続落、エヌビディアも軟調(ウエルスアドバイザー)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkk4ekxrYS01OVZZeDl3clZQc01hYnpYTWRQS1lyT2tVNW9pWFFmQ0w2aDBtenU3R1VZWE4tNkdrbjhGeHZIM3NoYUQ2UThkVlFQbzdiUXloQlVBaW8tNzRSN2xodUYwTm1paDRLdGNYRkVhVEZfZjdhWldsV19GV2k2dHhqLXc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "published_at": "2026-12-15T22:46:26Z",
+   "tags": [
+    "semiconductor"
    ]
   },
   {
@@ -7929,32 +7969,12 @@
    "tags": []
   },
   {
-   "title": "サイバー防衛銘柄、AI攻撃リスク高まり脚光 米パロアルトは株価2倍",
-   "url": "https://www.nikkei.com/article/DGXZQOUB09AP50Z01C26A2000000/",
-   "source": "日経速報",
-   "published_at": "2026-12-15T20:00:00Z",
-   "tags": [
-    "cyber_security",
-    "defense"
-   ]
-  },
-  {
    "title": "How falling oil prices can take pressure off the Fed and help stocks",
    "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
    "source": "CNBC Top News",
    "published_at": "2026-12-15T19:55:58Z",
    "tags": [
     "oil_gas"
-   ]
-  },
-  {
-   "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-15T19:45:09Z",
-   "tags": [
-    "semiconductor",
-    "software"
    ]
   },
   {
@@ -7968,34 +7988,6 @@
    ]
   },
   {
-   "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-   "url": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
-   "source": "CNBC Top News",
-   "published_at": "2026-12-15T16:17:11Z",
-   "tags": [
-    "ai_infra",
-    "travel"
-   ]
-  },
-  {
-   "title": "NYダウ朝高後に下落、一時300ドル安 NVIDIAが3%安",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qbGo3VEZFUTE2SnhyUVg1M0pNLXhDZmZPY1lPMFNrdmNOWDdpRnl1NVBfQ25IUG1xb2lPLXg0NjI3U19iZGdYQVJ0Ulo2TXBkWXRXemRMMERVek1BbGYyZXpLRVN1dXk2WWRVUw?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-15T15:37:56Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "オラクル、決算受け大幅高 クラウドインフラ事業が急拡大＝米国株個別(株探ニュース)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjFkdUdjb0VYMENsakJDX294UDd6SlRza0xuTVZtaTM0QWZBTnV2TlJSTGR3Z0d4UTZXX2s4RzBNQmdSRVRELVQ0RU4zWUVLWjRJdGVHRDktRnR3T2ZtYVBqcDFZQVhaakhwMkNkWW9jTHY4YzhXdTdFQkYzdDEySUM2OGQ4b0E?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-15T14:39:32Z",
-   "tags": [
-    "software"
-   ]
-  },
-  {
    "title": "ダウ先物、ナスダック１００とも上昇 オラクル決算で懸念が幾分緩む 米ＰＰＩはまちまち＝米国株",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nbXhTQ2JfanFlNnpKN3VuOElEN2ljeHhEYzJlSmR5TGtiS21wNFNmTTl3RXpTbTVMcGtKajJpVUkwOVpiU2dqMlU1VzgxbzFTQmRxN3B2eFhtdUZ2c0t3Tg?oc=5",
    "source": "株探",
@@ -8003,48 +7995,149 @@
    "tags": []
   },
   {
-   "title": "Meet Under-the-Radar Biotech Stock That Has More Than Doubled the S&P 500's Return in 2026",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMUZnbEh5d1RzZ1NlTEJyUEVxdkF3R3dFbU5KTDBDbUF2bkxJYmtlMnE5dXZkZDZ5NmhITld0c0JHSE5rRzZfNHlfd0lkX3V3ejlqOFhrTWZTTnN0OFc1MlRyVFVKX2RONHdkV1hrYTUtQ1Jwb1J6dTdRSGVIREZuX2k3cUpxeV9IanZEYVdvUEJybGhUVkcyb0Z2U3VpVkR2?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-15T12:45:00Z",
+   "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+   "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-15T12:45:08Z",
    "tags": [
-    "biotech"
+    "megabanks",
+    "metals_mining"
    ]
   },
   {
-   "title": "JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNenRDSDVTb3ZMd3hQTmxEdHdRZ1BkblVfSVdqNmhpcVNJQ3NpMzNXQjNwdDk5NklmYmVqbUlHSTlmcGhqaktsb19OTG1HOGR1WjNMU0kzbkk4bzN6T0ZscmxSSXNNeE1CNmZSMVNxak10Q3VJSTJwSUpDTnlvOXB3MjJOb1EwNnZNcVZwWHdxZXRtX1Ntd0JXSS1KRXJhVWZ6dFhjYjhVbVhCUTdzdnJocVU1QkR1NXlKVTYzaXpCdEZORTNEU1dKZnd6TWludk50VWc?oc=5",
-   "source": "Yahoo Finance",
-   "published_at": "2026-12-15T11:52:44Z",
+   "title": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/after-six-years-of-bond-losses-5-yields-lure-wall-street-back",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-16T12:00:00Z",
    "tags": [
     "megabanks"
    ]
   },
   {
-   "title": "【米国株動向】2027年に向けて魅力的な配当銘柄5選：ASMLホールディング［ASML］、S&Pグローバル［SPGI］、ブロードリッジ［BR］、トラクター・サプライ・カンパニー［TSCO］、ゾエティス［ZTS］",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FcmdyV2Z1R1dxTGdFWFM5OGNiTXFuTVFjT0JTOWloZzNRS2VocXdUOFVfMmFhY0NuTGpmSS03MkJaaWMtb1g1MzJTQmdESmw1d2gyetIBV0FVX3lxTFB1S3hEVVVaY2s2YzRmcEQ3M2tDQTdFc2JGQTY0LXZCaG5zS2h6Rk9vaGg2bERWYmVqclIzZ01UZXl4aE5vLXVicmNVaGFhamtxOHg0R2UxVQ?oc=5",
-   "source": "マネクリ",
-   "published_at": "2026-12-15T08:10:00Z",
+   "title": "AI-driven stock market boom powers consumer spending amid stubborn inflation",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLWMxTnFTU0NSUVM3N2ZRX25sNVdSckt5WWlRT3BxckZWWFZJS3A4VVpnck1oUFNacEttNm1HWkpXNl84THpyY20wWWJTYXphYi03a3JMLVJGelREOTJkQUlzMnU5YVc0ZnlMUEZTU2dOdkJ4Vi1xSVUyZDBwQUN2aFZXOFoxc055c3YtSGhCMURJWVNxbHJReG8zTlh0ZXc?oc=5",
+   "source": "AP News",
+   "published_at": "2026-12-16T11:16:00Z",
    "tags": [
-    "semi_equipment"
+    "retail"
    ]
   },
   {
-   "title": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3lUUl9JZTVqN3FHeHVCZHJVMXp3RkRjTVZLVjQxRHdNNG91MmdTTHhZSXJXR1pxdXFFYS1wOGx4VjJTcFd2bUJPX09pNlp4Y2JhVVZEekRZX3k2WTdmeWJjdzdELTdyWTh3U05Qek9pR3RxcVcyMkZtbmhlazNPOUwzbUN4RUtNelFOTVZzT2NaUXNER0JnSkd4b2x3dUQ0OW8wMlZxdnhXRFVzVDZFQ292cw?oc=5",
-   "source": "Kiplinger",
-   "published_at": "2026-12-15T21:13:57Z",
+   "title": "Wall Street is sending mixed messages of alarming doom and massive gains",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclRiTWJzVWZSUWs4a0xJOTNsS0xZQXItNm9jcWpMdzAweHZHeHBMa1BhS2czd3NKZlJhY2Q0c1Vsd1NiN0M5WjJlWHl2MDFYR0JhNTRiazRtWTRTRWZFbm9PRnN2QVVMRGcxVFBiMWdUbVVVaGhlVXB5bGxPNElJTW8xUEhRMDZWNnZwbnhjcDlKRFBHU2tBVkF4dE9UbkFRMERuLUNJR0YzM0RvcGtTcTN0RmRaTjkxcW41Y0dXNVlmS0paZ1JsMw?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-12-16T11:00:00Z",
    "tags": [
-    "fintech"
+    "megabanks"
    ]
   },
   {
    "title": "MAXIS ナスダック100上場投信【2631】：株価・株式情報（夜間PTS含む）",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sT1VrZmNvR2tsY2Nodzd2T2RJWUV1dGVldEM3NEZCWGpiUEdxUTQ3QWZvc3diMGtfbWtEU3BSSzlfTG4tdVBfcWlDeF9xVjZVTXc?oc=5",
    "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-15T18:25:14Z",
+   "published_at": "2026-12-16T10:25:53Z",
    "tags": [
     "ipo"
+   ]
+  },
+  {
+   "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+   "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published_at": "2026-12-16T09:23:00Z",
+   "tags": [
+    "megabanks"
+   ]
+  },
+  {
+   "title": "【米国株・動画解説】エヌビディア［NVDA］高値から47%安！AI相場の行方",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zNzdURkN5RmdCU0R0VG5WcVhiNXRwbDhRNmxyQk16UE92MjdOTF9TYVdmR08xUUFIdktBclotX0pPUzNxdXJMMzAwWWtXYWl2MVRaYtIBV0FVX3lxTE42UjN3VlNxQ1Y1X2ZaVmdDQnJ3T2d6VVFoVmRLUFBybE5hajk0S2xQT01kbVpsX2JfZUxEQXpHTnZEdGF5QXViSWNsQkw1b3NLWnVNZlJJYw?oc=5",
+   "source": "マネクリ",
+   "published_at": "2026-12-16T06:50:00Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "Indian Shares Retreat As Banks And IT Stocks Drag",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGZPYzhiUVpJVDRKYnZVQmxZZXo4YWszVzJkdFpYV2RPWVg2R19ON2hLcnE1b254MFRCa0cwcnEySUI2N05qd29MeV9zOS1fYklvRFZVWVVlZndZay13eW8wZks5VXVtb2JtTEoxM09GRHkwUFRNWFhoVm4zNUJLeml2c2g?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-16T04:36:00Z",
+   "tags": [
+    "megabanks"
+   ]
+  },
+  {
+   "title": "米国株情報＞クラウドフレアは大幅続伸、長期契約獲得で業績予想を増額(ウエルスアドバイザー)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVVY2YzlWb2hob2N5Y0oyYmdHcHFqVzhIUWdmd3BGUUd6QS01anFVRXZVMWZDU0EzVEpvV2FIb0MtUHJ5NlI3TVRGaGpXYnFiM2JPdVZHODZXdmhydmJyVEs5WEZ3Qm5wVHV1WTRxTlBlYXFmbjdoazVic0kxVGU1S1NpY3o5dnM?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "published_at": "2026-12-16T01:26:09Z",
+   "tags": [
+    "software"
+   ]
+  },
+  {
+   "title": "Stocks fall with energy shares, US Treasury yields dip",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+   "source": "Reuters",
+   "published_at": "2026-12-15T23:55:11Z",
+   "tags": []
+  },
+  {
+   "title": "Gold Falls on Dollar Rally as Investors Weigh Fed Outlook",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-15T23:44:58Z",
+   "tags": [
+    "metals_mining"
+   ]
+  },
+  {
+   "title": "ナスダック100の振り返りと見通し：エヌビディア安で0.86%下落、オラクルは約10%上昇(2026年12月16日)",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Xc041emFRdGNYczg0dFRidXJ5ZFdfNk5MWmJ2YkFTMFZ5WnF4M0RRakYzbGJyRTdSeVIyZzdzRVM0WTFId2Q0RC1RWk10N29RR3VpNl9rOFVocGNiYUtOb1F6cHlsck9MTnFoVzNyVE1MVVhBTjBwQw?oc=5",
+   "source": "OANDA証券",
+   "published_at": "2026-12-15T23:24:26Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "１５日の米株式市場の概況、ＮＹダウ７８６ドル安と大幅に５日続落 連続利上げシナリオ意識",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE12LU4yOGVPeTJRVEtIeXNuUkEyMnZKYzE1WGl0RVJNOXFKdkN0SXVlRzdLUWFhWlNHd05BRXZNbGpVNGZQX1E?oc=5",
+   "source": "みんかぶ",
+   "published_at": "2026-12-15T23:12:00Z",
+   "tags": []
+  },
+  {
+   "title": "Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekIzR1I3Ni1Xb2lNZUExMzh1SF9ydVRZc2hHNDRVQk9Gcm1PMWNXVnJFamFXbmRkVE1qM2NlM1g1UEtSd2JOMzYyemd6Ri1idHZrWmhPeXZMZ05EeXRrWnZoMFZ0UU51S2YtVGVxLWQ4Q3JiSWZNcWZWZWRJYWlFdWxyckN0Y005M015X2t0dEhZaDNh?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-12-15T22:58:02Z",
+   "tags": [
+    "megabanks"
+   ]
+  },
+  {
+   "title": "NYダウ786ドル安、インフレ高止まりで過剰利上げ警戒 AI関連の調整も重し",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlT3VQOFpseXJlUkgtMUJNMkFicWt3UldqYXppTUF3OXpKOUR6aE9ScnpOR05SYWhLVnZOcDVNUVRIUm1aNVFpYV9QNWdvbGZVeWpwYkNNZXYwcVlaa2hHaHJKZm5rWEtNSzNfM0tsYzVYdURI?oc=5",
+   "source": "BigGo ファイナンス",
+   "published_at": "2026-12-15T22:35:00Z",
+   "tags": []
+  },
+  {
+   "title": "NY株式：NYダウは786.04ドル安、インフレ高止まりで過剰な利上げを警戒",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53TUx0NXJYZVhjVVZlSmZZMUNjU0E2aDhxWTUyNnBGNHRxRWNUejJvR0Jya3plQm1KdTFwNFk4M09XNGxIdEhQUF9LM004ZDBnWVVEc3VCZzNXVjF5VnBkcw?oc=5",
+   "source": "株探",
+   "published_at": "2026-12-15T22:11:19Z",
+   "tags": []
+  },
+  {
+   "title": "The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVThQWVd4ckxVaDNwVnBKSGNiYm5vVWRQVVk5cjFFbW9yMWhPUzlkeG90eEJBSVVUa016OXVSNnRmMU5zQVFTMm1wNy1xd1F1TDFVQmUwaWZDY0laS0hLakp3eXN0Q1hWREdjOG9BUHZnYUI3RlFsQU45N0ZvZUlKdFVldVBjUXJ5bE1kQUFBejdMYm5aWFF6MC1vSXY?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-15T21:52:00Z",
+   "tags": [
+    "ai_software"
    ]
   },
   {
@@ -8057,36 +8150,18 @@
    ]
   },
   {
-   "title": "米国株の23時間取引がアジアで始動、AI株に関心－エヌビディア大幅安 フォトギャラリー",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeUd2SmZfWE5VR0FuaHFUNnloUm9HcmZVYjk4UG1hbjhVclo3SkFubmNrMTNyb0RyYUpkdHE5aVJBYTNyVnh3elJEYThCOTQwamJMZ0psVFd4cHV2ZHhIejNzNnZ3ZlczQVAtaGRWVzk0SGNDMzlXZ3pZVVV3ZDZrU1hDUVcyUHc?oc=5",
-   "source": "Google News 米国株",
-   "published_at": "2026-12-15T16:40:51Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
    "title": "〔米株式〕ダウ大幅続落、一時500ドル超安＝ナスダックも安い（15日午前11時）（時事通信）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IM2FEczFxaFN6NEZOS3F4TFpNUENrbkpBRVB0dHlUXzJJLUowQW5mUWNOZ0sxRXNsczFueTM1UU9nRjByeDlLUDhtaGxueVJjaEg4Vkp6T2x4aVdfcWRvNkVWb2NGeEZVRXNOQjN0bWg0cVp0dGtXeWNqT2hqZTg?oc=5",
    "source": "Yahoo!ニュース",
-   "published_at": "2026-12-15T16:31:58Z",
+   "published_at": "2026-12-15T16:30:14Z",
    "tags": []
   },
   {
    "title": "米国株相場、売り一服 ダウ平均は405ドル安・ナスダックは再びプラス",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WUjBKLV9BeWh6ejFJZTdyTHdZcVA3OEZrX2FrUmpiWklQV1VqSHVtV3BGMTh4SHYtUEVSQnppR0J5amI0b3ZyNVNhLVhMWVhONHg1T2FPUFNsMWcyQW5ISXN3NVl3bFNZWGs4QXd1Ync?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iVEhuRmFEQkpGTURhR0NNSHNVQ0x0eE1WbFRBOFdLTi1DdGR5TVFlLWwwZmhFMnJIcW1EdEo1NkFnbm4wYTN3Vkx1YmZYZGlGY2FTd045T2FfbEs0UThsZHk5eUw4VXh0eDBxZVpmNA?oc=5",
    "source": "TradingView",
    "published_at": "2026-12-15T16:08:19Z",
    "tags": []
-  },
-  {
-   "title": "ドイツ銀行とバンカメが2027年の米国株見通しを公表",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80ZHFERS1qYkJaNjZzbXo4dWdSTWFVT19ja1c0Yk5pZGkybTc3UjdOWEotcU5fbXRPdjZPdnZuWEZ2aDBIeDlrTmhFVWxXM3lraFNCeTM5SEdVQVNxZmlXRC1obEk1djBMTkE?oc=5",
-   "source": "BeInCrypto",
-   "published_at": "2026-12-15T15:49:17Z",
-   "tags": [
-    "megabanks"
-   ]
   },
   {
    "title": "米国株相場、さえない ダウ平均は372ドル安・ナスダックも下げに転じる",
@@ -8096,96 +8171,10 @@
    "tags": []
   },
   {
-   "title": "〔米株式〕ダウ続落、293ドル安＝ナスダックは高い（15日午前）（時事通信）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wNVZ3cTJXVzZMV1hYdjlZYThudlhXaG8zMllDOXRuREtNRTlVNmtRZHU5OUhyUURaT3ZhLVJsWm9ubTdreG9JSEZYcEdGRDg1ZzVCYlI4TF9zSVQxdnQxRnBWa21wQ2tPcEJqZ1JRQ05JbF9pQkF4MjhSWUtZaWc?oc=5",
-   "source": "Yahoo!ニュース",
-   "published_at": "2026-12-15T15:36:41Z",
-   "tags": []
-  },
-  {
-   "title": "〔米株式〕ダウ反発、62ドル高＝ナスダックも高い（15日朝）（時事通信）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02U29ncHZIUHB2RGtfbkppaFNCaklrdHNBWWs5SmpYX1gwV0E1QlJwWnpkSE5QMDN5SmlraGRVTXlxUloyN2xXbzlTbVpVTDRyNzBmaGNxaTRwWUYzMmhuWjMtT09CZzVVYkEyMS1RdDVqQUNXN3pyektTRTRDT1k?oc=5",
-   "source": "Yahoo!ニュース",
-   "published_at": "2026-12-15T15:10:28Z",
-   "tags": []
-  },
-  {
-   "title": "Earnings Growth & Price Strength Make Target (TGT) a Stock to Watch",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQWRWdVV0NkxzYUNnZXdsSDZOUVQ0Mm5MQzd4YW5odDlkNzdoc1JqU1ZkX1VGNzR1V2piRng0UGdkc2I1Q3NoMEc4VTBTWldncEFIYXNOb3VEcDVxUWFGYlRVTExhcEdrcVZEMjRDR0w5c0hEbC11d3BFcjFPcEF4X3VMUEVwZ196UTRHeHZSVFV0aTZa?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-15T14:46:00Z",
-   "tags": [
-    "retail"
-   ]
-  },
-  {
-   "title": "クラウドフレア、時間外で６％高＝米国株個別(株探ニュース)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnRiT1k0UHg4RzFLOGhzcUhUVVdfdFluRGdsdjlzSHJubElHVjIyMDlhWGt6dTFFOHBtMV9PVWZsMWlrc09DMmFoUGFta0RpdlFNT1ozQWIwdFdqY2ZJUmJjbzNTbDZ2SVIwRkZ2UWFKTldJMENRTV9haEJQZi1xS2x1aVNlX28?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-15T13:25:05Z",
-   "tags": [
-    "software"
-   ]
-  },
-  {
-   "title": "クラウドフレア、時間外で６％高＝米国株個別",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uYVY0Y1lHMEU0NFo1SXJkQVdFVXhxN0J5andreExibXBjTk5BX0p4eUFkTkhGZlV0UDBZbC1acjVOcU1MS3V6U0NYVnczTWQ4Si15UklXaGJTak9BS0twTw?oc=5",
+   "title": "ダウ先物、ナスダック１００とも反発＝米国株",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tZHpoWm1HY0h2NzVjSERUeHBmMEJZcEd3S1NwRGNOaWFOdVZ1ZU5KWkRuTng4c19BNXlnY1BvUHNFM3Rvc3VZcldqcUYwaERDZkJwOF95blBQaERLQU8xVQ?oc=5",
    "source": "株探",
-   "published_at": "2026-12-15T13:25:00Z",
-   "tags": [
-    "software"
-   ]
-  },
-  {
-   "title": "Why Wall Street ETFs May Rise in 2027 Despite Growing Market Fears",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRGN1eDBWWDVUdTgyX042UFB4MlBuTkZJNHFDOW9fWlIzaXBrSUxDeUtxc1M0bW9tejJUSXBrNVZSdng5Y0RlbGlCRTM1UFJ1NDlnc1pnRmRZNzdDc3p0TGJQNEt1MGFNZTkycGtSdmtFZEg2eWhhY2REZ3hGSWUwYk5HaXdKdkczTDY0aXo1a09Pa2pNVnhwV29aZw?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-15T13:00:00Z",
-   "tags": [
-    "megabanks"
-   ]
-  },
-  {
-   "title": "上場インデックスファンドS&P500先物レバレッジ2倍【2239】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qQVgwbGJNWER2NVJZajZnZ1kzX3N3SHBST3lmZHdhdS05TjNBY3gwM0NoOC0yTVVtUWNDS0NhMnEtcHo4bFdWUGZzUThXcHJDZXc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-15T09:28:45Z",
-   "tags": [
-    "ipo"
-   ]
-  },
-  {
-   "title": "S&P500、7000割れ…戻り売り優勢、6900が最後の防衛線",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5STUlTWHJjSGN2em1JMFpaeVR3dTZHRUhPdmQxa3JxUnVNT1lxMjg3SVpxaDA3WFZjRkphRGR2TndyMFQwb0dmSVVyOWdBdXV0U3kwOWx5M1dOdHBra2Q5VDZvN3YwTzJWXzFUSkk1TEhQb19t?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-15T07:56:00Z",
-   "tags": [
-    "defense"
-   ]
-  },
-  {
-   "title": "米国株式市場＝3指数1％超安、半導体株に売り ＡＩ巡る懸念根強く",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeDliY0xUeXVUVnpiSTd4VkgteVJWNmY3NHZjdmgyVHlIOVVjTG1PTjAwT0hJYzJldzBJRWVKejVodGY4OHROVlFUZXNGMzNxeXd5bVlENUt3amQtYU9CVjFQaERxaFc2QXNnQU11djhINXIySWRiOWRwUldhcEZ0ZmJSa2czV2tkTTFGUEY3RE0?oc=5",
-   "source": "Reuters",
-   "published_at": "2026-12-14T22:19:46Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdHZRTVhzU2Y0QUtrZ2VHU21ZYnNLQ1R2MUVIc283QmVFeUgzbDFjczRFSFhBVnNibTlDZWU3cTl3SnlIRnVGRW5LSmVRMkRfcElMeXlqWWhQUkdQMG5zckFsSUQtVXJpNVRYa3ZfX2xSVzhwOVQ4YWxYSEtYQ0Z5UXBCdWlXQlF6bUdPX3RWRWRfN1NRUnpYOGcwVTFYY0QwYnhZOW9WQWJUd3MtRWFqTTk2YzlvTWREOXhKcW9hWUY2ekZPQV9EY0lMZ3c4RU5GNEM5RFZGVElNd00wZzdPcjllYVZ6SjQ4aXlSNUNablB6bFpmXzBHZFdEa0JDRmdM?oc=5",
-   "source": "The Motley Fool",
-   "published_at": "2026-12-15T21:51:35Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "ダウ平均は本日も失速 ＡＩブームの持続可能性を巡る懸念は根強い オラクルは上昇＝米国株概況 -",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RMEJ6MXIxdmZRZlYzZ3N3a3k0OWl4SVphc2Mtd1ZqNnFld3BQQnNmYzdPVXE4ZGhKTUw5OWM4bkpTOThnNmhtQg?oc=5",
-   "source": "みんかぶ FX/為替",
-   "published_at": "2026-12-15T21:25:43Z",
+   "published_at": "2026-12-15T13:05:00Z",
    "tags": []
   }
  ],
@@ -8694,10 +8683,10 @@
     "その他の重要事項"
    ],
    "tone": "neutral",
-   "move_pct": 0.14,
+   "move_pct": -0.14,
    "move_basis": "ah",
-   "ah_price": 290.81,
-   "ah_time": "2026-12-15T17:00:21-05:00"
+   "ah_price": 290.0,
+   "ah_time": "2026-12-15T19:50:00-05:00"
   },
   {
    "code": "UNH",
@@ -8712,10 +8701,10 @@
     "Reg FD開示"
    ],
    "tone": "neutral",
-   "move_pct": -1.29,
+   "move_pct": -0.15,
    "move_basis": "ah",
-   "ah_price": 333.4,
-   "ah_time": "2026-12-15T17:01:51-05:00"
+   "ah_price": 337.27,
+   "ah_time": "2026-12-15T19:55:00-05:00"
   },
   {
    "code": "LOW",
@@ -8732,10 +8721,49 @@
     "役員の異動"
    ],
    "tone": "neutral",
-   "move_pct": 0.11,
+   "move_pct": 0.28,
    "move_basis": "ah",
-   "ah_price": 216.97,
-   "ah_time": "2026-12-15T16:20:00-05:00"
+   "ah_price": 217.35,
+   "ah_time": "2026-12-15T19:40:00-05:00"
+  },
+  {
+   "code": "TT",
+   "name": "Trane Technologies",
+   "time": "2026-12-16T06:14:06-05:00",
+   "title": "5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; 7.01 Regulation FD Disclosure",
+   "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026079447/0001628280-26-079447-index.htm",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "tags": [
+    "役員の異動",
+    "Reg FD開示"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": null,
+   "ah_price": null,
+   "ah_time": null
+  },
+  {
+   "code": "ALL",
+   "name": "Allstate",
+   "time": "2026-12-15T17:01:33-05:00",
+   "title": "8.01 Other Events",
+   "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/0000899051-26-000166-index.htm",
+   "items": [
+    "8.01"
+   ],
+   "tags": [
+    "その他の重要事項"
+   ],
+   "tone": "neutral",
+   "move_pct": -1.08,
+   "move_basis": "ah",
+   "ah_price": 244.0,
+   "ah_time": "2026-12-15T19:20:00-05:00"
   },
   {
    "code": "O",
@@ -8751,10 +8779,10 @@
     "Reg FD開示"
    ],
    "tone": "neutral",
-   "move_pct": 0.02,
+   "move_pct": -0.22,
    "move_basis": "ah",
-   "ah_price": 58.5,
-   "ah_time": "2026-12-15T16:59:21-05:00"
+   "ah_price": 58.36,
+   "ah_time": "2026-12-15T19:55:00-05:00"
   },
   {
    "code": "PCAR",
@@ -8770,10 +8798,10 @@
     "その他の重要事項"
    ],
    "tone": "neutral",
-   "move_pct": null,
+   "move_pct": -0.33,
    "move_basis": "ah",
-   "ah_price": null,
-   "ah_time": null
+   "ah_price": 103.2,
+   "ah_time": "2026-12-15T19:35:00-05:00"
   },
   {
    "code": "SRE",
@@ -8788,10 +8816,46 @@
     "役員の異動"
    ],
    "tone": "neutral",
-   "move_pct": 1.14,
+   "move_pct": 0.0,
    "move_basis": "ah",
-   "ah_price": 78.2,
-   "ah_time": "2026-12-15T16:20:00-05:00"
+   "ah_price": 77.32,
+   "ah_time": "2026-12-15T17:30:00-05:00"
+  },
+  {
+   "code": "AEE",
+   "name": "Ameren",
+   "time": "2026-12-16T06:46:56-05:00",
+   "title": "5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
+   "url": "https://www.sec.gov/Archives/edgar/data/1002910/000110465926137568/0001104659-26-137568-index.htm",
+   "items": [
+    "5.02"
+   ],
+   "tags": [
+    "役員の異動"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": null,
+   "ah_price": null,
+   "ah_time": null
+  },
+  {
+   "code": "FLEX",
+   "name": "Flex",
+   "time": "2026-12-15T18:50:53-05:00",
+   "title": "8.01 Other Events",
+   "url": "https://www.sec.gov/Archives/edgar/data/866374/000086637426000054/0000866374-26-000054-index.htm",
+   "items": [
+    "8.01"
+   ],
+   "tags": [
+    "その他の重要事項"
+   ],
+   "tone": "neutral",
+   "move_pct": 0.25,
+   "move_basis": "ah",
+   "ah_price": 74.87,
+   "ah_time": "2026-12-15T18:55:00-05:00"
   },
   {
    "code": "HBAN",
@@ -8807,10 +8871,10 @@
     "その他の重要事項"
    ],
    "tone": "neutral",
-   "move_pct": 0.44,
+   "move_pct": 0.32,
    "move_basis": "ah",
-   "ah_price": 12.69,
-   "ah_time": "2026-12-15T16:45:00-05:00"
+   "ah_price": 12.67,
+   "ah_time": "2026-12-15T18:45:00-05:00"
   },
   {
    "code": "NDSN",
@@ -8828,10 +8892,10 @@
     "Reg FD開示"
    ],
    "tone": "neutral",
-   "move_pct": 1.23,
+   "move_pct": 1.42,
    "move_basis": "ah",
-   "ah_price": 323.0,
-   "ah_time": "2026-12-15T16:55:00-05:00"
+   "ah_price": 323.62,
+   "ah_time": "2026-12-15T18:00:00-05:00"
   },
   {
    "code": "TYL",
@@ -8846,10 +8910,10 @@
     "その他の重要事項"
    ],
    "tone": "neutral",
-   "move_pct": null,
+   "move_pct": -0.23,
    "move_basis": "ah",
-   "ah_price": null,
-   "ah_time": null
+   "ah_price": 397.36,
+   "ah_time": "2026-12-15T18:45:00-05:00"
   },
   {
    "code": "TRMB",
@@ -8867,10 +8931,66 @@
     "Reg FD開示"
    ],
    "tone": "neutral",
-   "move_pct": 0.78,
+   "move_pct": 0.39,
    "move_basis": "ah",
-   "ah_price": 52.0,
-   "ah_time": "2026-12-15T16:10:00-05:00"
+   "ah_price": 51.8,
+   "ah_time": "2026-12-15T19:00:00-05:00"
+  },
+  {
+   "code": "NWS",
+   "name": "News (Class B)",
+   "time": "2026-12-15T20:00:50-05:00",
+   "title": "8.01 Other Events",
+   "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000283/0001564708-26-000283-index.htm",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "tags": [
+    "その他の重要事項"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": null,
+   "ah_price": null,
+   "ah_time": null
+  },
+  {
+   "code": "QBTS",
+   "name": "D-Wave",
+   "time": "2026-12-16T07:01:34-05:00",
+   "title": "7.01 Regulation FD Disclosure",
+   "url": "https://www.sec.gov/Archives/edgar/data/1907982/000190798226000196/0001907982-26-000196-index.htm",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "tags": [
+    "Reg FD開示"
+   ],
+   "tone": "neutral",
+   "move_pct": null,
+   "move_basis": null,
+   "ah_price": null,
+   "ah_time": null
+  },
+  {
+   "code": "GLXY",
+   "name": "Galaxy Digital",
+   "time": "2026-12-15T17:14:44-05:00",
+   "title": "7.01 Regulation FD Disclosure",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000119/0001859392-26-000119-index.htm",
+   "items": [
+    "7.01"
+   ],
+   "tags": [
+    "Reg FD開示"
+   ],
+   "tone": "neutral",
+   "move_pct": -1.02,
+   "move_basis": "ah",
+   "ah_price": 8.7,
+   "ah_time": "2026-12-15T19:55:00-05:00"
   },
   {
    "code": "RKLB",
@@ -8891,7 +9011,7 @@
    "move_pct": -1.51,
    "move_basis": "ah",
    "ah_price": 56.16,
-   "ah_time": "2026-12-15T17:00:00-05:00"
+   "ah_time": "2026-12-15T19:55:00-05:00"
   },
   {
    "code": "VRNS",
@@ -8924,10 +9044,10 @@
     "その他の重要事項"
    ],
    "tone": "neutral",
-   "move_pct": 2.52,
+   "move_pct": 2.12,
    "move_basis": "ah",
-   "ah_price": 49.3,
-   "ah_time": "2026-12-15T17:01:46-05:00"
+   "ah_price": 49.11,
+   "ah_time": "2026-12-15T19:35:00-05:00"
   },
   {
    "code": "XE",
@@ -8948,12 +9068,12 @@
    "move_pct": -0.58,
    "move_basis": "ah",
    "ah_price": 8.59,
-   "ah_time": "2026-12-15T16:52:58-05:00"
+   "ah_time": "2026-12-15T19:55:00-05:00"
   }
  ],
  "disclosure_counts": {
   "session": 26,
-  "after": 17,
+  "after": 27,
   "edgar": 1,
   "ah_unavailable": 0
  },
