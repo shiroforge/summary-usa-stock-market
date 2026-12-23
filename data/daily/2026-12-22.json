@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
  "date": "2026-12-22",
- "generated_at": "2026-12-22T22:01:04.961575Z",
+ "generated_at": "2026-12-23T07:13:21.519018Z",
  "sources": [
   "yfinance",
   "S&P500構成銘柄のウエイト: SPDR S&P 500 ETF の保有比率（2026-12-21時点）",
   "GICSセクター: Wikipedia「List of S&P 500 companies」",
   "米財務省（2年債利回り）",
   "SEC EDGAR（8-K）",
-  "RSS（日経速報、Bloomberg Markets、CNBC Markets、CNBC Top News、MarketWatch、Google News Markets）"
+  "RSS（Google News 米国株、日経速報、Bloomberg Markets、CNBC Markets、CNBC Top News、MarketWatch、Google News Markets）"
  ],
  "warnings": [
-  "一部のニュースを取得できませんでした（Google News 米国株、Yahoo Finance）。"
+  "一部のニュースを取得できませんでした（Yahoo Finance）。"
  ],
  "comment": "S&P500は-0.42%、NASDAQ総合は-1.08%、NYダウは-0.04%。エネルギー・生活必需品が上昇を主導し、情報技術・資本財が軟調。テーマでは「石油・ガス」(+1.49%)が強い。「半導体製造装置」(-7.16%)は売られた。VIXは17.35（+0.35）、米10年債利回りは5.01%（+0.1bp）。",
  "quotes": [
@@ -286,13 +286,13 @@
    "name": "S&P500先物",
    "ticker": "ES=F",
    "category": "futures_vol",
-   "close": 7391.0,
-   "change": -23.75,
-   "change_pct": -0.32,
-   "change_5d_pct": 7.13,
-   "change_20d_pct": 1.88,
-   "change_5d": 492.0,
-   "change_20d": 136.5,
+   "close": 7383.5,
+   "change": -31.25,
+   "change_pct": -0.42,
+   "change_5d_pct": 7.02,
+   "change_20d_pct": 1.78,
+   "change_5d": 484.5,
+   "change_20d": 129.0,
    "spark": [
     7217.5,
     7195.75,
@@ -313,7 +313,7 @@
     7196.25,
     7215.0601,
     7414.75,
-    7391.0
+    7383.5
    ],
    "as_of": "2026-12-22",
    "is_proxy": false,
@@ -324,13 +324,13 @@
    "name": "NASDAQ100先物",
    "ticker": "NQ=F",
    "category": "futures_vol",
-   "close": 27882.75,
-   "change": -294.75,
-   "change_pct": -1.05,
-   "change_5d_pct": 8.29,
-   "change_20d_pct": 4.01,
-   "change_5d": 2134.25,
-   "change_20d": 1074.75,
+   "close": 27814.5,
+   "change": -363.0,
+   "change_pct": -1.29,
+   "change_5d_pct": 8.02,
+   "change_20d_pct": 3.75,
+   "change_5d": 2066.0,
+   "change_20d": 1006.5,
    "spark": [
     26275.75,
     26100.25,
@@ -351,7 +351,7 @@
     27385.75,
     27370.6797,
     28177.5,
-    27882.75
+    27814.5
    ],
    "as_of": "2026-12-22",
    "is_proxy": false,
@@ -362,13 +362,13 @@
    "name": "ドル円",
    "ticker": "USDJPY=X",
    "category": "fx",
-   "close": 161.6,
-   "change": -0.09,
-   "change_pct": -0.06,
-   "change_5d_pct": -0.1,
-   "change_20d_pct": 1.63,
-   "change_5d": -0.161,
-   "change_20d": 2.592,
+   "close": 161.69,
+   "change": 0.001,
+   "change_pct": 0.0,
+   "change_5d_pct": -0.04,
+   "change_20d_pct": 1.69,
+   "change_5d": -0.07,
+   "change_20d": 2.683,
    "spark": [
     159.262,
     159.215,
@@ -389,7 +389,7 @@
     162.144,
     161.496,
     161.691,
-    161.601
+    161.692
    ],
    "as_of": "2026-12-22",
    "is_proxy": false,
@@ -894,13 +894,13 @@
    "name": "WTI原油",
    "ticker": "CL=F",
    "category": "commodity",
-   "close": 84.55,
-   "change": 2.61,
-   "change_pct": 3.19,
-   "change_5d_pct": 11.13,
-   "change_20d_pct": 5.46,
-   "change_5d": 8.47,
-   "change_20d": 4.38,
+   "close": 84.34,
+   "change": 2.4,
+   "change_pct": 2.93,
+   "change_5d_pct": 10.86,
+   "change_20d_pct": 5.2,
+   "change_5d": 8.26,
+   "change_20d": 4.17,
    "spark": [
     82.05,
     83.68,
@@ -921,7 +921,7 @@
     81.51,
     81.25,
     81.94,
-    84.55
+    84.34
    ],
    "as_of": "2026-12-22",
    "is_proxy": false,
@@ -932,13 +932,13 @@
    "name": "金",
    "ticker": "GC=F",
    "category": "commodity",
-   "close": 3615.4,
-   "change": -20.5,
-   "change_pct": -0.56,
-   "change_5d_pct": -3.28,
-   "change_20d_pct": -0.99,
-   "change_5d": -122.7002,
-   "change_20d": -36.0,
+   "close": 3607.3,
+   "change": -28.5999,
+   "change_pct": -0.79,
+   "change_5d_pct": -3.5,
+   "change_20d_pct": -1.21,
+   "change_5d": -130.8,
+   "change_20d": -44.0999,
    "spark": [
     3561.8999,
     3535.8,
@@ -959,7 +959,7 @@
     3734.6001,
     3677.8999,
     3635.8999,
-    3615.3999
+    3607.3
    ],
    "as_of": "2026-12-22",
    "is_proxy": false,
@@ -970,13 +970,13 @@
    "name": "銅",
    "ticker": "HG=F",
    "category": "commodity",
-   "close": 5.481,
-   "change": 0.065,
-   "change_pct": 1.2,
-   "change_5d_pct": 4.53,
-   "change_20d_pct": -2.59,
-   "change_5d": 0.2375,
-   "change_20d": -0.146,
+   "close": 5.3885,
+   "change": -0.0275,
+   "change_pct": -0.51,
+   "change_5d_pct": 2.77,
+   "change_20d_pct": -4.24,
+   "change_5d": 0.145,
+   "change_20d": -0.2385,
    "spark": [
     5.3625,
     5.3325,
@@ -997,7 +997,7 @@
     5.4115,
     5.383,
     5.416,
-    5.481
+    5.3885
    ],
    "as_of": "2026-12-22",
    "is_proxy": false,
@@ -1008,13 +1008,13 @@
    "name": "天然ガス",
    "ticker": "NG=F",
    "category": "commodity",
-   "close": 3.539,
-   "change": 0.04,
-   "change_pct": 1.14,
-   "change_5d_pct": -8.13,
-   "change_20d_pct": 11.15,
-   "change_5d": -0.313,
-   "change_20d": 0.355,
+   "close": 3.579,
+   "change": 0.08,
+   "change_pct": 2.29,
+   "change_5d_pct": -7.09,
+   "change_20d_pct": 12.41,
+   "change_5d": -0.273,
+   "change_20d": 0.395,
    "spark": [
     3.323,
     3.269,
@@ -1035,7 +1035,7 @@
     3.607,
     3.571,
     3.499,
-    3.539
+    3.579
    ],
    "as_of": "2026-12-22",
    "is_proxy": false,
@@ -2141,7 +2141,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 1
   },
   {
    "key": "retail",
@@ -2392,7 +2392,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "china_adr",
@@ -2523,7 +2523,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 5
+   "news_count": 4
   },
   {
    "key": "big_pharma",
@@ -2763,7 +2763,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "fintech",
@@ -3014,7 +3014,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 0
   },
   {
    "key": "medtech",
@@ -3592,7 +3592,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 5
+   "news_count": 3
   },
   {
    "key": "mag7",
@@ -3679,7 +3679,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "software",
@@ -4135,7 +4135,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "biotech",
@@ -4408,7 +4408,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 1
   },
   {
    "key": "dc_power",
@@ -4512,7 +4512,7 @@
      "close": 432.31,
      "change_pct": -1.77,
      "turnover": 160000000.0,
-     "volume": 369572.0,
+     "volume": 369570.0,
      "volume_ratio": 0.72,
      "disclosures": []
     },
@@ -4746,7 +4746,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 2
   },
   {
    "key": "ai_software",
@@ -4866,7 +4866,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 4
   },
   {
    "key": "ipo",
@@ -6400,7 +6400,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 15
+   "news_count": 32
   },
   {
    "key": "ai_infra",
@@ -6660,7 +6660,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   },
   {
    "key": "optical",
@@ -6900,7 +6900,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 4
+   "news_count": 2
   },
   {
    "key": "semi_equipment",
@@ -7053,7 +7053,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   }
  ],
  "breadth": {
@@ -7539,6 +7539,16 @@
  },
  "news": [
   {
+   "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
+   "source": "Investor's Business Daily",
+   "published_at": "2026-12-23T03:56:00Z",
+   "tags": [
+    "semiconductor",
+    "ai_software"
+   ]
+  },
+  {
    "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5",
    "source": "Nasdaq",
@@ -7550,13 +7560,79 @@
    ]
   },
   {
-   "title": "US Stock Market Today: S&P 500 Futures Slip On China Chip Export Crackdown",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDFyM0JTVkxsVldNclp4TUNORDdadjN2aFVqZDhYeGNGSzZhUW8waC0tM3Q3dmxhenVMdTZQTkk0cTRsN29jTjZ5d3o2dERpYldyaFUwdkphWUp5RE1mYnV3emZkQndGZG54cHVpRkFVTmNCcXctRmZISzJPd3BMb3hhZVJwX1ZTMFNRWWU0OVQ1Zw?oc=5",
+   "title": "相場展望 12月22日号 米国株：米国NYダウ、AI・半導体関連株に変調の兆し 日本株：AI・半導体株、日経平均の上げ・下げの主力から遠ざかる傾向",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QN2RDaGdBMUg5YXA5d0VmVzR5RHhuLXpGOWtBbG1zbThVdUh1SElFVko1RElTcGw5QzI3YTNROUZZSmZxWEZDWkNuN1M4bnAxY01KOHdPQTFyekp4dVpFTDFmZ9IBaEFVX3lxTE1uLS1QakZvUzNGSlRSVlFJVU9EVjBFOUh5MjVXTXZZYk5kYlpOVDlES2hsRGd1bktieHZQVE04SW9YWjBTajlVT1lGZVctM0N4QzI4SFZ0dFNiUnkzV1V5OFRkQllKU0JO?oc=5",
+   "source": "財経新聞",
+   "published_at": "2026-12-23T06:50:44Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "半導体株 +38%、米ドル +8%、S&P500 +7%、長期債 −8%、金 −17%、ビットコイン −45%（今年）",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkVsM1pFenlESF9QY0NlbDVEeTdPWFhEUG4xME1CbzhreUFHZndCYnJEeldQSlhETXZib25hdzE0V2FtVEtjREdCUEZVdTdsY0dUUmFtbldvdjExNHR6cHNrTHA5YmViaVEzcnowZ25DdWt6aFJxTUtZUnZYVFVBM3VrcjRMNnlkWU5pbGsxSU1XZl9RTEkyaEJKTQ?oc=5",
+   "source": "Moomoo",
+   "published_at": "2026-12-23T04:46:53Z",
+   "tags": [
+    "semiconductor",
+    "crypto"
+   ]
+  },
+  {
+   "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+   "source": "Reuters",
+   "published_at": "2026-12-23T00:22:05Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "【先読み東京市場】NYダウ反落し18ドル安、輸出規制の強化で半導体関連に売り ナスダックも反落",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BYVRwM3FuRkpRd3dXaVpUMWo4c2FrZDA4UmhEWG5xUFUxdzdtcFZ0QzZMM3ZHSGlWTWFrdmdRSGRqcENNOUh6QWZvc0VvRXlyN0tuVQ?oc=5",
+   "source": "日経CNBC online",
+   "published_at": "2026-12-22T23:27:36Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQUpadEhIWF9ONElpX2VkVEtQdXRpT0VtdTdQbk5zRXRuQi15YlkzT3k5WFBkUmswZ0QwVFhoSkpTRGNJWGxicHRIVjlEeG1LN0pMYm0ydzJjYi1ycS05TWFrWktZU25RZC0taEJWRWZXU3N4NHRkVHFUNXViNEhxcnMzbHhUVHNreC1xLV9yS3BIalpR?oc=5",
    "source": "Yahoo Finance",
-   "published_at": "2026-12-22T13:10:45Z",
+   "published_at": "2026-12-22T23:14:02Z",
    "tags": [
     "semiconductor",
     "china_adr"
+   ]
+  },
+  {
+   "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+   "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published_at": "2026-12-22T22:45:00Z",
+   "tags": [
+    "semiconductor",
+    "china_adr"
+   ]
+  },
+  {
+   "title": "Stocks Fall on Concern Over Chip Curbs, Oil Drops: Markets Wrap",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-22T22:05:38Z",
+   "tags": [
+    "semiconductor",
+    "oil_gas"
+   ]
+  },
+  {
+   "title": "ダウ平均は横ばい ナスダックは大幅安 半導体に売り強まる＝米国株概況",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oUURxcVhjb0oxUzhraDRPSGtDYzdJT1lRazJUNjJoTjFPcXhmc0o1bVo2a29yTzFlaHNmSURMNU1UN2VHZlVSRTZuTEJ0ZnctLS0xLVFkTzVoaFd1WFJZLQ?oc=5",
+   "source": "株探",
+   "published_at": "2026-12-22T21:35:00Z",
+   "tags": [
+    "semiconductor"
    ]
   },
   {
@@ -7570,6 +7646,53 @@
    ]
   },
   {
+   "title": "ダウ平均は横ばい ナスダックは大幅安 半導体に売り強まる＝米国株序盤",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QbTV0QjByeVYwVUpnSVFnRGNlaTlRb29fVV9tQmhMYmkzeE40WWdhcUs0UkE3RGstNlRQTHp5NFZ3U2R4cmxOU25QcHVpMHk4STlBdTVRWEpINlljZzBVWg?oc=5",
+   "source": "株探",
+   "published_at": "2026-12-22T15:57:00Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "(NEXT FUNDS) S&P500 半導体・半導体製造装置35%【346A】：株価・株式情報（夜間PTS含む）",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fd0J0MHladHBKQ2VUazR0SkxrcjVOLUJXdHEwbUNUamNuOC1SLW5RWk42eloyU2FHZ0FSQk9ST3o2VWw4UFh3alNBaDVrMUhRNFE?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "published_at": "2026-12-22T11:06:38Z",
+   "tags": [
+    "semiconductor",
+    "semi_equipment"
+   ]
+  },
+  {
+   "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXNtRTZRUl9VdElYbkM4RnRtdFUtSkRzTVdSYW5vejg2V0NfVk5nNlJfOWc5OEozRFZjTUZRMzNjWXZ0QWFKM09DcDQ2dmdYVzlRbjd1bVFaTEJxSHJyRmxqTG1mQkNBMVZINWx0RWk1WU1sQ0dTRFFpYklVd3dseGQ4bDNqTktyS3d1WjhTeC1YRWwweUo4?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-12-23T04:42:00Z",
+   "tags": [
+    "ev_autonomy"
+   ]
+  },
+  {
+   "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNEdMLVZ6Zml0NHpQcjdtSVYtdllENmZ2bHM1OERKWEtDb0VLX2dxT1p1Z21QaUYwclFOeU0zeXNfQVVEbG9odlNSdEpRR19tSlg1R0FSWUNCYlFZek5MV2dpX1VaakE2aUZvRzAzc09wUHExbFppZ240aDVPVU10UjQ5WWRnZmtrT3NoM0xjN0hXaHF1SFFNZUZ3NDJ6MXRRR2J2ZU0wT0JFdkRF?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-22T22:28:00Z",
+   "tags": [
+    "semiconductor",
+    "ai_software"
+   ]
+  },
+  {
+   "title": "NYダウ、小幅反落し18ドル安 半導体・AI関連の下落が重荷",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tRUl0ckQtNEYzQXcxcXFmUkg5cUkzelA2ZUdCVUxOelNwQ0wwUzYtM2g3MHN1UWNNT1pybG9ObDdZaXRJUVhxTURSREU5dWdwNUx1aTBfdHJReEJBMkM4LW9MZUt3Q2x1QUlPdg?oc=5",
+   "source": "日本経済新聞",
+   "published_at": "2026-12-22T21:20:08Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
    "source": "MarketWatch",
@@ -7577,25 +7700,6 @@
    "tags": [
     "ai_software",
     "megabanks"
-   ]
-  },
-  {
-   "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5",
-   "source": "WSJ",
-   "published_at": "2026-12-22T19:45:00Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzgtOEhzeUFYYU5ETnFMY194VUdwcWJoZmxJby1JYlJwanRwM05FZk1iX3llQWxHNzNaR25hbThWN1dMbEZNdEptUmNhZWhrYm5DTkd6dUdKWE9nR2pjVHRyX216YkZmU2ZhU2s3akR2dG9TelViYWR3T1JnY2cwLXZwMUNMRDlSUGd6eVFKREZiMmtJMmxSNmZRRGtnN0VyYlpGYl9hTml1ZnVMY1VFQ3BlNmVFZnU1bEE?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-22T19:42:00Z",
-   "tags": [
-    "space",
-    "ev_autonomy"
    ]
   },
   {
@@ -7609,291 +7713,200 @@
    ]
   },
   {
-   "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRkNRb09aMVNiZlBVdUo5eGpOdUxyZGNsMG81M2QxTFNoVXhPbUM2bUozMEdmemk0ZktMMDhaMTRqdnFEenYxR0hjTlE5YUlQaUdpMkhGY3gzaEZPeVcwdWZBQmdWU08xVXA5dVU3V09mY2tPRTVXLXNZS2t4QUxac1Axd29wTkVIcW5nWlhnc3FZR2c?oc=5",
-   "source": "Yahoo Finance",
-   "published_at": "2026-12-22T14:24:35Z",
-   "tags": []
-  },
-  {
-   "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-22T09:39:35Z",
+   "title": "NYダウ一進一退で始まる 半導体輸出規制、NVIDIAが一時5%安",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mMDdFTUZXVUR5ZGt6aWZiTUFaUnV3elU4VVFMNGVnZWpTVFhFZXc1dzdQMjlZZ0tMX3JpekQwUl9fNjZ0a3BZdGhjRUhfNE1nSXI1YUFVTG1CcWRRb3FmUW5MdWhvQ2RBUEhIUg?oc=5",
+   "source": "日本経済新聞",
+   "published_at": "2026-12-22T15:10:57Z",
    "tags": [
     "semiconductor"
    ]
   },
   {
-   "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnhHaDE4RlZxekQybHducmE0Z3lMQlR0enRWZjhSU0dLOWxiRWtTQjJ1bzRVRXNDWDdKWEsyOWtMNWR3Rk9iT3JJOEtDZ1pJTW1kMl92akgyT0FBNGlLN01xSzM2bGdlTVliQjdGNU1yNTNsWlZRVmNMckdsNUxLV3dyYkV0ckkwRTEwUHZhNWpKeTlGU004TTFkZlJhaENIa0JfSlUzdw?oc=5",
-   "source": "Kiplinger",
-   "published_at": "2026-12-22T21:10:59Z",
+   "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+   "source": "Bloomberg.com",
+   "published_at": "2026-12-23T06:59:00Z",
    "tags": [
     "semiconductor"
    ]
   },
   {
-   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "source": "CNBC Top News",
-   "published_at": "2026-12-22T21:06:10Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "米S&PがNVIDIA格下げ、内部統制に不備 目標株価下げも相次ぐ",
-   "url": "https://www.nikkei.com/article/DGXZQOGN22CKT0S6A221C2000000/",
-   "source": "日経速報",
-   "published_at": "2026-12-22T20:59:49Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "2 AI Stocks That Crushed the Mag 7 in 2026 - More Upside Ahead",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGJ5UVhFdGRSUV95eEJZVDc3bDBRZHhhQ0haX21zRFE0ZFFTMEIwWHlmcnAwVXdJZjBMNmZpTGg0UnJ0SGtxQmlIOWw5cGN6ai1ZLTkwWkxfdG1hQ1NrSG1Gd3Ftc1o3dHpEeEFpUGxDNWl5cHNKVHNNcFU3ZWthTjJaaHBwOG8?oc=5",
+   "title": "Quantum Computing Stocks Sold Off. Are They Buys for 2027?",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNXpRZnltU3V0Qjh2Vzc0eTFDRTA3VHZqT1ZZNWpvR3dlcTU3bHR6Ty1heEZBV1hQYjVEQ1dBSHdETmIzaVd0M2tPNXZjS2RGVE5BN0N2OXJuMzAzLUZHRTBpS2ZMQ2h4aW43VmVVNVpUSGJoaE5VSGhHa0R1STlNTnRSRGR1am8?oc=5",
    "source": "Nasdaq",
-   "published_at": "2026-12-22T19:00:00Z",
+   "published_at": "2026-12-23T03:43:00Z",
    "tags": [
-    "mag7"
+    "quantum"
    ]
   },
   {
-   "title": "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-   "source": "Reuters",
-   "published_at": "2026-12-22T18:22:52Z",
+   "title": "韓国の米国株個人投資家、暗号資産関連株からETFへ…仮想資産投資の比率25%→5%",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yWUFnODNscTJiNTNTaVFwdkNyT3l4TVdPZkNQSFlSOVpGbjV4ODZlS0xCWW1iNTFUV2lKQVZrX2pLUWFDdHdCMFZNNG1SY0p3RzJSaXpRVkFJZTY5cDhua1VwdnRWbmxpSDZMTHJXRW1QamV0?oc=5",
+   "source": "BigGo ファイナンス",
+   "published_at": "2026-12-23T01:55:00Z",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "title": "S&P500・オルカン 最新情報。23日は一服、半導体セクターが輸出規制法案の可決で下落する",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wd0VxaGNBRGI4M294QVQtSzQ5WXBMX19jSWoyc3NiX29VeGNpUmpKcU1jRzJ1UGdyR2pyVWE3cG12ejV2RDRhMUc2T1hsQWV5Nk45T2NYZ1ZtRjdNUnp2U2ptekgzaW9BWmh2eGRIYnNqNjkzcm5JZG8tQUgycVk?oc=5",
+   "source": "Business Insider Japan",
+   "published_at": "2026-12-23T01:30:00Z",
    "tags": [
     "semiconductor"
    ]
   },
   {
-   "title": "Stocks Decline as US Export Restrictions Weigh on Chipmakers",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVGV1WktscEdoN2pwVG01MkJNOVNScWs5eWVEMFNjSXh5aUF6ZHJCUE5PV05wUU9xckw3bUVpOXdFdFdMT1ZDa3U3X19oeUxnUXhsQ3RPWmRrdW9PSHdLX2ljdHRCSjhBU2Zmck1rZlB6a0czZVNTNldHSGt2ZzdjQUVYbmhOVUdMcXB0MWktSQ?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-22T17:50:00Z",
+   "title": "米国株情報＞エヌビディア、Ｓ＆Ｐが「ＡＡ－」に格下げ―輸出管理でガバナンス懸念(ウエルスアドバイザー)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNHREdlhTdWtNZHNfRDctaXpoRW0waHlZRlU0ajJGbHpCZkNLWnpfSFh6WTk4XzlxMkFVY2dzb3RFTkM2REhHemxCTGtCTlRaTTJBTUVtNnRwYXNaV1FTX2xzQXBiZDMtQ05tX3hNcDhCcy1uLUw2N1VhenB3UlVjeFBFWTloVE0?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "published_at": "2026-12-23T01:20:54Z",
    "tags": [
     "semiconductor"
    ]
   },
   {
-   "title": "Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-22T17:29:40Z",
+   "title": "ニューヨーク株式市場、半導体規制法案・エヌビディア格下げで下落…ナスダック1．1％安（中央日報日本語版）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02SFJaRXcxVXRWOXNGSnJlQWFmS2RRWGptSlA0QWZRVC1nV2Uyd09pNldpRWVFX2owNFN3RVJZWUJjMVBwaE1jcVgzRlhCYkpwcEFBajNrallZOFF2TFNxVXZmYzI0TkdDNnpubks2OXpXOEl2dzl4ZFpPQ1JvalU?oc=5",
+   "source": "Yahoo!ニュース",
+   "published_at": "2026-12-23T00:57:45Z",
    "tags": [
     "semiconductor"
-   ]
-  },
-  {
-   "title": "Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/goldman-traders-see-pension-funds-ctas-supporting-s-p-rebound",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-22T17:23:53Z",
-   "tags": [
-    "megabanks"
    ]
   },
   {
    "title": "Stocks Pressured as Chipmakers Retreat on US Export Restrictions",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbkVmOUZkSm9kR3pPaDZ1VVFwRmN6Sm44X0dreVNUV0dKSTUtVklvVEl0WFg1YmJJak1RbEhBTmE1OF92Z2pGOElSbVFLNjBFNktUR2ZRQzVZUC1RZ3lMMHJ0ckRPckNSakdfbjlhZUZIYVRQZ0VtMjVsa1VNeGJrZXFXeHhUS0lfWER6cGd6cXY2V1Bh?oc=5",
    "source": "Nasdaq",
-   "published_at": "2026-12-22T16:49:00Z",
+   "published_at": "2026-12-23T00:23:00Z",
    "tags": [
     "semiconductor"
    ]
   },
   {
-   "title": "2 Financial Stocks to Buy That Beat the S&P 500 in Every Bear Market Since 1980",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeUxudHphNkE5N1NUX3owdm92X01CVzVqMEFJbGhRMWpqLTlKc2hmaU9uclNtazBBZVRqSEZmdUFrcmlBWkVWS2tWUmRMOWtFbVZsUENMa3k4akU3cmdPX0k2V1M3VnZvRXl5c0hiT0lPYlIwSzhRQ2tCaEVkd29VazdKS0FRcm0wekFBdFVRcE9DdkE?oc=5",
+   "title": "Stocks Retreat as Chipmakers Fall on US Chip Export Restrictions",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHZmUHFJQzdiWm9wcWdacVR0ODMzYTlMZEt2M2gwc3FVZGRqWjdRRVcxNHowRVh3ZWtRZXJVS2VUc0JCOFFwOTI1TEhxUExBS0VJS1llby0yeDhsaGtLVUQzNG83d21mVmhJOGZtRGJZYVpFNEdTN0hLaUVzZ3lyejhpQU5rSXh2QzBuNUJvX1pvaWJK?oc=5",
    "source": "Nasdaq",
-   "published_at": "2026-12-22T12:20:00Z",
-   "tags": []
+   "published_at": "2026-12-22T23:12:00Z",
+   "tags": [
+    "semiconductor"
+   ]
   },
   {
-   "title": "Anthropic stock sinks 4% on its first day in the Nasdaq-100",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEUzZlVNdDNwNU9DM0owRUdtZERKYkJ2WmhMMW5aR05EZk1HVHpGYmI1ZVd0YmtVMnRydHNxcHg5WS1WWG9abVMteERYM0JjM0tsemUyd0MwVk55Rjl6N1l3eWxiWGxVcHV6bEd3cThJcXlLaGd6alZCZ0VmbG1YeXVZd1AzMkhsOGRfcHVjaE9NNDNhcTNSV3k0cnIwdi1hQUNETkl2OXFxSVd5MUNqQkQ1X0dySk5uZGc?oc=5",
+   "title": "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUFRYThHeGRJWGR5LVRkQVc2UGdtXzRONi05RC1VREc4VHUwcF9zVDVXNFRfSTU5STV1WTZaRXFDMC15NXRpUGhfd2xjcGJIWHZXbTBiMV9RLXpwMlYzVGxUVkZ5N2hPWE5kR2Ixa21SaDhZWE5SbmdZWUJhUzR4TE9uRmI3TzRvamNQY0paYW5DRzhweXRtMFhCM09XbFdTeHprMjV6RmJWNWpWUHBFdVlnMEFBZll4VDVESXg1RGRFOTBvalRpQ3JlUE5iZ2JLUExILTdtVnp5eWlqUy1WSGptTVBrZ3hIU3pV?oc=5",
+   "source": "The Motley Fool",
+   "published_at": "2026-12-22T23:08:28Z",
+   "tags": [
+    "space"
+   ]
+  },
+  {
+   "title": "米国株式市場は反落、議会が半導体規制強化法案を可決／海外市場動向(フィスコ)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFFXRXBLeFZlcW96LTZGeERXbXZydlEwVHo2LXdBZ2NhdnBXbUV5MWNlanpfTUphZ21PeU9Ea2lCVFI5c2hpQU5rMVRWR0hGTEdleS1TMlBfdlNza0tUS2RmNlc1N2I2dlV5R1FNdkRUV3dRMVNQMjRBcTNnd3FYUm5uSUc2dWc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "published_at": "2026-12-22T22:52:43Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "米国株式市場、半導体下落もＳ＆Ｐ５００構成銘柄の過半値上がり(ウエルスアドバイザー)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ0VaRU5zekY3WWZjc1lCV3MzZnFuN3dGWlpxZVhNTUhpZGgtUmFMajR4eDVlai1NYUUxOVZsZDc4VTBUNTkxNmNMTzBpbVJCZ3NrS1RxN0FRM2lZZWJYMEpmQy1FMEdKRVdsYURzTVlDWlNjU0JIQTFabVpFQ08wTFRVQkJOWGc?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "published_at": "2026-12-22T22:45:23Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "米国の半導体輸出管理法案が可決、ナスダックは271ポイント下落、フィラデルフィア半導体指数は4.57%急落",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9idEFSS01ZeHBPRmNtbGYzMEtJUlE0NUJYS0lYdk5OVDFiT0IxU3lOVTlJLWR2djdWN0JUNEk4ajQ2MjIyck1YYkVMMDVNU1AtT09SX21tVWd1R1hVNFpQUURUd2xoMURETndMdGlzcG5WTDU1?oc=5",
+   "source": "BigGo ファイナンス",
+   "published_at": "2026-12-22T22:35:00Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "米国株は反落、半導体輸出規制の強化を懸念 (朝の材料チェック)",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtdk1WUUh1X2ZKLWdQdjhSamZ6dWRUSWh3YlpDaXFpUzdHYnZOYmlLZjY0NU9RdGJEelZmQ3FBSVR2a0sxX0RsX0FGQW9DeHVKNmRfeVp3?oc=5",
+   "source": "QUICK Money World",
+   "published_at": "2026-12-22T22:20:00Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zd0hqSjFuSXMybjRkdUhqN0ZZdHpjZnhMampCTGs1d0kyYko1dTU1ZHZEV1RKTkNKeTBGNjhpYURXM0NWa1duWjR3QjlfLWdMbTRsYWZKV3J0Z1o5WWZz?oc=5",
+   "source": "NHKニュース",
+   "published_at": "2026-12-22T22:01:00Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "ＮＹダウ終値、１８ドル安の４万９７８１ドル…半導体輸出規制法案の可決受けＡＩ関連銘柄売られる",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80Xy1HMlZKN0JkT3dnbk9nNE91MFF5OW5CUk9UTjRHdXpyMG8xeTJSWS1HcGN0d012YUUxNDJ3ZkFEYm1OeHlvSW4yS3RFUDNwbUdOTlZHZFNqRU1sZGpjMXNQRlk?oc=5",
+   "source": "読売新聞",
+   "published_at": "2026-12-22T22:00:00Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "米国株式市場は反落、議会が半導体規制強化法案を可決（22日）(フィスコ)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb281alFhTHJjckEyY2NDc0pjYmU2YTFsak1xSHRGNnBNRGZnX2lxRl91Qno4Um9vWHM2YTQxdksxNXVkMmtHeGVpQjdNUS1UMVZzZjNjSzh2V2NpOHo2VndfV0ZpbVh4TVhoM0FOQnk3SldKRXZoMUNWTmpkZlZENHNMVGN6aGM?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "published_at": "2026-12-22T21:53:36Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "米国株式市場＝5営業日ぶり反落、半導体輸出規制とエヌビディア格下げで",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbURFLTVNTnZIdC1wdFUyV3F2QnhxQ0M5YlpUY0RkZ0ZmQXlvR3lqQm9tUm5tUUQ3aEtHaTFmMnFkT09CUzNWZFNQZVhqRFRCRE4tbThxMFpvd0YwcFFuRFlLMnBUREUxbFRNZUVxUkJBcmxLbVZxM0JkZUMyVFBOZURxSHBCNHVWUjFrUi1wTEE?oc=5",
+   "source": "Reuters",
+   "published_at": "2026-12-22T21:47:54Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "22日の米国株、5日ぶり反落―AI輸出規制法案とエヌビディア格下げが重荷",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DRFRnc29uX21iMnUzZDVaUE41b2FqNUVsUWY4eDlPaERqVkcwQmI1b2t6WUkwdXlXNFFrTjNUSnJWLUdoVEpzVUwwOXBmdUZscDdPM3F0c3hiSkZGM19PNWJVb9IBaEFVX3lxTE45QzJUcENIWURfaWtDcXpTSzVxMGJMWmpBU2NVQnktLVhYaDNlbW1UZUpPblNEODZqcGk2VlduZ2VuNzNtUEJkWlBuMWdHNTlveDBzcUFSZFhvX0psbXh4UjloMm5oVzdS?oc=5",
+   "source": "財経新聞",
+   "published_at": "2026-12-22T21:39:53Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "米国株式市場＝5営業日ぶり反落、半導体輸出規制とエヌビディア格下げで（ロイター）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RXzFFZGNzeFZYWVVHWVpJMmR1Rm1sSnJhY1RLTDJaQTBJU0JQZm9BdUo3YWEtRTRrV0NmU1BPRHNJM2o5NXp5Nk1fek12XzFwRzNkcHpRcWp4WTZ5ekJ6SDVMTHVrMUY4aGhmOFgxaGswVDBvckt2WXl5T3dHZ0U?oc=5",
+   "source": "Yahoo!ニュース",
+   "published_at": "2026-12-22T21:26:58Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "Anthropic stock extends losses after Nasdaq-100 debut despite flurry of product announcements",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONFdwSG1ld05ueXhQX1RyVDFKQVo3RFIwY1hzZDBpSXp2akhsYThFNUxDaVBxd0pUam85UmRaRFlaZzhFZnN3MXhPaWRENUVYZ2V1eTN5OG95UjZyb3J4MWhVM3d1Wk5JdDBSMndZa3JwQlZZdmFzdXgteU02LS1EbGJPVXQ1LVFPMEdfTWlSQ2htTXlQSFE0NHdGSUxObzF6bTU4NHoxQjRkSktqWUxJU1VkakozRm8yLXdjRmxSSF9qeWZPcThPU2oxR1VnQzhaTVlZVnl0VzA3RS1mZWNhUDBSbDZ5Ymdr?oc=5",
    "source": "Yahoo Finance",
-   "published_at": "2026-12-22T09:31:07Z",
+   "published_at": "2026-12-22T19:47:42Z",
    "tags": [
     "ai_software"
    ]
   },
   {
-   "title": "Copper Slips Below $12,000 as Tech Stocks Slide in Risk-Off Move",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-22T03:43:20Z",
-   "tags": [
-    "metals_mining"
-   ]
-  },
-  {
-   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "source": "CNBC Top News",
-   "published_at": "2026-12-22T02:48:32Z",
-   "tags": [
-    "china_adr"
-   ]
-  },
-  {
-   "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "source": "CNBC Top News",
-   "published_at": "2026-12-21T23:25:01Z",
-   "tags": [
-    "megabanks"
-   ]
-  },
-  {
-   "title": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-21T22:06:56Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "What China Is Doing to Save Its Stock Market",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-22T22:00:59Z",
-   "tags": [
-    "china_adr"
-   ]
-  },
-  {
-   "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaEhDNDlXeFRlcFE1anRhNU5Mcy0yckdRYWw0S2cxWFFkWTVuSVRvcU0xWlhPYWNjdHBSXzUyWUZFUlNDUmpYUnZ3X2JCNFRCUjVhUkw1aEZtNk5QU3FYSkJWZHlkeDBtRHgyNk9obmdwcHpsWHhwQW55ekFQQUNlN2FIT0xFX0NfbjZtdQ?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-22T21:50:00Z",
-   "tags": [
-    "ev_autonomy"
-   ]
-  },
-  {
-   "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-   "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-   "source": "CNBC Top News",
-   "published_at": "2026-12-22T21:20:44Z",
-   "tags": [
-    "space"
-   ]
-  },
-  {
-   "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-   "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published_at": "2026-12-22T21:18:00Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "Australian Stock Market Today: ASX Futures Edge Up On Oil Spike And Inflation Focus",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2dNbmdwVEFnX2xOT3laVmRYMllWUklLM1JOcllnNTV3b1VSQ3FJUGVianBUck9kaGw1MWNIUzhfY1FkSTJDMmFFVEw4RVBkdmFhTEZnM1B5WjNnRER2WUZMakpOdmNvVzVwT1Q5c0VmdGYzZUU2OGpPY3ZqdXFEUXBVMlR3MERBUW1ENFBCdGswZnZRSDdNdGpVRUthb3c?oc=5",
-   "source": "Yahoo Finance",
-   "published_at": "2026-12-22T21:12:50Z",
-   "tags": [
-    "oil_gas"
-   ]
-  },
-  {
-   "title": "メタ「Muse」、AI同士がスケジュール調整 データのSNS広告活用も",
-   "url": "https://www.nikkei.com/article/DGXZQOGN22CMT0S6A221C2000000/",
-   "source": "日経速報",
-   "published_at": "2026-12-22T21:06:04Z",
-   "tags": [
-    "internet_media"
-   ]
-  },
-  {
-   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-   "source": "CNBC Markets",
-   "published_at": "2026-12-22T20:56:26Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "2 Beaten-Down Stocks That Could Bounce Back in 2027",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ3p0dEJSMm5SVmlBZFFzZm0xT1g0STd3dy1jbUtzZHIxNHBYVXFrWDBnMDZDQ3IzQ3ZYV2RQNWw5cG5OSDFxU3MtRExvNVc0MWl4RnQtdHRxZVZsRUFlMDlHQWVybURuSm1iaFE5VTdpSGlUbGlHWkl2Wll5d1ltUA?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-22T20:50:00Z",
+   "title": "ニッセイ NYダウ高配当株式トップ10インデックスファンド(年4回決算型)＜購入・換金手数料なし＞の基準価額・投資信託情報",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TY0taQld1UmhCbGtZYS0xSURkT2VIQXQyMjhtc2JMUGlXM0F6dUFXV0tPZ2VCUTNUbTlFSGJyenZXN290aTVrVkxMeFNQZm03al9ncg?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "published_at": "2026-12-22T18:37:53Z",
    "tags": []
-  },
-  {
-   "title": "NY商品、原油上昇 中東懸念が根強く 金は続落",
-   "url": "https://www.nikkei.com/article/DGXZQOFL22CTA0S6A221C2000000/",
-   "source": "日経速報",
-   "published_at": "2026-12-22T20:44:44Z",
-   "tags": [
-    "oil_gas"
-   ]
-  },
-  {
-   "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-   "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published_at": "2026-12-22T20:19:00Z",
-   "tags": []
-  },
-  {
-   "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-   "source": "CNBC Top News",
-   "published_at": "2026-12-22T20:17:23Z",
-   "tags": []
-  },
-  {
-   "title": "Starbucks is once again betting on its social media buzz to draw consumers in",
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html",
-   "source": "CNBC Top News",
-   "published_at": "2026-12-22T20:15:02Z",
-   "tags": [
-    "internet_media"
-   ]
-  },
-  {
-   "title": "SpaceX Lands Starship, Completes First-Ever Double Catch",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-22T20:06:41Z",
-   "tags": [
-    "space"
-   ]
-  },
-  {
-   "title": "米ステーブルコイン大手サークルCEO、規制法で「市場での利用広がる」",
-   "url": "https://www.nikkei.com/article/DGXZQOGN21BFV0R21C26A2000000/",
-   "source": "日経速報",
-   "published_at": "2026-12-22T20:03:54Z",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-   "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-   "source": "CNBC Top News",
-   "published_at": "2026-12-22T19:55:42Z",
-   "tags": [
-    "homebuilders"
-   ]
-  },
-  {
-   "title": "RBNZ Reviews Operations to Prepare for Cyber Threats, Shocks to Economy",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-22/rbnz-reviews-operations-to-prepare-for-cyber-threats-shocks-to-economy",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-22T19:41:24Z",
-   "tags": [
-    "cyber_security"
-   ]
   }
  ],
  "disclosures_session": [
@@ -8190,6 +8203,24 @@
  ],
  "disclosures_after": [
   {
+   "code": "CEG",
+   "name": "Constellation Energy",
+   "time": "2026-12-22T17:19:32-05:00",
+   "title": "8.01 Other Events",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/0001868275-26-000134-index.htm",
+   "items": [
+    "8.01"
+   ],
+   "tags": [
+    "その他の重要事項"
+   ],
+   "tone": "neutral",
+   "move_pct": 0.08,
+   "move_basis": "ah",
+   "ah_price": 280.02,
+   "ah_time": "2026-12-22T19:55:00-05:00"
+  },
+  {
    "code": "BX",
    "name": "Blackstone",
    "time": "2026-12-22T16:17:38-05:00",
@@ -8203,10 +8234,10 @@
     "Reg FD開示"
    ],
    "tone": "neutral",
-   "move_pct": -0.2,
+   "move_pct": 0.04,
    "move_basis": "ah",
-   "ah_price": 114.03,
-   "ah_time": "2026-12-22T16:40:00-05:00"
+   "ah_price": 114.3,
+   "ah_time": "2026-12-22T19:20:00-05:00"
   },
   {
    "code": "AFL",
@@ -8222,10 +8253,28 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": -0.93,
+   "move_pct": 0.0,
    "move_basis": "ah",
-   "ah_price": 114.0,
-   "ah_time": "2026-12-22T16:30:00-05:00"
+   "ah_price": 115.07,
+   "ah_time": "2026-12-22T17:20:00-05:00"
+  },
+  {
+   "code": "VST",
+   "name": "Vistra",
+   "time": "2026-12-22T17:16:15-05:00",
+   "title": "8.01 Other Events",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/0001140361-26-049274-index.htm",
+   "items": [
+    "8.01"
+   ],
+   "tags": [
+    "その他の重要事項"
+   ],
+   "tone": "neutral",
+   "move_pct": 0.36,
+   "move_basis": "ah",
+   "ah_price": 148.76,
+   "ah_time": "2026-12-22T19:55:00-05:00"
   },
   {
    "code": "AWK",
@@ -8241,10 +8290,10 @@
     "その他の重要事項"
    ],
    "tone": "neutral",
-   "move_pct": null,
+   "move_pct": -0.0,
    "move_basis": "ah",
-   "ah_price": null,
-   "ah_time": null
+   "ah_price": 153.24,
+   "ah_time": "2026-12-22T17:05:00-05:00"
   },
   {
    "code": "RJF",
@@ -8298,10 +8347,10 @@
     "その他の重要事項"
    ],
    "tone": "neutral",
-   "move_pct": -0.44,
+   "move_pct": -0.34,
    "move_basis": "ah",
-   "ah_price": 34.3,
-   "ah_time": "2026-12-22T16:54:16-05:00"
+   "ah_price": 34.33,
+   "ah_time": "2026-12-22T19:40:00-05:00"
   },
   {
    "code": "KBH",
@@ -8317,10 +8366,10 @@
     "決算"
    ],
    "tone": "neutral",
-   "move_pct": -3.36,
+   "move_pct": -3.33,
    "move_basis": "ah",
-   "ah_price": 37.4,
-   "ah_time": "2026-12-22T17:00:00-05:00"
+   "ah_price": 37.41,
+   "ah_time": "2026-12-22T19:55:00-05:00"
   },
   {
    "code": "BWXT",
@@ -8336,15 +8385,15 @@
     "その他の重要事項"
    ],
    "tone": "neutral",
-   "move_pct": 0.95,
+   "move_pct": 0.77,
    "move_basis": "ah",
-   "ah_price": 138.85,
-   "ah_time": "2026-12-22T16:20:00-05:00"
+   "ah_price": 138.6,
+   "ah_time": "2026-12-22T19:35:00-05:00"
   }
  ],
  "disclosure_counts": {
   "session": 15,
-  "after": 9,
+  "after": 11,
   "edgar": 1,
   "ah_unavailable": 0
  },
