@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "date": "2026-12-24",
- "generated_at": "2026-12-25T07:39:21.635293Z",
+ "generated_at": "2026-12-26T07:15:41.166797Z",
  "sources": [
   "yfinance",
   "S&P500構成銘柄のウエイト: SPDR S&P 500 ETF の保有比率（2026-12-21時点）",
@@ -2012,7 +2012,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 3
   },
   {
    "key": "cyber_security",
@@ -2174,7 +2174,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   },
   {
    "key": "software",
@@ -2600,7 +2600,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 2
   },
   {
    "key": "fintech",
@@ -2751,7 +2751,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   },
   {
    "key": "quantum",
@@ -2969,7 +2969,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 9
+   "news_count": 2
   },
   {
    "key": "oil_gas",
@@ -3111,7 +3111,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 5
+   "news_count": 2
   },
   {
    "key": "regional_banks",
@@ -4427,7 +4427,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 0
   },
   {
    "key": "medtech",
@@ -4994,7 +4994,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   },
   {
    "key": "metals_mining",
@@ -5201,7 +5201,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 4
+   "news_count": 5
   },
   {
    "key": "ai_infra",
@@ -6104,7 +6104,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 2
   },
   {
    "key": "dc_power",
@@ -6164,7 +6164,7 @@
      "close": 444.82,
      "change_pct": 0.4,
      "turnover": 47000000.0,
-     "volume": 106628.0,
+     "volume": 106633.0,
      "volume_ratio": 0.22,
      "disclosures": []
     },
@@ -6508,7 +6508,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 10
+   "news_count": 4
   },
   {
    "key": "optical",
@@ -6767,7 +6767,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 4
+   "news_count": 2
   },
   {
    "key": "semi_equipment",
@@ -6920,7 +6920,7 @@
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 0
   }
  ],
  "breadth": {
@@ -7406,43 +7406,33 @@
  },
  "news": [
   {
-   "title": "米国株式市場、ダウ・ナスダック上昇も半導体製造装置株に売り(ウエルスアドバイザー)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSG1JcUVuSEVReEpiRzMzcWdJWmFXYm9uVFFxaHpmRmp1RVVPNHUzV3RDaE53MUk0bVBEXzB4MnNld3pnVWZ2RDlpMGdJZlI1R2pOY2p3Q3lidk5UWHlHTFlhdXRIbTRDNzhfdS1RVUdCakYzSEZKTWZxX1JMdlFyLWVKakQtRms?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-24T22:49:40Z",
+   "title": "Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically Cheap, but Comes With an Enormous Catch",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOXlCM2dINTZ4R3Q5cUZPX0hSWkNldUYwSG9xYkx0SEhaNTZIeHQ4N0cySXBPRGlLZTQ4ZlB1NER2aUFXZG9UZVpMekNGTzF5cUFFdl9KbGhRd19acmxWeGdnQVIxR2l1X1lJTG5JY09BcTVoS2thcGVibUZMSDNFZi1YaEFhTFU5eWtiN0FnTk5DRVdJT1RHRVZoMWJtTmZ5X0ZGb29JeUUwdmFGMEIyY3RqOUg0RTJXSllUYw?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T13:41:00Z",
    "tags": [
-    "semiconductor",
-    "semi_equipment"
+    "fintech",
+    "retail"
    ]
   },
   {
-   "title": "(NEXT FUNDS) S&P500 半導体・半導体製造装置35%【346A】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fd0J0MHladHBKQ2VUazR0SkxrcjVOLUJXdHEwbUNUamNuOC1SLW5RWk42eloyU2FHZ0FSQk9ST3o2VWw4UFh3alNBaDVrMUhRNFE?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-25T04:40:06Z",
-   "tags": [
-    "semiconductor",
-    "semi_equipment"
-   ]
-  },
-  {
-   "title": "米国株、主要3指数がそろって上昇スタート メモリー・光通信株は逆行安",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nQ3lBcEtnNzdTN25zN0w1cnNTZWhVc1NUQ25rQUl2dXo3QTRKLUNHQ0x6aWFxUlIxdzJ6NExHMjUwZFdRRWxGRkkzY0JSekl5aldFaklEazZTUEdOQ3lvS0NJUFFrQUhHR3FDb0tjb1FoQkF2?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-24T16:25:00Z",
-   "tags": [
-    "memory",
-    "optical"
-   ]
-  },
-  {
-   "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+   "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
    "source": "Bloomberg Markets",
-   "published_at": "2026-12-24T00:06:52Z",
+   "published_at": "2026-12-25T11:06:16Z",
    "tags": [
-    "oil_gas",
-    "metals_mining"
+    "megabanks",
+    "china_adr"
+   ]
+  },
+  {
+   "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQlZaQmZoaEltN1VKTndFUzZRUVpEd045MmxDMUQya0pudXFCRXRELU1kcnlTUXNSSkFDR3kxc2d0MXdVRi1sdWNsRzBYOFRuc0EzLUlNQS1RaFE3Q2E4WEdUdmp5OFNWNjdIU090MjdKTnJxUWpuUWN0TEczcFZWbTR3?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T11:03:00Z",
+   "tags": [
+    "ai_software",
+    "space"
    ]
   },
   {
@@ -7453,44 +7443,6 @@
    "tags": [
     "megabanks",
     "crypto"
-   ]
-  },
-  {
-   "title": "クリスマス前日に米国株が前倒し取引終了 ダウ平均は432ドル高、半導体株は輸出管理法案で軟調",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13MWV5N1k0X2NYVGh1RWpTTWpvOUxlN0xUb1QyWE1zbmIySlN4TnBTOHdGNW1uMDVHaXhzMzA5LVIxWEE4Q1dSRTZpYzM1Y2dZSDJHRHhRWkRib1piSDhGekNnYjMwdTFYOHZjblFXdDZkZlJW?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-24T22:25:00Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVR4WFdQTFZfQ21OZkIxNWxINTE4X0xPN3B0YVRLTDlhRVFHWGNXU3h2djZiYmtDSVpWMUpkckZ5aDB6ODR6MVlERUo0M1p3RnRZa0dCSEJKb1V4VU9pSlFqSUpvQzBKSjhKYUZyZkxmWXkydmNoUW9kNEh0bWJYSkRKa053SmlqaWluT1VZVm5YVzZP?oc=5",
-   "source": "Yahoo Finance",
-   "published_at": "2026-12-24T22:24:47Z",
-   "tags": [
-    "semiconductor",
-    "space"
-   ]
-  },
-  {
-   "title": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTV9QSjcybVA0ZnY4dm9fNkJ2MHhTMEktMDJrRk8zYkRWZkd3cXZpODY3VWlwcjFuMEJMWExFZG1NS3Z0cnFiRlVOb0pXMzhMdHY1TXJDUGRtSzZUMmhFb01EekNmU2lndzd4ZERqa1JvcWNYWW9hOXl1a1hmMktXQVQzQWhSRl9Lb3UyZ1l0ZVlKeWNoSTJ6NUpnZDRrQkFzbGEtX1o1bUdrZHNQMFlvbHo1Umk0UXNORWxHT18xOWRIMXhxRnhqaVIybWM2NjZkMjhjZlc2Y0VuS2M?oc=5",
-   "source": "The Motley Fool",
-   "published_at": "2026-12-24T21:58:29Z",
-   "tags": [
-    "metals_mining",
-    "china_adr"
-   ]
-  },
-  {
-   "title": "NY株式：NYダウは432.69ドル高、原油安や対中貿易休戦の延長合意を好感",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTTUdmTTJlV0tqSmx2WGxsckhqTDlZUXRpektRQlZLcF9CTjlPdGpsTF9zQWF3aUZSdGlfUTlLV1dQaHBhXzRKNjBqYnhlb1ZSUXpjQ3F4dU1iZzhjMERtRw?oc=5",
-   "source": "株探",
-   "published_at": "2026-12-24T21:16:35Z",
-   "tags": [
-    "oil_gas"
    ]
   },
   {
@@ -7524,209 +7476,48 @@
    ]
   },
   {
-   "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-25T05:08:12Z",
-   "tags": [
-    "china_adr"
-   ]
-  },
-  {
-   "title": "ウォール街の2027年米国株見通し、金融危機以降で2番目に大きな対立：S&P 500目標に2000ポイント差、金利経路も分裂",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zb1A3QnREdkNzNHBwS1I1NnY3cFhMS1pjR2FSdF9yTE1MYVVENi1Ec1lRVzUwX1BJT3BDd2Nvcjh5SHZlbEVJVTh2SndTc1hrOVdUYTRxdEduUDQyZDZpU0UyanUzVWhBMkhfckVDVlMzbGFM?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-25T04:25:00Z",
-   "tags": []
-  },
-  {
-   "title": "米国株情報＞ケーブル・ワン、ニューヨーク証取が上場廃止通告(ウエルスアドバイザー)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWhpZl81TXUzUDBuQzhkbnZ3WDdYMDg3YVJQQ3RxWk81WVZPT1k4YUhVX25kNFJocU4yNE9CZ1lxX0xhN0lGTlZlMUdEZXpoejNpWV90UGkxbWM5bDNIZXI5OU5YNGxSSGhwZnc0bmYyUTF1OVVhNkVUV1BVZlkyZVdpaEpja0k?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-25T01:17:28Z",
-   "tags": [
-    "ipo"
-   ]
-  },
-  {
-   "title": "米国株主要3指数がそろって上昇、記憶チップ株は終盤に急落、中国系株は全面高",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ldi1kTmdsclRaSGFhTVl4TkNMOGtSbjR4QWkwRHdMZWlZdk1Wczd2NV9nYWF6OVhhaWJhQ29GaTB3V0RJVmhzVzlmb3VVZ01GWXdyRzB2Mm9fdjZIcEJtT2F4YmE2UFdDV0lfNXZEVGYxcTJO?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-25T00:55:00Z",
-   "tags": [
-    "china_adr"
-   ]
-  },
-  {
-   "title": "Why USA Rare Earth Stock Rose Today After Initially Being Down Big",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaW1VOTQxRXRhdEthazNZNlVaZGEtcEg1UExtT0NObXRBTHFtUktsS0toWGNlUms0NjFxempMc25qc2ZPVFU3S0ZrRHFXa01MSVVzWWdWUzhoVmtVMDhIcFNaandGUTBsQ3JwXzNSenZqU2xYV21BUmRBOGJONzJWUVdaaEpjN05UaFRidEJRa21US0o4b25VOE5TWlhxQ3M?oc=5",
+   "title": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEktXzJTcTUyb3hmLTFNY2t5OEp4Y212MVp3OHBROXRKZ293VUo1b0dFYmMtNG14VjEtQ0h3RjRLRFZJYTJKZl9rbzJWMXppY21GYXVyemdVQ0dwNndSZ0dwQUNRR0lXS2dESXlUaTcyQ2ptSWV1b3J4eXlrM2RVMk5XT0NDQV9kdHROYk1RczAxRXVBRGtGXzVMRC1HZ3ZfQUFzQ1F1bXJ4UQ?oc=5",
    "source": "Nasdaq",
-   "published_at": "2026-12-25T00:35:00Z",
+   "published_at": "2026-12-25T13:55:00Z",
+   "tags": [
+    "megabanks"
+   ]
+  },
+  {
+   "title": "Does GH Research (GHRS) Have the Potential to Rally 123.11% as Wall Street Analysts Expect?",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhLN2RlRy11d2wxY2dEa3FvUFZVMnRQMU8wOWxGYUtFNHNBVGJXSUg0U3RYZFh6dXd4R0VnaEVsWjI4SHptM25CREVWUzdzaXB3Z0RDVmVOa3BrTERsN3dvVFBrQ1ZZRm9QR1otQVhwRDc3TlBlaVdUSTFyMzVGNHU5VnVSVUxRQkJpX2dFYTMyX3pyaThtbmdVMlZWeGk0UnZ0WUhNZC0xdkMx?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T13:55:00Z",
+   "tags": [
+    "megabanks"
+   ]
+  },
+  {
+   "title": "USA Rare Earth Stock Is Down 42% in 2026. Bargain or Trap?",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcWI3NTNUVVZEUEdSQzNvYXB3UkYzcFVTNEJaSVhXWXhZQ050bmpMbV9COWFRMkMtMENhNmd0MHcwUk5BZ2tsek44Uk9RQzlpaVgzUlZyTlA4UGd1T0psQm9nMW1jZ2R4VkJ2eW1qbHItQzA0Y0RsNzlfZnhJRWMzTWZsbk9FSTZs?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T13:50:00Z",
    "tags": [
     "metals_mining"
    ]
   },
   {
-   "title": "米国株式市場は続伸、原油安や対中貿易休戦の延長合意を好感／海外市場動向",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kNXMyS0EwY2pQTjUxNDBISm9NRmp0V2k1VUVDc2o5clBnQTY3d21ZR01HcHZjaUEtY3hSRVhOVDdIdlJwdHZnc3o1ejNIRXFHNm9OWW10N09DMFFTd2FIR3Jn?oc=5",
-   "source": "株探",
-   "published_at": "2026-12-24T23:11:29Z",
-   "tags": [
-    "oil_gas"
-   ]
-  },
-  {
-   "title": "米国株式市場は続伸、原油安や対中貿易休戦の延長合意を好感／海外市場動向(フィスコ)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU0JCTldvbG5BM2Z2OUFES3VyZzBMUWNaTXJtcVNqY0o1cHRWS1dhdlpuSDZHclNlZTZoWTJNTWFUcTM3d1VaTW5PZFFtdnBnenJxSk53UTB1a0RtclZ3US13VTJoLVRMQXJrQlduUXZBV2RCVklGY3I5RV9XUjVlaktmT2hiZ3c?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-24T23:11:29Z",
-   "tags": [
-    "oil_gas"
-   ]
-  },
-  {
-   "title": "Stocks Supported by US-China Trade Truce Extension",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUtBY213TEZJTlF2d0xlazV1Z2l1VkNOM2s0b05LRmQ3TUJfcGdaM3E1R3JwWkR0Z1BERFBpMVBRNzN2c290YjR4eS1YeF9FTkYxNkQ0RnpLanZpTGlhTkM1QWo0aDFWaF9wS3RKSnh5Sk1feXl4bHQyRjZRb0lBUnJoVzc2Zw?oc=5",
+   "title": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVZUVTZDVVhsaXEzVUh2UkVTTmJRRDdOZEVfMS1WT2pyNHpEQ0dhZ0plZlIwT29Pd2tGdzZ3MGRfaE90Qk53YldlUHpYbU8xWWJhakcxNC12dUdHcU52d2hkVVV2d2JEX05NRjF0WHNUYl8yNElzSEhLT0FrYnlOQUQ3cE1uZlRVTWRQajBRU2x5MnVa?oc=5",
    "source": "Nasdaq",
-   "published_at": "2026-12-24T21:53:00Z",
-   "tags": [
-    "china_adr"
-   ]
-  },
-  {
-   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-   "source": "Reuters",
-   "published_at": "2026-12-24T21:39:47Z",
-   "tags": [
-    "megabanks"
-   ]
-  },
-  {
-   "title": "米国株式市場は続伸、原油安や対中貿易休戦の延長合意を好感（24日）(フィスコ)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazZXeDJsdmZwbU5ocjd2V0o3d1N3SHppZVpUZmJLVEZRSXpYajNiOGlhd0xLSkxhUU9LQ0haWWVyR0UtVnl1RTBsMEgyeXo1a0RPSkRLbkxUOFNyWGpVZDUtaXZDTWMxMWtGVU9jMGtaNjhMaEVraDZFRjBmc3FOcWJ0YmszRFU?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-24T21:14:39Z",
-   "tags": [
-    "oil_gas"
-   ]
-  },
-  {
-   "title": "ナスダック1.48%安、エヌビディア主導の上昇一服 関税警戒とAI懐疑論が再燃",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5pNTdhVUVyNG95RkdtMnlCTW9sTm5hUkJQaFJHWmRIQkhhOGxqNXNfS3BZU3JkNHRudGV6cWxxaWJfRG1GcTQ3RVhNRDZmQWNwWng3cktFUkQwM2VQWnFHWkpXLXVVVEJlUGJMN0lmTGl1R1JV?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-24T21:10:17Z",
+   "published_at": "2026-12-25T13:04:00Z",
    "tags": [
     "semiconductor"
    ]
   },
   {
-   "title": "Stocks Climb on Tech Strength and Easing US-China Trade Tensions",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1gwRjdCQ3lpZDBOdVFYbGxuWHhpdThqaUtINmVCTnF5V2wtZDJBbVZJQlRhbDQ4bzFDcGJpa0dXb0VONzhxWEZ5Zm1GOUJlbGoyNGtrbGN2Vm84eXNxV0hpeEttNDFHLTFueTdjNUVwczJCOHhIU29KTW9rQ3lQa2xEcnRUTUEyc19DVUNrRzR6NE5sbDRaNQ?oc=5",
+   "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRHEwcjNRNTdUVDVCNkdTN1NtN1BIc1dBOXdIcG9UZGhyR0UtV2ZDTmVuanppamFzTTU2ZE5YZG54d1FaLW1YR0tXVlBuN3VYQ1ExRHdoT1hYNl9hYVlyZDY5dTU2bWVPRG16MXBnV1RZdmV4cV9MVWNMdnAydGJNSlRqYVdTZ3NOaDdRZ3dfUmgtcGs4RHZ1RUpFVVhIOVRQNTlGMk1BOWFFZ3VwUVE?oc=5",
    "source": "Nasdaq",
-   "published_at": "2026-12-24T20:40:00Z",
-   "tags": [
-    "china_adr"
-   ]
-  },
-  {
-   "title": "Stocks Rise After U.S., China Extend Trade Truce",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
-   "source": "WSJ",
-   "published_at": "2026-12-24T20:16:44Z",
-   "tags": [
-    "china_adr"
-   ]
-  },
-  {
-   "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-   "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published_at": "2026-12-24T19:08:00Z",
-   "tags": [
-    "space"
-   ]
-  },
-  {
-   "title": "米オセイックのストラテジスト、2027年のS&P500は10〜15%上昇と予想 FRBの追加利上げ2回なら見通し再考も",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1ZDFlTEthUEpHU29ZcTE5S0FlZzgxLW5sT0puVW56Qjd3RTRjMDEzcWlDbS1CT05kdWxzR2FpV3BBQnRaRmlQR0VIZmtYWFVtejVMN1R4SnAwcTBfN2JmNG9md3BvV1JlQkMybXZFS1lEdVZi?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-24T19:05:00Z",
-   "tags": []
-  },
-  {
-   "title": "S&P 500 Year-End Rally: Why ‘Normal’ Is Good News for Stocks",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRktMWFlWOGNUMTd3RndFZkVPVmpBeGhtUHFHUlA4ZEV4YUxzd3hNUmo5UHhOcHRjLWtoSHRfQXJSektNaHhCeEx3aDAwYmFiYkE4SWZrY0JLRDFyM2VaNmpwZTVIM1lfVVExZTRuejYwVkt6U3RCangydTBqRXpveXlDdEJfNWFPOTU2eWJ4WktodUVfVWNSdg?oc=5",
-   "source": "Barron's",
-   "published_at": "2026-12-24T18:26:00Z",
-   "tags": []
-  },
-  {
-   "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-24T18:14:50Z",
+   "published_at": "2026-12-25T09:30:00Z",
    "tags": [
     "megabanks"
-   ]
-  },
-  {
-   "title": "Should You Buy Berkshire Hathaway Stock While Bank Stocks Are in a Bear Market?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0tUdFdxZzBIZ0NUM29ualBUOVVIQ1RnbDRsM2wwaVdXdWpoNFpac25CbUMyenV2U003NGpRakNZVUR4d280eURPUHl2YWZVVDRJMF9HS1lCRnVrQWJibXhLclFZbUhtelR4N3cxOHEyMmtmMUY1YTNDOUJSM25VRkNqSWRVeVBOeDRuMU9lM3ZuNlRaR1dBYkpiMjQtRG4yU1dYUF9jUFM?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-24T17:35:00Z",
-   "tags": [
-    "megabanks"
-   ]
-  },
-  {
-   "title": "SpaceX、7日にナスダック100採用へ パッシブ資金から最大約4.3兆円流入の見通し",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zYnpOTE5vbUhQVEdaMlc2ZVVtRFhIQWNRQ2dkbzZGMUpZVGxGVUYwZ0JzZjFHQWp6SVBkNkswWW1ocjB6UXVFRnlEUjVkOUg3TVJZY0t6eF84QnJLc21WcE9qNklvbEUxQ1JSRW53dnh2Y0xW?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-24T17:23:49Z",
-   "tags": [
-    "space"
-   ]
-  },
-  {
-   "title": "Stocks edge higher following US-China trade truce extension",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-24T16:16:58Z",
-   "tags": [
-    "china_adr"
-   ]
-  },
-  {
-   "title": "〔米株式〕ダウ続伸、270ドル高＝ナスダックも高い（24日午前）（時事通信）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yWWZXLUQ1MTlhTUdXbUtRMlFlZzhQY3RMWHdzbndTekN2LUZ5MGFqMXNwa2Y4dkJXN3QzZ0RKZGJEX1gzekJHOUJ0clpUWEN2M2U4dFI3bXZFLVVhaGJiamJwVE15SjNfejAxMkdEVGJYNDlILW5hLUl3bFEya1k?oc=5",
-   "source": "Yahoo!ニュース",
-   "published_at": "2026-12-24T15:30:14Z",
-   "tags": []
-  },
-  {
-   "title": "◎〔米株式〕ダウ続伸、２７０ドル高＝ナスダックも高い（２４日午前）",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxdHhkcFBibVhrNV9ES0JrdUNkZ3FueWQySEhMRGdMaVNGa3loME5oakl2dDRWejVBRm1hUWQ1WVZ1REV2SHB3aUptTHdxXzItTDNSVA?oc=5",
-   "source": "時事通信ニュース",
-   "published_at": "2026-12-24T15:12:00Z",
-   "tags": []
-  },
-  {
-   "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-24T10:31:09Z",
-   "tags": [
-    "china_adr"
-   ]
-  },
-  {
-   "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-24T03:02:48Z",
-   "tags": [
-    "semiconductor"
    ]
   },
   {
@@ -7739,31 +7530,217 @@
    ]
   },
   {
-   "title": "上海株大引け 反落、米半導体規制に懸念 カンブリコンなど安い",
-   "url": "https://www.nikkei.com/article/DGXZQOFL256A10V21C26A2000000/",
-   "source": "日経速報",
-   "published_at": "2026-12-25T07:16:12Z",
+   "title": "Ciena (CIEN) is a Top-Ranked Momentum Stock: Should You Buy?",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0hyMTgyeFpwdy0yc3lhMlBSNnpUWHFJWTdHME5UWll5SnV6dnowUnpjVEZObjFhZmMzYjhselBOSWZleWluZHdnLXlLSV95b2tJY29tbGNRTE5fQ253Y1ZvbXdia3JGLTExSm9kTnM2SDRJWlIySWY0QTFEYzBzbnFmNUZESm8yNmMw?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T13:50:00Z",
+   "tags": [
+    "optical"
+   ]
+  },
+  {
+   "title": "Here's Why Hecla Mining (HL) is a Strong Momentum Stock",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdkRTU0tBSl9uSUgyejRGM25TUUoyTHFSb3h0U2dmODRQR05Wb1dsd25fN2JkM2k0aGt3aTB2VW9qZnRIYzdwQWZPZUZZcVYtU083NTNlMVlQU0RXRjRzbTJxTkkyQ3FubkhQZTM4cGR2a2ZCdEdTZm85U0R5WmNJV2ozbmdJUQ?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T13:50:00Z",
+   "tags": [
+    "metals_mining"
+   ]
+  },
+  {
+   "title": "AI’s Build-Out Reaches “at Least 60% of the S&P 500,” per Steve Eisman. Index Holders Own the AI Trade Regardless",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYWR5b2VyTEV0VEhhLTJfbDFicU5RTExHdU15aW1aVGVNSTFLYUYzclo2VmxfbW1RejlGeXZvT3FMNnVjam1OSTBieXdza0ExWXQ4Qk5uaGNiWVduRjJDN2ZzQkxrWjYzaUttZ0V3Z21jWXd5eFFMUi1oNVNLaDFnRk5qRkJVM1UzdGxNYV96SHBFQjBxR2VzWlFjcUpMMm8zdS1VanFWMGJ3aTJYaHY0SUdNaWxFWEo0RXZjelBod3ZDTm51VFJqdEhaazZuZk5l?oc=5",
+   "source": "TIKR.com",
+   "published_at": "2026-12-25T13:03:19Z",
+   "tags": []
+  },
+  {
+   "title": "バンガード・S&P 500 ETF【VOO】株価・チャート",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1reGE0VEVSMmd3UXM3eWhSTDVsM19sV0pjMnBiMjV2aWtjXzVRTlZFWTl1d0hfLWRCZ1B3WXhxUUN2MkhVbWQ4a05iZURpcURFWEUxaXFGLVdlWFk?oc=5",
+   "source": "Moomoo",
+   "published_at": "2026-12-25T11:43:45Z",
+   "tags": []
+  },
+  {
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published_at": "2026-12-25T11:30:00Z",
+   "tags": [
+    "retail"
+   ]
+  },
+  {
+   "title": "Is Nvidia Stock a Buy Right Now?",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhcl8zRHFndUptNXNBYmVYVWNsNjIxb19qUER3RlNjZmxJUG5DY3l6OG5rQTFHSDVzOWxzMDdYR3JHTHduTVRuaVQ4LXBnZlhhSHc1eW9vWUVuZWVvdHh3dzBPRFN0QThaZUJzYQ?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T11:20:00Z",
    "tags": [
     "semiconductor"
    ]
   },
   {
-   "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjF5WXNTQ3JabGpIalVLaHpDVWtLWGh1VWVtT1UyMWpwQUZTVTR6Q1ZONnVja2xQaGFqSHNqNGQ4YUtTX1Q4dEFCNGFKbnZyekhnTHM1RWtSaGxvX3M3dWxONUN5Q0pIRi1jTVZBQ0I3aGdvR2psb09NVWh5Z1FjM0hhY19MdGROT2k3NGRnWWlzTWZuYlNZMkV5Um9ReFVocU1OZy1vRnVSZFRKdnJBTC1EODNrcnQ1ZEo4NG9fbmpmeFRUUU52SnFkWW1QdGEySnJnMHd6aw?oc=5",
-   "source": "The Motley Fool",
-   "published_at": "2026-12-25T06:11:02Z",
+   "title": "Here's What I Think Sandisk Stock Will Be Worth When 2028 Ends",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWDdqcGRMLVJNMWtHZ3p6c0xrdkEyRXZ2SEo3UHlleEhBWkpRZXVMbmFMM2xWY0tHMEdBXzBHLUxPT3M3QXgyekxESGFxeHk0UTE1ZFJMdUkxT2RHR0ItdGk2cHhMUDRnb3FDbEZFejlVY2Y0U3hpSVQ3U3FBNmllczNldDZqal9Rdm5PeE9EMU05dzI5cGpYRg?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T11:13:00Z",
    "tags": [
-    "semiconductor"
+    "memory"
    ]
   },
   {
-   "title": "MAXIS 全世界株式(オール・カントリー)上場投信【2559】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xSWxxalI3TmVNN1IyLW1hX1ZCUW1Od0dwTkNxM0twMHZuYm1WdHVZdUNmRTcyZmlhNVBlUWNvQnFIOTc1Yl8tdlhHd1JIYUVtTGc?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-25T05:45:21Z",
+   "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-25T11:10:06Z",
    "tags": [
-    "ipo"
+    "oil_gas"
    ]
+  },
+  {
+   "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ0hFOGFTTS1abDFncERXTHFCZ29makZtMUNOR2VkYjdONWJvaDlXZXg5cE1zZ2lqYVJPQm5yT1U1aFBSTUpkcjhIX2pGWThwSzhqTGE1M1VTMk00clZ0WWtHbVFHSGlxMi0wdzAtdzR6MTF0d3dEU1d5VXA3RUpjaEVFWTJhTkZuSGR3?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T09:30:00Z",
+   "tags": [
+    "mag7"
+   ]
+  },
+  {
+   "title": "S&P500先物に11万枚の売り偏り！米金利5%台の米国株・BTC予想",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wY2RsXzQtZzIwalZXVXRTeXhFcm9FNlZ3cUJ4enBMQ2RFMU9GSzJRVkpMcXJzMGlsdmZ3dnAyN1praFJYV0drUFpaYm4wQTltcUVUZjdR?oc=5",
+   "source": "株探",
+   "published_at": "2026-12-25T09:12:08Z",
+   "tags": []
+  },
+  {
+   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+   "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-25T02:26:05Z",
+   "tags": [
+    "metals_mining"
+   ]
+  },
+  {
+   "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+   "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published_at": "2026-12-24T21:03:00Z",
+   "tags": [
+    "ai_software"
+   ]
+  },
+  {
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-24T16:34:28Z",
+   "tags": [
+    "cyber_security"
+   ]
+  },
+  {
+   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-24T13:43:10Z",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-24T06:07:43Z",
+   "tags": [
+    "oil_gas"
+   ]
+  },
+  {
+   "title": "📈 VOO（S&P500 ETF）+0.60% ついに損失から徐々に利益へと回復しました！以前は評価損の状態でしたが、現在株価は680.68ドル、平均取得単価は676.61ドルとなり、小幅な黒字転換に成功しました。 このところ市場の変動が大きく、長期投資には忍耐力が必要であり、短",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenZzSGxBQzRmRlAwMC0tMHYtVlc5TUlua3FScUpmYWttei1lbnprNERIQml2UHhGMFF0bHJjMUh0NktqdmFGZnlDd2MxV0NDVEszbnMxV1lhMllOSkZtYjN5N2paOVlBVi1iODRlLVhFY2xkOXAxckEya0lFMWlBem5mT2ozZUh0MHl3YUdrQXMxX1Bh?oc=5",
+   "source": "Moomoo",
+   "published_at": "2026-12-25T13:32:52Z",
+   "tags": []
+  },
+  {
+   "title": "Birchtech Q3 Earnings: 3 Takeaways",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04a2F4YnV1c0VadmtEeWtXRi1wZlpZRUJRZXpvY1I5amNoWlg3Mk9kTE5uMnBqTEhSOUxtZzVmOFdQVUEzWVotdmN6aTlzMFZHcUFPNTg3bElTQlhFWlNCWGF1RWVkc19oLVJwSV9RLVFZVXc?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T12:57:00Z",
+   "tags": []
+  },
+  {
+   "title": "MediciNova（ナスダック：MNOV）のような企業は、成長への投資が可能な立場にあります。",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNlhyaVlHb2xXUkF3VzZYX1p5TWJ2RzhwVjFMX3VjU09tQ2FGckVfMDVVSEdpbVkyZEthaS0wUFRWdDFVNWY0R1BXX3UyZG1LSDlKNDNzZHIwMGM4VE84QkpPZ3lkVjVmNEI3VVQxNkFtRjZMWndzX21Qcmg1cVVhWHQxQVl5a2ZNY09udURsZDk3UmpUZ05ZT2JMUUdRRTlqa1ptOUI0eUQ?oc=5",
+   "source": "Moomoo",
+   "published_at": "2026-12-25T12:21:09Z",
+   "tags": []
+  },
+  {
+   "title": "ウィブル証券、米国株信用取引の取引時間を拡大",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aMXpfZ200Z3NOMU1EMXA2UHZ6dlBYMk51ZFg3aGloOXowY2MzN2lQeGd3dGVqRzJzUm9hTW1IOE81U2o0eERjTUZ1X3N4RkJ3V2lRVUVLVWQ1aTZyd3FrU0pkRk14VVVQa1FXQmdwYzlHZw?oc=5",
+   "source": "Infoseek",
+   "published_at": "2026-12-25T12:10:03Z",
+   "tags": []
+  },
+  {
+   "title": "3 Winning AI Stocks to Double Up On for 2027",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNUGJrY21JQmMwUHpWaUVKeEZiUHo4NTBUcXdkdDJiVVBqQTlQZDhtVnlOQ1lHNm1YaFYxeVRxMFhVT0ZQQ2VVbmsxVUczS1dLc24wb2FoZTF2VFVvUjdoZ1h6MW9ZSWJGNnVURXRzZGg?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T09:43:00Z",
+   "tags": []
+  },
+  {
+   "title": "Micro S&P500先物(2703)【MESMAIN】株価掲示板｜投資家のコメント",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41a1hNbW9pQ0NDczQ0dlNhcDZJWVR2QXpNRUpiZ2lodVdXM05BeU1UdkVLV3NXSS03YkF1c1N0enluQlFHSFRoek5lLXhNc2IwUGc2MnlRYXdSazc5WURyNTJTcWI?oc=5",
+   "source": "Moomoo",
+   "published_at": "2026-12-25T08:22:29Z",
+   "tags": []
+  },
+  {
+   "title": "米国株週間騰落率トップ10 2026年12月21日-12月25日",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcW9CUlNOZlR5c3ROQnVjaFBJVDRiZDQyX2JJQV9aYTBrNHh4TXJlUkZLaHVlTENNT21yZ2RzeExVRF9MbnJ2bWhfZW5NM0JyMGVpZlZfdU96LVQwUjdRaFd0dVhoSC1oRnNBREhtdTlTNEJuLXpLd0wza0dUQlpDQmNVc1FwVHRnNVUw?oc=5",
+   "source": "Moomoo",
+   "published_at": "2026-12-25T08:15:00Z",
+   "tags": []
+  },
+  {
+   "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+   "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-24T16:44:04Z",
+   "tags": []
+  },
+  {
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-24T16:11:59Z",
+   "tags": []
+  },
+  {
+   "title": "Stock Market Week Ahead: Why January Is Critical",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSTItalU1RTJLaHJCbmZpUFZ3WFNNY3pEMWM0aWM1bUJuOXFTNjJvS3pDVDdrYW5KMTd0b184YVNtU0g3WGlfemlpSHNfNHl3SnVDS2p1ajQ1ZzVMcmJUX00yOFZfYnBReWJ2LTNzTkl2NEZRdVF3RGk2OEQ0WTdlT1ZycWVDQkZlM2FpUHYwVlNzQm5yNHBJYXZvMF9kMC1fT0FKMzF0eWI?oc=5",
+   "source": "Investor's Business Daily",
+   "published_at": "2026-12-25T14:06:00Z",
+   "tags": []
+  },
+  {
+   "title": "Here's Why B2Gold (BTG) is a Strong Momentum Stock",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSDJPOE5fZ2wwM3B1dmJGUmFnMUhnZkREbkRyNlQyenlNejFXaWw4NTVvRERmcDUzTW1CV2RsTE9tckh4QlVobjZVdzdFalBMYTRzZjd6VTFramctVFA3aGlWZ092b2FuS1ZVdTllUWJBd1o5OEtFcnB1SVkxTjljaDFn?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T13:50:00Z",
+   "tags": []
+  },
+  {
+   "title": "Oracle (ORCL) is a Top-Ranked Momentum Stock: Should You Buy?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcnhuRHQ1ek9zZ0k4WXZXeFJDUmxOWEJkMElNVm5Qci1YZ1dMMW5FTG1fcF9KbTZHNVZXY1dBNnktcjZmQ0lFclE4OElTbURPUVJ3SGRBektpNkl3QXBKU2c0czhBWUVxTlFFck1UdE5LWXFWV3dHTE9HSmt4VVo3YjR6X3p3ZklFVV9PYw?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-25T13:50:00Z",
+   "tags": []
   }
  ],
  "disclosures_session": [
