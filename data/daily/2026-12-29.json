@@ -1,17 +1,17 @@
 {
  "schema_version": 1,
  "date": "2026-12-29",
- "generated_at": "2026-12-29T22:01:03.995840Z",
+ "generated_at": "2026-12-30T07:53:33.363584Z",
  "sources": [
   "yfinance",
   "S&P500構成銘柄のウエイト: SPDR S&P 500 ETF の保有比率（2026-12-28時点）",
   "GICSセクター: Wikipedia「List of S&P 500 companies」",
   "米財務省（2年債利回り）",
   "SEC EDGAR（8-K）",
-  "RSS（Google News 米国株、日経速報、Bloomberg Markets、CNBC Markets、CNBC Top News、MarketWatch、Google News Markets）"
+  "RSS（日経速報、Bloomberg Markets、CNBC Markets、CNBC Top News、MarketWatch、Google News Markets）"
  ],
  "warnings": [
-  "一部のニュースを取得できませんでした（Yahoo Finance）。"
+  "一部のニュースを取得できませんでした（Google News 米国株、Yahoo Finance）。"
  ],
  "comment": "S&P500は-0.34%、NASDAQ総合は-0.61%、NYダウは-0.05%。エネルギー・ヘルスケアが上昇を主導し、コミュニケーション・不動産が軟調。テーマでは「サイバーセキュリティ」(+2.71%)が強い。「暗号資産関連」(-2.76%)は売られた。VIXは15.55（+0.12）、米10年債利回りは5.06%（+2.8bp）。",
  "quotes": [
@@ -59,12 +59,12 @@
    "ticker": "^IXIC",
    "category": "us_index",
    "close": 24936.33,
-   "change": -154.2988,
+   "change": -154.3008,
    "change_pct": -0.61,
    "change_5d_pct": -0.32,
    "change_20d_pct": 1.87,
-   "change_5d": -80.9473,
-   "change_20d": 457.1211,
+   "change_5d": -80.9492,
+   "change_20d": 457.1191,
    "spark": [
     24800.0508,
     24689.0098,
@@ -85,7 +85,7 @@
     25028.9609,
     25187.1504,
     25090.6309,
-    24936.332
+    24936.3301
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -173,12 +173,12 @@
    "ticker": "^RUT",
    "category": "us_index",
    "close": 2686.33,
-   "change": -5.8604,
+   "change": -5.8599,
    "change_pct": -0.22,
    "change_5d_pct": -0.35,
    "change_20d_pct": -2.36,
-   "change_5d": -9.3303,
-   "change_20d": -64.9304,
+   "change_5d": -9.3298,
+   "change_20d": -64.9299,
    "spark": [
     2766.0601,
     2781.24,
@@ -199,7 +199,7 @@
     2688.78,
     2701.3999,
     2692.1899,
-    2686.3296
+    2686.3301
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -211,12 +211,12 @@
    "ticker": "^SOX",
    "category": "us_index",
    "close": 9634.8,
-   "change": -190.2734,
+   "change": -190.2705,
    "change_pct": -1.94,
    "change_5d_pct": -4.85,
    "change_20d_pct": 2.08,
-   "change_5d": -490.8232,
-   "change_20d": 196.0869,
+   "change_5d": -490.8203,
+   "change_20d": 196.0898,
    "spark": [
     9883.1904,
     9626.7998,
@@ -237,7 +237,7 @@
     9831.2695,
     9743.25,
     9825.0703,
-    9634.7969
+    9634.7998
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -286,13 +286,13 @@
    "name": "S&P500先物",
    "ticker": "ES=F",
    "category": "futures_vol",
-   "close": 7452.5,
-   "change": -27.75,
-   "change_pct": -0.37,
-   "change_5d_pct": 0.51,
-   "change_20d_pct": 1.38,
-   "change_5d": 37.75,
-   "change_20d": 101.5,
+   "close": 7455.0,
+   "change": -25.25,
+   "change_pct": -0.34,
+   "change_5d_pct": 0.54,
+   "change_20d_pct": 1.41,
+   "change_5d": 40.25,
+   "change_20d": 104.0,
    "spark": [
     7415.25,
     7414.75,
@@ -313,7 +313,7 @@
     7441.5,
     7494.25,
     7480.25,
-    7452.5
+    7455.0
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -324,13 +324,13 @@
    "name": "NASDAQ100先物",
    "ticker": "NQ=F",
    "category": "futures_vol",
-   "close": 28007.25,
-   "change": -177.5,
-   "change_pct": -0.63,
-   "change_5d_pct": -0.6,
-   "change_20d_pct": 3.35,
-   "change_5d": -170.25,
-   "change_20d": 906.75,
+   "close": 28020.75,
+   "change": -164.0,
+   "change_pct": -0.58,
+   "change_5d_pct": -0.56,
+   "change_20d_pct": 3.4,
+   "change_5d": -156.75,
+   "change_20d": 920.25,
    "spark": [
     27563.25,
     27415.0,
@@ -351,7 +351,7 @@
     28142.5,
     28272.5,
     28184.75,
-    28007.25
+    28020.75
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -362,13 +362,13 @@
    "name": "ドル円",
    "ticker": "USDJPY=X",
    "category": "fx",
-   "close": 162.59,
-   "change": 0.684,
+   "close": 162.58,
+   "change": 0.676,
    "change_pct": 0.42,
-   "change_5d_pct": 0.56,
-   "change_20d_pct": 1.9,
-   "change_5d": 0.9,
-   "change_20d": 3.03,
+   "change_5d_pct": 0.55,
+   "change_20d_pct": 1.89,
+   "change_5d": 0.892,
+   "change_20d": 3.022,
    "spark": [
     159.611,
     160.71,
@@ -389,7 +389,7 @@
     161.609,
     161.809,
     161.907,
-    162.591
+    162.583
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -400,13 +400,13 @@
    "name": "ユーロドル",
    "ticker": "EURUSD=X",
    "category": "fx",
-   "close": 1.0621,
-   "change": -0.0077,
-   "change_pct": -0.72,
-   "change_5d_pct": -0.55,
-   "change_20d_pct": -2.85,
-   "change_5d": -0.0059,
-   "change_20d": -0.0312,
+   "close": 1.0676,
+   "change": -0.0023,
+   "change_pct": -0.21,
+   "change_5d_pct": -0.04,
+   "change_20d_pct": -2.36,
+   "change_5d": -0.0005,
+   "change_20d": -0.0257,
    "spark": [
     1.0883,
     1.0858,
@@ -427,7 +427,7 @@
     1.0703,
     1.0675,
     1.0698,
-    1.0621
+    1.0676
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -438,13 +438,13 @@
    "name": "ドル指数",
    "ticker": "DX-Y.NYB",
    "category": "fx",
-   "close": 106.8,
-   "change": 0.396,
-   "change_pct": 0.37,
-   "change_5d_pct": 0.6,
-   "change_20d_pct": 2.3,
-   "change_5d": 0.636,
-   "change_20d": 2.406,
+   "close": 106.81,
+   "change": 0.41,
+   "change_pct": 0.39,
+   "change_5d_pct": 0.61,
+   "change_20d_pct": 2.32,
+   "change_5d": 0.65,
+   "change_20d": 2.42,
    "spark": [
     104.72,
     104.84,
@@ -465,7 +465,7 @@
     106.37,
     106.06,
     106.4,
-    106.796
+    106.81
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -476,15 +476,14 @@
    "name": "日経平均",
    "ticker": "^N225",
    "category": "global",
-   "close": 59947.27,
-   "change": -297.7695,
-   "change_pct": -0.49,
-   "change_5d_pct": -2.43,
-   "change_20d_pct": -0.21,
-   "change_5d": -1491.4922,
-   "change_20d": -123.4805,
+   "close": 60755.81,
+   "change": 808.5391,
+   "change_pct": 1.35,
+   "change_5d_pct": -0.42,
+   "change_20d_pct": 0.66,
+   "change_5d": -257.793,
+   "change_20d": 399.957,
    "spark": [
-    60355.8516,
     60632.7305,
     61609.8984,
     59944.7305,
@@ -503,9 +502,10 @@
     60196.6289,
     60615.3906,
     60245.0391,
-    59947.2695
+    59947.2695,
+    60755.8086
    ],
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "is_proxy": false,
    "unit": ""
   },
@@ -590,13 +590,13 @@
    "name": "英FTSE100",
    "ticker": "^FTSE",
    "category": "global",
-   "close": 10945.47,
-   "change": 7.4697,
+   "close": 10945.5,
+   "change": 7.5,
    "change_pct": 0.07,
    "change_5d_pct": 2.44,
    "change_20d_pct": 2.31,
-   "change_5d": 260.6699,
-   "change_20d": 246.6699,
+   "change_5d": 260.7002,
+   "change_20d": 246.7002,
    "spark": [
     10695.2002,
     10785.4004,
@@ -617,7 +617,7 @@
     10802.2998,
     10907.4004,
     10938.0,
-    10945.4697
+    10945.5
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -628,15 +628,14 @@
    "name": "香港ハンセン",
    "ticker": "^HSI",
    "category": "global",
-   "close": 22383.55,
-   "change": -313.8594,
-   "change_pct": -1.38,
-   "change_5d_pct": 1.71,
-   "change_20d_pct": -1.37,
-   "change_5d": 376.9102,
-   "change_20d": -311.2188,
+   "close": 22496.09,
+   "change": 112.5391,
+   "change_pct": 0.5,
+   "change_5d_pct": 1.27,
+   "change_20d_pct": -1.77,
+   "change_5d": 281.2891,
+   "change_20d": -406.3398,
    "spark": [
-    22902.4297,
     22800.8906,
     22663.3496,
     22536.6191,
@@ -655,9 +654,10 @@
     22230.6797,
     22593.4902,
     22697.4102,
-    22383.5508
+    22383.5508,
+    22496.0898
    ],
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "is_proxy": false,
    "unit": ""
   },
@@ -666,15 +666,14 @@
    "name": "上海総合",
    "ticker": "000001.SS",
    "category": "global",
-   "close": 3553.67,
-   "change": -4.0671,
-   "change_pct": -0.11,
-   "change_5d_pct": -1.95,
-   "change_20d_pct": -3.29,
-   "change_5d": -70.5911,
-   "change_20d": -120.822,
+   "close": 3562.5,
+   "change": 8.832,
+   "change_pct": 0.25,
+   "change_5d_pct": -1.13,
+   "change_20d_pct": -2.48,
+   "change_5d": -40.5549,
+   "change_20d": -90.72,
    "spark": [
-    3653.2219,
     3667.7549,
     3664.021,
     3618.689,
@@ -693,9 +692,10 @@
     3578.627,
     3583.7241,
     3557.7371,
-    3553.6699
+    3553.6699,
+    3562.502
    ],
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "is_proxy": false,
    "unit": ""
   },
@@ -894,13 +894,13 @@
    "name": "WTI原油",
    "ticker": "CL=F",
    "category": "commodity",
-   "close": 78.74,
-   "change": -1.15,
-   "change_pct": -1.44,
-   "change_5d_pct": -3.91,
-   "change_20d_pct": -4.44,
-   "change_5d": -3.2,
-   "change_20d": -3.66,
+   "close": 78.93,
+   "change": -0.96,
+   "change_pct": -1.2,
+   "change_5d_pct": -3.67,
+   "change_20d_pct": -4.21,
+   "change_5d": -3.01,
+   "change_20d": -3.47,
    "spark": [
     86.41,
     86.99,
@@ -921,7 +921,7 @@
     81.29,
     80.93,
     79.89,
-    78.74
+    78.93
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -932,13 +932,13 @@
    "name": "金",
    "ticker": "GC=F",
    "category": "commodity",
-   "close": 3555.2,
-   "change": -47.9001,
-   "change_pct": -1.33,
-   "change_5d_pct": -2.22,
-   "change_20d_pct": -3.02,
-   "change_5d": -80.7,
-   "change_20d": -110.6001,
+   "close": 3564.2,
+   "change": -38.9001,
+   "change_pct": -1.08,
+   "change_5d_pct": -1.97,
+   "change_20d_pct": -2.77,
+   "change_5d": -71.7,
+   "change_20d": -101.6001,
    "spark": [
     3627.7,
     3679.5,
@@ -959,7 +959,7 @@
     3618.6001,
     3646.7,
     3603.1001,
-    3555.2
+    3564.2
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -970,13 +970,13 @@
    "name": "銅",
    "ticker": "HG=F",
    "category": "commodity",
-   "close": 5.4395,
-   "change": 0.0445,
-   "change_pct": 0.82,
-   "change_5d_pct": 0.43,
-   "change_20d_pct": -0.41,
-   "change_5d": 0.0235,
-   "change_20d": -0.0225,
+   "close": 5.378,
+   "change": -0.017,
+   "change_pct": -0.32,
+   "change_5d_pct": -0.7,
+   "change_20d_pct": -1.54,
+   "change_5d": -0.038,
+   "change_20d": -0.084,
    "spark": [
     5.504,
     5.589,
@@ -997,7 +997,7 @@
     5.411,
     5.455,
     5.395,
-    5.4395
+    5.378
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -1008,13 +1008,13 @@
    "name": "天然ガス",
    "ticker": "NG=F",
    "category": "commodity",
-   "close": 2.796,
-   "change": -0.191,
-   "change_pct": -6.39,
-   "change_5d_pct": -20.09,
-   "change_20d_pct": -17.35,
-   "change_5d": -0.703,
-   "change_20d": -0.587,
+   "close": 3.08,
+   "change": 0.093,
+   "change_pct": 3.11,
+   "change_5d_pct": -11.97,
+   "change_20d_pct": -8.96,
+   "change_5d": -0.419,
+   "change_20d": -0.303,
    "spark": [
     3.485,
     3.552,
@@ -1035,7 +1035,7 @@
     3.543,
     3.444,
     2.987,
-    2.796
+    3.08
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -1046,13 +1046,13 @@
    "name": "ビットコイン",
    "ticker": "BTC-USD",
    "category": "commodity",
-   "close": 48078.26,
-   "change": -886.7695,
-   "change_pct": -1.81,
-   "change_5d_pct": -2.26,
-   "change_20d_pct": -4.64,
-   "change_5d": -1109.2344,
-   "change_20d": -2341.8672,
+   "close": 48033.08,
+   "change": -931.9531,
+   "change_pct": -1.9,
+   "change_5d_pct": -2.35,
+   "change_20d_pct": -4.73,
+   "change_5d": -1154.418,
+   "change_20d": -2387.0508,
    "spark": [
     46876.6289,
     46930.4453,
@@ -1073,7 +1073,7 @@
     49297.6445,
     49236.9883,
     48965.0312,
-    48078.2617
+    48033.0781
    ],
    "as_of": "2026-12-29",
    "is_proxy": false,
@@ -1099,8 +1099,8 @@
      "sector": "エネルギー",
      "close": 162.84,
      "change_pct": 0.89,
-     "turnover": 1618000000.0,
-     "volume": 9937425.0,
+     "turnover": 1621000000.0,
+     "volume": 9951500.0,
      "volume_ratio": 0.7,
      "disclosures": []
     },
@@ -1110,8 +1110,8 @@
      "sector": "エネルギー",
      "close": 215.13,
      "change_pct": 0.9,
-     "turnover": 1227000000.0,
-     "volume": 5703819.0,
+     "turnover": 1228000000.0,
+     "volume": 5710300.0,
      "volume_ratio": 0.7,
      "disclosures": []
     },
@@ -1121,9 +1121,9 @@
      "sector": "エネルギー",
      "close": 377.71,
      "change_pct": 3.18,
-     "turnover": 721000000.0,
-     "volume": 1907804.0,
-     "volume_ratio": 0.69,
+     "turnover": 736000000.0,
+     "volume": 1949100.0,
+     "volume_ratio": 0.71,
      "disclosures": []
     }
    ],
@@ -1135,7 +1135,7 @@
      "close": 282.04,
      "change_pct": -0.03,
      "turnover": 89000000.0,
-     "volume": 315798.0,
+     "volume": 315800.0,
      "volume_ratio": 0.5,
      "disclosures": []
     }
@@ -1159,8 +1159,8 @@
      "sector": "ヘルスケア",
      "close": 251.0,
      "change_pct": 6.89,
-     "turnover": 2103000000.0,
-     "volume": 8377269.0,
+     "turnover": 2105000000.0,
+     "volume": 8386700.0,
      "volume_ratio": 0.77,
      "disclosures": []
     },
@@ -1170,8 +1170,8 @@
      "sector": "ヘルスケア",
      "close": 1350.39,
      "change_pct": 0.31,
-     "turnover": 1937000000.0,
-     "volume": 1434181.0,
+     "turnover": 1941000000.0,
+     "volume": 1437400.0,
      "volume_ratio": 0.49,
      "disclosures": []
     },
@@ -1181,8 +1181,8 @@
      "sector": "ヘルスケア",
      "close": 295.04,
      "change_pct": 0.62,
-     "turnover": 696000000.0,
-     "volume": 2358370.0,
+     "turnover": 701000000.0,
+     "volume": 2376400.0,
      "volume_ratio": 0.41,
      "disclosures": []
     }
@@ -1195,7 +1195,7 @@
      "close": 46.01,
      "change_pct": -2.19,
      "turnover": 465000000.0,
-     "volume": 10115918.0,
+     "volume": 10117200.0,
      "volume_ratio": 0.68,
      "disclosures": []
     },
@@ -1206,7 +1206,7 @@
      "close": 432.49,
      "change_pct": -0.9,
      "turnover": 670000000.0,
-     "volume": 1549318.0,
+     "volume": 1550100.0,
      "volume_ratio": 0.7,
      "disclosures": []
     },
@@ -1216,9 +1216,9 @@
      "sector": "ヘルスケア",
      "close": 295.67,
      "change_pct": -1.19,
-     "turnover": 654000000.0,
-     "volume": 2211976.0,
-     "volume_ratio": 0.82,
+     "turnover": 670000000.0,
+     "volume": 2266300.0,
+     "volume_ratio": 0.84,
      "disclosures": []
     }
    ]
@@ -1241,8 +1241,8 @@
      "sector": "素材",
      "close": 283.85,
      "change_pct": 1.86,
-     "turnover": 234000000.0,
-     "volume": 825972.0,
+     "turnover": 235000000.0,
+     "volume": 828200.0,
      "volume_ratio": 0.55,
      "disclosures": []
     },
@@ -1253,7 +1253,7 @@
      "close": 511.96,
      "change_pct": 0.33,
      "turnover": 430000000.0,
-     "volume": 838986.0,
+     "volume": 839000.0,
      "volume_ratio": 0.41,
      "disclosures": []
     },
@@ -1263,9 +1263,9 @@
      "sector": "素材",
      "close": 229.78,
      "change_pct": 1.97,
-     "turnover": 158000000.0,
-     "volume": 689663.0,
-     "volume_ratio": 0.61,
+     "turnover": 161000000.0,
+     "volume": 699400.0,
+     "volume_ratio": 0.62,
      "disclosures": []
     }
    ],
@@ -1276,8 +1276,8 @@
      "sector": "素材",
      "close": 106.37,
      "change_pct": -1.49,
-     "turnover": 301000000.0,
-     "volume": 2833006.0,
+     "turnover": 302000000.0,
+     "volume": 2835200.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -1287,9 +1287,9 @@
      "sector": "素材",
      "close": 50.77,
      "change_pct": -1.36,
-     "turnover": 346000000.0,
-     "volume": 6823536.0,
-     "volume_ratio": 0.53,
+     "turnover": 351000000.0,
+     "volume": 6910300.0,
+     "volume_ratio": 0.54,
      "disclosures": []
     },
     {
@@ -1299,7 +1299,7 @@
      "close": 88.07,
      "change_pct": -0.77,
      "turnover": 163000000.0,
-     "volume": 1855866.0,
+     "volume": 1855900.0,
      "volume_ratio": 0.42,
      "disclosures": []
     }
@@ -1323,8 +1323,8 @@
      "sector": "生活必需品",
      "close": 1056.83,
      "change_pct": 0.36,
-     "turnover": 1228000000.0,
-     "volume": 1161681.0,
+     "turnover": 1229000000.0,
+     "volume": 1163200.0,
      "volume_ratio": 0.51,
      "disclosures": []
     },
@@ -1334,9 +1334,9 @@
      "sector": "生活必需品",
      "close": 124.61,
      "change_pct": 0.23,
-     "turnover": 1489000000.0,
-     "volume": 11950506.0,
-     "volume_ratio": 0.49,
+     "turnover": 1492000000.0,
+     "volume": 11971700.0,
+     "volume_ratio": 0.5,
      "disclosures": []
     },
     {
@@ -1346,7 +1346,7 @@
      "close": 141.85,
      "change_pct": 0.36,
      "turnover": 728000000.0,
-     "volume": 5132435.0,
+     "volume": 5133100.0,
      "volume_ratio": 0.55,
      "disclosures": []
     }
@@ -1358,8 +1358,8 @@
      "sector": "生活必需品",
      "close": 101.47,
      "change_pct": -1.38,
-     "turnover": 457000000.0,
-     "volume": 4507914.0,
+     "turnover": 458000000.0,
+     "volume": 4511900.0,
      "volume_ratio": 0.46,
      "disclosures": []
     },
@@ -1369,9 +1369,9 @@
      "sector": "生活必需品",
      "close": 94.7,
      "change_pct": -0.17,
-     "turnover": 1240000000.0,
-     "volume": 13094290.0,
-     "volume_ratio": 0.71,
+     "turnover": 1280000000.0,
+     "volume": 13512700.0,
+     "volume_ratio": 0.73,
      "disclosures": []
     },
     {
@@ -1381,7 +1381,7 @@
      "close": 68.46,
      "change_pct": -1.5,
      "turnover": 248000000.0,
-     "volume": 3617505.0,
+     "volume": 3617600.0,
      "volume_ratio": 0.52,
      "disclosures": []
     }
@@ -1406,7 +1406,7 @@
      "close": 278.82,
      "change_pct": 1.37,
      "turnover": 833000000.0,
-     "volume": 2986379.0,
+     "volume": 2987300.0,
      "volume_ratio": 0.78,
      "disclosures": []
     },
@@ -1417,7 +1417,7 @@
      "close": 106.77,
      "change_pct": 0.25,
      "turnover": 177000000.0,
-     "volume": 1659319.0,
+     "volume": 1659300.0,
      "volume_ratio": 0.47,
      "disclosures": []
     },
@@ -1427,8 +1427,8 @@
      "sector": "公益",
      "close": 79.73,
      "change_pct": 0.11,
-     "turnover": 594000000.0,
-     "volume": 7450790.0,
+     "turnover": 595000000.0,
+     "volume": 7460000.0,
      "volume_ratio": 0.88,
      "disclosures": []
     }
@@ -1441,7 +1441,7 @@
      "close": 94.09,
      "change_pct": -0.36,
      "turnover": 350000000.0,
-     "volume": 3723413.0,
+     "volume": 3723400.0,
      "volume_ratio": 0.62,
      "disclosures": []
     },
@@ -1452,7 +1452,7 @@
      "close": 146.81,
      "change_pct": -0.8,
      "turnover": 391000000.0,
-     "volume": 2661877.0,
+     "volume": 2662400.0,
      "volume_ratio": 0.58,
      "disclosures": []
     },
@@ -1463,7 +1463,7 @@
      "close": 126.41,
      "change_pct": -0.39,
      "turnover": 364000000.0,
-     "volume": 2882001.0,
+     "volume": 2882200.0,
      "volume_ratio": 0.79,
      "disclosures": []
     }
@@ -1487,9 +1487,9 @@
      "sector": "金融",
      "close": 590.88,
      "change_pct": 0.29,
-     "turnover": 1345000000.0,
-     "volume": 2276224.0,
-     "volume_ratio": 0.43,
+     "turnover": 1367000000.0,
+     "volume": 2313800.0,
+     "volume_ratio": 0.44,
      "disclosures": []
     },
     {
@@ -1498,8 +1498,8 @@
      "sector": "金融",
      "close": 683.18,
      "change_pct": 0.17,
-     "turnover": 1655000000.0,
-     "volume": 2422911.0,
+     "turnover": 1666000000.0,
+     "volume": 2438000.0,
      "volume_ratio": 0.85,
      "disclosures": []
     },
@@ -1509,9 +1509,9 @@
      "sector": "金融",
      "close": 232.33,
      "change_pct": 0.53,
-     "turnover": 472000000.0,
-     "volume": 2033319.0,
-     "volume_ratio": 0.71,
+     "turnover": 569000000.0,
+     "volume": 2450500.0,
+     "volume_ratio": 0.86,
      "disclosures": []
     }
    ],
@@ -1522,9 +1522,9 @@
      "sector": "金融",
      "close": 72.07,
      "change_pct": -2.38,
-     "turnover": 946000000.0,
-     "volume": 13122570.0,
-     "volume_ratio": 0.7,
+     "turnover": 951000000.0,
+     "volume": 13199000.0,
+     "volume_ratio": 0.71,
      "disclosures": []
     },
     {
@@ -1533,8 +1533,8 @@
      "sector": "金融",
      "close": 166.79,
      "change_pct": -0.69,
-     "turnover": 664000000.0,
-     "volume": 3983453.0,
+     "turnover": 665000000.0,
+     "volume": 3988700.0,
      "volume_ratio": 0.64,
      "disclosures": []
     },
@@ -1544,8 +1544,8 @@
      "sector": "金融",
      "close": 72.64,
      "change_pct": -2.87,
-     "turnover": 259000000.0,
-     "volume": 3566221.0,
+     "turnover": 260000000.0,
+     "volume": 3579900.0,
      "volume_ratio": 0.65,
      "disclosures": [
       {
@@ -1589,9 +1589,9 @@
      "sector": "一般消費財",
      "close": 290.14,
      "change_pct": 0.81,
-     "turnover": 577000000.0,
-     "volume": 1988630.0,
-     "volume_ratio": 0.49,
+     "turnover": 601000000.0,
+     "volume": 2071200.0,
+     "volume_ratio": 0.51,
      "disclosures": []
     },
     {
@@ -1600,9 +1600,9 @@
      "sector": "一般消費財",
      "close": 133.83,
      "change_pct": 2.29,
-     "turnover": 477000000.0,
-     "volume": 3566580.0,
-     "volume_ratio": 1.29,
+     "turnover": 483000000.0,
+     "volume": 3606000.0,
+     "volume_ratio": 1.31,
      "disclosures": []
     },
     {
@@ -1612,7 +1612,7 @@
      "close": 98.86,
      "change_pct": 1.43,
      "turnover": 325000000.0,
-     "volume": 3285615.0,
+     "volume": 3285700.0,
      "volume_ratio": 0.6,
      "disclosures": []
     }
@@ -1624,9 +1624,9 @@
      "sector": "一般消費財",
      "close": 384.24,
      "change_pct": -0.41,
-     "turnover": 5977000000.0,
-     "volume": 15555832.0,
-     "volume_ratio": 0.46,
+     "turnover": 6009000000.0,
+     "volume": 15639800.0,
+     "volume_ratio": 0.47,
      "disclosures": []
     },
     {
@@ -1636,7 +1636,7 @@
      "close": 149.19,
      "change_pct": -1.58,
      "turnover": 529000000.0,
-     "volume": 3544083.0,
+     "volume": 3544500.0,
      "volume_ratio": 0.54,
      "disclosures": []
     },
@@ -1646,8 +1646,8 @@
      "sector": "一般消費財",
      "close": 330.36,
      "change_pct": -0.36,
-     "turnover": 984000000.0,
-     "volume": 2979795.0,
+     "turnover": 985000000.0,
+     "volume": 2982300.0,
      "volume_ratio": 0.72,
      "disclosures": []
     }
@@ -1671,9 +1671,9 @@
      "sector": "資本財",
      "close": 321.36,
      "change_pct": 0.66,
-     "turnover": 369000000.0,
-     "volume": 1147749.0,
-     "volume_ratio": 0.51,
+     "turnover": 374000000.0,
+     "volume": 1163400.0,
+     "volume_ratio": 0.52,
      "disclosures": []
     },
     {
@@ -1682,8 +1682,8 @@
      "sector": "資本財",
      "close": 231.82,
      "change_pct": 1.01,
-     "turnover": 244000000.0,
-     "volume": 1051751.0,
+     "turnover": 245000000.0,
+     "volume": 1057300.0,
      "volume_ratio": 0.46,
      "disclosures": []
     },
@@ -1693,8 +1693,8 @@
      "sector": "資本財",
      "close": 627.32,
      "change_pct": 0.59,
-     "turnover": 349000000.0,
-     "volume": 556811.0,
+     "turnover": 350000000.0,
+     "volume": 557200.0,
      "volume_ratio": 0.53,
      "disclosures": []
     }
@@ -1706,9 +1706,9 @@
      "sector": "資本財",
      "close": 354.47,
      "change_pct": -1.33,
-     "turnover": 1062000000.0,
-     "volume": 2994828.0,
-     "volume_ratio": 0.67,
+     "turnover": 1102000000.0,
+     "volume": 3109800.0,
+     "volume_ratio": 0.69,
      "disclosures": []
     },
     {
@@ -1718,7 +1718,7 @@
      "close": 58.86,
      "change_pct": -3.29,
      "turnover": 1233000000.0,
-     "volume": 20944218.0,
+     "volume": 20955800.0,
      "volume_ratio": 0.94,
      "disclosures": []
     },
@@ -1728,8 +1728,8 @@
      "sector": "資本財",
      "close": 809.29,
      "change_pct": -0.83,
-     "turnover": 1465000000.0,
-     "volume": 1810498.0,
+     "turnover": 1471000000.0,
+     "volume": 1817100.0,
      "volume_ratio": 0.57,
      "disclosures": []
     }
@@ -1753,8 +1753,8 @@
      "sector": "情報技術",
      "close": 134.95,
      "change_pct": 2.08,
-     "turnover": 2833000000.0,
-     "volume": 20991807.0,
+     "turnover": 2837000000.0,
+     "volume": 21024400.0,
      "volume_ratio": 0.66,
      "disclosures": []
     },
@@ -1764,8 +1764,8 @@
      "sector": "情報技術",
      "close": 507.71,
      "change_pct": 1.52,
-     "turnover": 2669000000.0,
-     "volume": 5255970.0,
+     "turnover": 2683000000.0,
+     "volume": 5284700.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -1775,9 +1775,9 @@
      "sector": "情報技術",
      "close": 263.13,
      "change_pct": 1.48,
-     "turnover": 1634000000.0,
-     "volume": 6211324.0,
-     "volume_ratio": 0.56,
+     "turnover": 1656000000.0,
+     "volume": 6293300.0,
+     "volume_ratio": 0.57,
      "disclosures": []
     }
    ],
@@ -1788,8 +1788,8 @@
      "sector": "情報技術",
      "close": 140.11,
      "change_pct": -1.23,
-     "turnover": 18904000000.0,
-     "volume": 134924561.0,
+     "turnover": 18974000000.0,
+     "volume": 135419300.0,
      "volume_ratio": 0.52,
      "disclosures": []
     },
@@ -1799,8 +1799,8 @@
      "sector": "情報技術",
      "close": 712.35,
      "change_pct": -4.54,
-     "turnover": 20268000000.0,
-     "volume": 28452799.0,
+     "turnover": 20429000000.0,
+     "volume": 28677700.0,
      "volume_ratio": 0.76,
      "disclosures": []
     },
@@ -1810,8 +1810,8 @@
      "sector": "情報技術",
      "close": 397.98,
      "change_pct": -1.52,
-     "turnover": 5255000000.0,
-     "volume": 13202966.0,
+     "turnover": 5274000000.0,
+     "volume": 13252500.0,
      "volume_ratio": 0.39,
      "disclosures": []
     }
@@ -1836,7 +1836,7 @@
      "close": 225.13,
      "change_pct": 0.46,
      "turnover": 154000000.0,
-     "volume": 683567.0,
+     "volume": 683600.0,
      "volume_ratio": 0.47,
      "disclosures": []
     },
@@ -1846,8 +1846,8 @@
      "sector": "不動産",
      "close": 24.45,
      "change_pct": 0.99,
-     "turnover": 93000000.0,
-     "volume": 3820140.0,
+     "turnover": 94000000.0,
+     "volume": 3858600.0,
      "volume_ratio": 0.51,
      "disclosures": []
     },
@@ -1858,7 +1858,7 @@
      "close": 31.89,
      "change_pct": 0.16,
      "turnover": 65000000.0,
-     "volume": 2036054.0,
+     "volume": 2036100.0,
      "volume_ratio": 0.44,
      "disclosures": []
     }
@@ -1870,9 +1870,9 @@
      "sector": "不動産",
      "close": 263.08,
      "change_pct": -0.84,
-     "turnover": 726000000.0,
-     "volume": 2758643.0,
-     "volume_ratio": 0.87,
+     "turnover": 808000000.0,
+     "volume": 3071100.0,
+     "volume_ratio": 0.96,
      "disclosures": []
     },
     {
@@ -1881,8 +1881,8 @@
      "sector": "不動産",
      "close": 200.89,
      "change_pct": -1.69,
-     "turnover": 328000000.0,
-     "volume": 1630313.0,
+     "turnover": 329000000.0,
+     "volume": 1636400.0,
      "volume_ratio": 0.58,
      "disclosures": []
     },
@@ -1893,7 +1893,7 @@
      "close": 131.64,
      "change_pct": -1.18,
      "turnover": 295000000.0,
-     "volume": 2243705.0,
+     "volume": 2243800.0,
      "volume_ratio": 0.55,
      "disclosures": []
     }
@@ -1918,7 +1918,7 @@
      "close": 51.45,
      "change_pct": 0.23,
      "turnover": 572000000.0,
-     "volume": 11110480.0,
+     "volume": 11114900.0,
      "volume_ratio": 0.5,
      "disclosures": []
     },
@@ -1928,9 +1928,9 @@
      "sector": "コミュニケーション",
      "close": 135.5,
      "change_pct": 0.15,
-     "turnover": 666000000.0,
-     "volume": 4917959.0,
-     "volume_ratio": 0.38,
+     "turnover": 691000000.0,
+     "volume": 5096700.0,
+     "volume_ratio": 0.4,
      "disclosures": []
     },
     {
@@ -1940,7 +1940,7 @@
      "close": 101.77,
      "change_pct": 1.85,
      "turnover": 342000000.0,
-     "volume": 3364244.0,
+     "volume": 3364300.0,
      "volume_ratio": 0.99,
      "disclosures": []
     }
@@ -1952,8 +1952,8 @@
      "sector": "コミュニケーション",
      "close": 285.55,
      "change_pct": -1.59,
-     "turnover": 6454000000.0,
-     "volume": 22603504.0,
+     "turnover": 6540000000.0,
+     "volume": 22901800.0,
      "volume_ratio": 0.67,
      "disclosures": []
     },
@@ -1963,9 +1963,9 @@
      "sector": "コミュニケーション",
      "close": 281.75,
      "change_pct": -1.4,
-     "turnover": 3794000000.0,
-     "volume": 13466475.0,
-     "volume_ratio": 0.6,
+     "turnover": 3882000000.0,
+     "volume": 13776600.0,
+     "volume_ratio": 0.61,
      "disclosures": []
     },
     {
@@ -1974,8 +1974,8 @@
      "sector": "コミュニケーション",
      "close": 722.07,
      "change_pct": -0.97,
-     "turnover": 5546000000.0,
-     "volume": 7680668.0,
+     "turnover": 5561000000.0,
+     "volume": 7700800.0,
      "volume_ratio": 0.55,
      "disclosures": []
     }
@@ -1997,7 +1997,7 @@
      "close": 22.76,
      "change_pct": 5.71,
      "turnover": 51000000.0,
-     "volume": 2223043.0,
+     "volume": 2231400.0,
      "volume_ratio": 0.95,
      "disclosures": []
     },
@@ -2007,8 +2007,8 @@
      "sector": null,
      "close": 36.58,
      "change_pct": 5.02,
-     "turnover": 372000000.0,
-     "volume": 10174865.0,
+     "turnover": 373000000.0,
+     "volume": 10191900.0,
      "volume_ratio": 0.73,
      "disclosures": []
     },
@@ -2018,8 +2018,8 @@
      "sector": "情報技術",
      "close": 242.5,
      "change_pct": 4.99,
-     "turnover": 651000000.0,
-     "volume": 2685375.0,
+     "turnover": 653000000.0,
+     "volume": 2694700.0,
      "volume_ratio": 0.71,
      "disclosures": []
     },
@@ -2030,7 +2030,7 @@
      "close": 59.51,
      "change_pct": 2.67,
      "turnover": 196000000.0,
-     "volume": 3287935.0,
+     "volume": 3288900.0,
      "volume_ratio": 1.01,
      "disclosures": []
     },
@@ -2040,9 +2040,9 @@
      "sector": "情報技術",
      "close": 208.01,
      "change_pct": 2.57,
-     "turnover": 890000000.0,
-     "volume": 4279713.0,
-     "volume_ratio": 0.65,
+     "turnover": 899000000.0,
+     "volume": 4321200.0,
+     "volume_ratio": 0.66,
      "disclosures": []
     },
     {
@@ -2062,8 +2062,8 @@
      "sector": null,
      "close": 247.11,
      "change_pct": 1.79,
-     "turnover": 161000000.0,
-     "volume": 652732.0,
+     "turnover": 162000000.0,
+     "volume": 653900.0,
      "volume_ratio": 0.83,
      "disclosures": []
     },
@@ -2073,8 +2073,8 @@
      "sector": "情報技術",
      "close": 507.71,
      "change_pct": 1.52,
-     "turnover": 2669000000.0,
-     "volume": 5255970.0,
+     "turnover": 2683000000.0,
+     "volume": 5284700.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -2084,9 +2084,9 @@
      "sector": "情報技術",
      "close": 263.13,
      "change_pct": 1.48,
-     "turnover": 1634000000.0,
-     "volume": 6211324.0,
-     "volume_ratio": 0.56,
+     "turnover": 1656000000.0,
+     "volume": 6293300.0,
+     "volume_ratio": 0.57,
      "disclosures": []
     },
     {
@@ -2096,7 +2096,7 @@
      "close": 293.71,
      "change_pct": 1.33,
      "turnover": 280000000.0,
-     "volume": 951961.0,
+     "volume": 952500.0,
      "volume_ratio": 0.4,
      "disclosures": []
     },
@@ -2107,7 +2107,7 @@
      "close": 397.54,
      "change_pct": 0.94,
      "turnover": 795000000.0,
-     "volume": 1999424.0,
+     "volume": 2000800.0,
      "volume_ratio": 0.33,
      "disclosures": []
     }
@@ -2127,9 +2127,9 @@
      "sector": null,
      "close": 32.05,
      "change_pct": 8.39,
-     "turnover": 2145000000.0,
-     "volume": 66937780.0,
-     "volume_ratio": 2.11,
+     "turnover": 2151000000.0,
+     "volume": 67117500.0,
+     "volume_ratio": 2.12,
      "disclosures": []
     },
     {
@@ -2138,9 +2138,9 @@
      "sector": null,
      "close": 10.56,
      "change_pct": 3.23,
-     "turnover": 321000000.0,
-     "volume": 30364403.0,
-     "volume_ratio": 1.29,
+     "turnover": 322000000.0,
+     "volume": 30456000.0,
+     "volume_ratio": 1.3,
      "disclosures": [
       {
        "code": "RGTI",
@@ -2172,7 +2172,7 @@
      "close": 8.99,
      "change_pct": 3.1,
      "turnover": 217000000.0,
-     "volume": 24137440.0,
+     "volume": 24175100.0,
      "volume_ratio": 1.1,
      "disclosures": []
     },
@@ -2183,7 +2183,7 @@
      "close": 5.32,
      "change_pct": 1.33,
      "turnover": 42000000.0,
-     "volume": 7888195.0,
+     "volume": 7896400.0,
      "volume_ratio": 0.86,
      "disclosures": []
     },
@@ -2193,8 +2193,8 @@
      "sector": "情報技術",
      "close": 284.51,
      "change_pct": 0.97,
-     "turnover": 714000000.0,
-     "volume": 2510029.0,
+     "turnover": 715000000.0,
+     "volume": 2513500.0,
      "volume_ratio": 0.36,
      "disclosures": []
     },
@@ -2204,8 +2204,8 @@
      "sector": "資本財",
      "close": 236.18,
      "change_pct": 0.54,
-     "turnover": 298000000.0,
-     "volume": 1262287.0,
+     "turnover": 300000000.0,
+     "volume": 1271600.0,
      "volume_ratio": 0.49,
      "disclosures": []
     },
@@ -2216,12 +2216,12 @@
      "close": 58.68,
      "change_pct": -1.15,
      "turnover": 214000000.0,
-     "volume": 3642456.0,
+     "volume": 3647000.0,
      "volume_ratio": 0.87,
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 2
   },
   {
    "key": "oil_gas",
@@ -2236,9 +2236,9 @@
      "sector": "エネルギー",
      "close": 44.12,
      "change_pct": 1.64,
-     "turnover": 364000000.0,
-     "volume": 8261539.0,
-     "volume_ratio": 0.63,
+     "turnover": 371000000.0,
+     "volume": 8399300.0,
+     "volume_ratio": 0.64,
      "disclosures": [
       {
        "code": "DVN",
@@ -2267,7 +2267,7 @@
      "close": 47.68,
      "change_pct": 1.47,
      "turnover": 360000000.0,
-     "volume": 7556072.0,
+     "volume": 7556100.0,
      "volume_ratio": 0.85,
      "disclosures": []
     },
@@ -2278,7 +2278,7 @@
      "close": 139.56,
      "change_pct": 1.4,
      "turnover": 667000000.0,
-     "volume": 4776497.0,
+     "volume": 4776700.0,
      "volume_ratio": 0.69,
      "disclosures": []
     },
@@ -2289,7 +2289,7 @@
      "close": 150.44,
      "change_pct": 1.38,
      "turnover": 308000000.0,
-     "volume": 2044917.0,
+     "volume": 2045000.0,
      "volume_ratio": 0.55,
      "disclosures": []
     },
@@ -2299,9 +2299,9 @@
      "sector": "エネルギー",
      "close": 318.12,
      "change_pct": 1.26,
-     "turnover": 320000000.0,
-     "volume": 1007316.0,
-     "volume_ratio": 0.2,
+     "turnover": 350000000.0,
+     "volume": 1098900.0,
+     "volume_ratio": 0.21,
      "disclosures": []
     },
     {
@@ -2311,7 +2311,7 @@
      "close": 31.52,
      "change_pct": 1.12,
      "turnover": 150000000.0,
-     "volume": 4743423.0,
+     "volume": 4743600.0,
      "volume_ratio": 0.42,
      "disclosures": []
     },
@@ -2322,7 +2322,7 @@
      "close": 176.65,
      "change_pct": 0.94,
      "turnover": 234000000.0,
-     "volume": 1327286.0,
+     "volume": 1327300.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -2332,9 +2332,9 @@
      "sector": "エネルギー",
      "close": 49.14,
      "change_pct": 0.92,
-     "turnover": 210000000.0,
-     "volume": 4280788.0,
-     "volume_ratio": 0.54,
+     "turnover": 220000000.0,
+     "volume": 4480600.0,
+     "volume_ratio": 0.56,
      "disclosures": []
     },
     {
@@ -2343,8 +2343,8 @@
      "sector": "エネルギー",
      "close": 215.13,
      "change_pct": 0.9,
-     "turnover": 1227000000.0,
-     "volume": 5703819.0,
+     "turnover": 1228000000.0,
+     "volume": 5710300.0,
      "volume_ratio": 0.7,
      "disclosures": []
     },
@@ -2354,8 +2354,8 @@
      "sector": "エネルギー",
      "close": 162.84,
      "change_pct": 0.89,
-     "turnover": 1618000000.0,
-     "volume": 9937425.0,
+     "turnover": 1621000000.0,
+     "volume": 9951500.0,
      "volume_ratio": 0.7,
      "disclosures": []
     },
@@ -2365,9 +2365,9 @@
      "sector": "エネルギー",
      "close": 47.66,
      "change_pct": 0.55,
-     "turnover": 267000000.0,
-     "volume": 5604706.0,
-     "volume_ratio": 0.53,
+     "turnover": 283000000.0,
+     "volume": 5936900.0,
+     "volume_ratio": 0.56,
      "disclosures": []
     },
     {
@@ -2376,9 +2376,9 @@
      "sector": "エネルギー",
      "close": 53.34,
      "change_pct": 0.53,
-     "turnover": 277000000.0,
-     "volume": 5183880.0,
-     "volume_ratio": 0.62,
+     "turnover": 282000000.0,
+     "volume": 5280700.0,
+     "volume_ratio": 0.63,
      "disclosures": []
     }
    ],
@@ -2398,8 +2398,8 @@
      "close": 2.68,
      "change_pct": 5.1,
      "turnover": 64000000.0,
-     "volume": 23832262.0,
-     "volume_ratio": 1.39,
+     "volume": 23892600.0,
+     "volume_ratio": 1.4,
      "disclosures": []
     },
     {
@@ -2409,7 +2409,7 @@
      "close": 1.7,
      "change_pct": 3.03,
      "turnover": 53000000.0,
-     "volume": 31389519.0,
+     "volume": 31419200.0,
      "volume_ratio": 1.38,
      "disclosures": []
     },
@@ -2420,7 +2420,7 @@
      "close": 4.84,
      "change_pct": 1.89,
      "turnover": 25000000.0,
-     "volume": 5236707.0,
+     "volume": 5238900.0,
      "volume_ratio": 0.56,
      "disclosures": []
     },
@@ -2430,8 +2430,8 @@
      "sector": "情報技術",
      "close": 208.53,
      "change_pct": 0.83,
-     "turnover": 2364000000.0,
-     "volume": 11335317.0,
+     "turnover": 2371000000.0,
+     "volume": 11368100.0,
      "volume_ratio": 0.6,
      "disclosures": []
     },
@@ -2441,8 +2441,8 @@
      "sector": "情報技術",
      "close": 80.25,
      "change_pct": 0.79,
-     "turnover": 1005000000.0,
-     "volume": 12518552.0,
+     "turnover": 1006000000.0,
+     "volume": 12537800.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -2453,7 +2453,7 @@
      "close": 43.5,
      "change_pct": 0.51,
      "turnover": 106000000.0,
-     "volume": 2441206.0,
+     "volume": 2443600.0,
      "volume_ratio": 0.49,
      "disclosures": []
     },
@@ -2463,8 +2463,8 @@
      "sector": "情報技術",
      "close": 156.29,
      "change_pct": 0.17,
-     "turnover": 933000000.0,
-     "volume": 5972105.0,
+     "turnover": 934000000.0,
+     "volume": 5974400.0,
      "volume_ratio": 0.57,
      "disclosures": []
     },
@@ -2475,7 +2475,7 @@
      "close": 9.16,
      "change_pct": 0.11,
      "turnover": 94000000.0,
-     "volume": 10229001.0,
+     "volume": 10235200.0,
      "volume_ratio": 0.31,
      "disclosures": []
     },
@@ -2485,9 +2485,9 @@
      "sector": "コミュニケーション",
      "close": 493.94,
      "change_pct": -1.03,
-     "turnover": 1386000000.0,
-     "volume": 2805179.0,
-     "volume_ratio": 0.5,
+     "turnover": 1412000000.0,
+     "volume": 2858600.0,
+     "volume_ratio": 0.51,
      "disclosures": []
     },
     {
@@ -2497,12 +2497,12 @@
      "close": 64.84,
      "change_pct": -1.44,
      "turnover": 165000000.0,
-     "volume": 2538519.0,
+     "volume": 2542800.0,
      "volume_ratio": 0.55,
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 2
   },
   {
    "key": "biotech",
@@ -2517,8 +2517,8 @@
      "sector": "ヘルスケア",
      "close": 251.0,
      "change_pct": 6.89,
-     "turnover": 2103000000.0,
-     "volume": 8377269.0,
+     "turnover": 2105000000.0,
+     "volume": 8386700.0,
      "volume_ratio": 0.77,
      "disclosures": []
     },
@@ -2529,7 +2529,7 @@
      "close": 64.22,
      "change_pct": 0.97,
      "turnover": 86000000.0,
-     "volume": 1333739.0,
+     "volume": 1333800.0,
      "volume_ratio": 0.59,
      "disclosures": []
     },
@@ -2540,7 +2540,7 @@
      "close": 1048.05,
      "change_pct": 0.77,
      "turnover": 547000000.0,
-     "volume": 521543.0,
+     "volume": 521600.0,
      "volume_ratio": 0.64,
      "disclosures": []
     },
@@ -2551,7 +2551,7 @@
      "close": 305.87,
      "change_pct": 0.74,
      "turnover": 214000000.0,
-     "volume": 699003.0,
+     "volume": 699000.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -2562,7 +2562,7 @@
      "close": 114.51,
      "change_pct": 0.39,
      "turnover": 93000000.0,
-     "volume": 811703.0,
+     "volume": 811700.0,
      "volume_ratio": 0.47,
      "disclosures": []
     },
@@ -2573,7 +2573,7 @@
      "close": 1154.35,
      "change_pct": 0.15,
      "turnover": 143000000.0,
-     "volume": 123943.0,
+     "volume": 124000.0,
      "volume_ratio": 0.34,
      "disclosures": []
     },
@@ -2583,9 +2583,9 @@
      "sector": null,
      "close": 308.36,
      "change_pct": 0.12,
-     "turnover": 335000000.0,
-     "volume": 1086597.0,
-     "volume_ratio": 0.75,
+     "turnover": 347000000.0,
+     "volume": 1126000.0,
+     "volume_ratio": 0.77,
      "disclosures": []
     },
     {
@@ -2606,7 +2606,7 @@
      "close": 170.28,
      "change_pct": -0.05,
      "turnover": 458000000.0,
-     "volume": 2687522.0,
+     "volume": 2687500.0,
      "volume_ratio": 0.5,
      "disclosures": []
     },
@@ -2616,8 +2616,8 @@
      "sector": null,
      "close": 67.35,
      "change_pct": -0.07,
-     "turnover": 79000000.0,
-     "volume": 1180085.0,
+     "turnover": 80000000.0,
+     "volume": 1183800.0,
      "volume_ratio": 0.5,
      "disclosures": []
     },
@@ -2628,7 +2628,7 @@
      "close": 13.89,
      "change_pct": -0.71,
      "turnover": 38000000.0,
-     "volume": 2709313.0,
+     "volume": 2709500.0,
      "volume_ratio": 1.05,
      "disclosures": []
     },
@@ -2639,7 +2639,7 @@
      "close": 172.14,
      "change_pct": -1.07,
      "turnover": 210000000.0,
-     "volume": 1218144.0,
+     "volume": 1218100.0,
      "volume_ratio": 0.41,
      "disclosures": []
     },
@@ -2650,7 +2650,7 @@
      "close": 555.01,
      "change_pct": -1.19,
      "turnover": 122000000.0,
-     "volume": 220289.0,
+     "volume": 220300.0,
      "volume_ratio": 0.48,
      "disclosures": []
     }
@@ -2671,8 +2671,8 @@
      "close": 4.11,
      "change_pct": 3.79,
      "turnover": 34000000.0,
-     "volume": 8236048.0,
-     "volume_ratio": 0.93,
+     "volume": 8328500.0,
+     "volume_ratio": 0.94,
      "disclosures": []
     },
     {
@@ -2682,7 +2682,7 @@
      "close": 8.61,
      "change_pct": 3.49,
      "turnover": 61000000.0,
-     "volume": 7108672.0,
+     "volume": 7111500.0,
      "volume_ratio": 0.95,
      "disclosures": []
     },
@@ -2693,7 +2693,7 @@
      "close": 77.51,
      "change_pct": 0.52,
      "turnover": 168000000.0,
-     "volume": 2172657.0,
+     "volume": 2172700.0,
      "volume_ratio": 1.08,
      "disclosures": []
     },
@@ -2704,7 +2704,7 @@
      "close": 20.88,
      "change_pct": 0.29,
      "turnover": 31000000.0,
-     "volume": 1482995.0,
+     "volume": 1483300.0,
      "volume_ratio": 0.57,
      "disclosures": []
     },
@@ -2715,7 +2715,7 @@
      "close": 84.15,
      "change_pct": 0.01,
      "turnover": 510000000.0,
-     "volume": 6063585.0,
+     "volume": 6063800.0,
      "volume_ratio": 0.6,
      "disclosures": []
     },
@@ -2726,7 +2726,7 @@
      "close": 149.6,
      "change_pct": -0.25,
      "turnover": 237000000.0,
-     "volume": 1584704.0,
+     "volume": 1585400.0,
      "volume_ratio": 0.66,
      "disclosures": []
     },
@@ -2736,8 +2736,8 @@
      "sector": null,
      "close": 1.07,
      "change_pct": -0.93,
-     "turnover": 65000000.0,
-     "volume": 61198595.0,
+     "turnover": 66000000.0,
+     "volume": 61271200.0,
      "volume_ratio": 1.04,
      "disclosures": []
     },
@@ -2747,9 +2747,9 @@
      "sector": null,
      "close": 22.12,
      "change_pct": -1.47,
-     "turnover": 88000000.0,
-     "volume": 3963102.0,
-     "volume_ratio": 0.94,
+     "turnover": 89000000.0,
+     "volume": 4045300.0,
+     "volume_ratio": 0.96,
      "disclosures": []
     },
     {
@@ -2759,7 +2759,7 @@
      "close": 6.21,
      "change_pct": -1.9,
      "turnover": 35000000.0,
-     "volume": 5585363.0,
+     "volume": 5593500.0,
      "volume_ratio": 0.71,
      "disclosures": []
     },
@@ -2769,9 +2769,9 @@
      "sector": "資本財",
      "close": 208.51,
      "change_pct": -2.63,
-     "turnover": 1487000000.0,
-     "volume": 7131463.0,
-     "volume_ratio": 0.53,
+     "turnover": 1493000000.0,
+     "volume": 7158600.0,
+     "volume_ratio": 0.54,
      "disclosures": []
     }
    ],
@@ -2791,7 +2791,7 @@
      "close": 323.45,
      "change_pct": 1.12,
      "turnover": 104000000.0,
-     "volume": 321328.0,
+     "volume": 321400.0,
      "volume_ratio": 0.87,
      "disclosures": []
     },
@@ -2802,7 +2802,7 @@
      "close": 139.73,
      "change_pct": 0.89,
      "turnover": 83000000.0,
-     "volume": 596401.0,
+     "volume": 596700.0,
      "volume_ratio": 0.46,
      "disclosures": []
     },
@@ -2812,8 +2812,8 @@
      "sector": "情報技術",
      "close": 208.53,
      "change_pct": 0.83,
-     "turnover": 2364000000.0,
-     "volume": 11335317.0,
+     "turnover": 2371000000.0,
+     "volume": 11368100.0,
      "volume_ratio": 0.6,
      "disclosures": []
     },
@@ -2824,7 +2824,7 @@
      "close": 108.64,
      "change_pct": 0.67,
      "turnover": 132000000.0,
-     "volume": 1219412.0,
+     "volume": 1219400.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -2834,8 +2834,8 @@
      "sector": "資本財",
      "close": 627.32,
      "change_pct": 0.59,
-     "turnover": 349000000.0,
-     "volume": 556811.0,
+     "turnover": 350000000.0,
+     "volume": 557200.0,
      "volume_ratio": 0.53,
      "disclosures": []
     },
@@ -2846,7 +2846,7 @@
      "close": 582.75,
      "change_pct": 0.43,
      "turnover": 250000000.0,
-     "volume": 429431.0,
+     "volume": 429500.0,
      "volume_ratio": 0.56,
      "disclosures": []
     },
@@ -2856,9 +2856,9 @@
      "sector": "資本財",
      "close": 273.84,
      "change_pct": 0.19,
-     "turnover": 238000000.0,
-     "volume": 869581.0,
-     "volume_ratio": 0.74,
+     "turnover": 250000000.0,
+     "volume": 912900.0,
+     "volume_ratio": 0.78,
      "disclosures": []
     },
     {
@@ -2868,7 +2868,7 @@
      "close": 380.47,
      "change_pct": -0.04,
      "turnover": 298000000.0,
-     "volume": 784150.0,
+     "volume": 784200.0,
      "volume_ratio": 0.73,
      "disclosures": []
     },
@@ -2879,7 +2879,7 @@
      "close": 429.63,
      "change_pct": -0.55,
      "turnover": 312000000.0,
-     "volume": 725935.0,
+     "volume": 726700.0,
      "volume_ratio": 0.51,
      "disclosures": []
     },
@@ -2890,7 +2890,7 @@
      "close": 208.96,
      "change_pct": -0.61,
      "turnover": 681000000.0,
-     "volume": 3257444.0,
+     "volume": 3259200.0,
      "volume_ratio": 0.84,
      "disclosures": []
     },
@@ -2900,9 +2900,9 @@
      "sector": null,
      "close": 128.23,
      "change_pct": -1.83,
-     "turnover": 125000000.0,
-     "volume": 974323.0,
-     "volume_ratio": 0.54,
+     "turnover": 128000000.0,
+     "volume": 1001700.0,
+     "volume_ratio": 0.56,
      "disclosures": []
     },
     {
@@ -2910,14 +2910,14 @@
      "name": "Kratos",
      "sector": null,
      "close": 32.15,
-     "change_pct": -2.21,
+     "change_pct": -2.19,
      "turnover": 108000000.0,
-     "volume": 3365818.0,
+     "volume": 3369200.0,
      "volume_ratio": 0.94,
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   },
   {
    "key": "software",
@@ -2932,9 +2932,9 @@
      "sector": null,
      "close": 129.16,
      "change_pct": 1.33,
-     "turnover": 147000000.0,
-     "volume": 1139590.0,
-     "volume_ratio": 0.42,
+     "turnover": 148000000.0,
+     "volume": 1144600.0,
+     "volume_ratio": 0.43,
      "disclosures": []
     },
     {
@@ -2943,8 +2943,8 @@
      "sector": null,
      "close": 177.28,
      "change_pct": 1.26,
-     "turnover": 899000000.0,
-     "volume": 5073839.0,
+     "turnover": 903000000.0,
+     "volume": 5093500.0,
      "volume_ratio": 0.29,
      "disclosures": []
     },
@@ -2955,7 +2955,7 @@
      "close": 167.72,
      "change_pct": 0.82,
      "turnover": 274000000.0,
-     "volume": 1635972.0,
+     "volume": 1636200.0,
      "volume_ratio": 0.71,
      "disclosures": []
     },
@@ -2965,8 +2965,8 @@
      "sector": "情報技術",
      "close": 80.25,
      "change_pct": 0.79,
-     "turnover": 1005000000.0,
-     "volume": 12518552.0,
+     "turnover": 1006000000.0,
+     "volume": 12537800.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -2977,7 +2977,7 @@
      "close": 303.62,
      "change_pct": 0.43,
      "turnover": 797000000.0,
-     "volume": 2626127.0,
+     "volume": 2626300.0,
      "volume_ratio": 0.37,
      "disclosures": []
     },
@@ -2988,7 +2988,7 @@
      "close": 195.04,
      "change_pct": 0.26,
      "turnover": 343000000.0,
-     "volume": 1757820.0,
+     "volume": 1757900.0,
      "volume_ratio": 0.31,
      "disclosures": []
     },
@@ -2998,8 +2998,8 @@
      "sector": "情報技術",
      "close": 156.29,
      "change_pct": 0.17,
-     "turnover": 933000000.0,
-     "volume": 5972105.0,
+     "turnover": 934000000.0,
+     "volume": 5974400.0,
      "volume_ratio": 0.57,
      "disclosures": []
     },
@@ -3010,7 +3010,7 @@
      "close": 159.32,
      "change_pct": -0.34,
      "turnover": 134000000.0,
-     "volume": 842485.0,
+     "volume": 842500.0,
      "volume_ratio": 0.74,
      "disclosures": []
     },
@@ -3020,8 +3020,8 @@
      "sector": "情報技術",
      "close": 461.84,
      "change_pct": -0.41,
-     "turnover": 5412000000.0,
-     "volume": 11717714.0,
+     "turnover": 5421000000.0,
+     "volume": 11737300.0,
      "volume_ratio": 0.43,
      "disclosures": []
     },
@@ -3032,7 +3032,7 @@
      "close": 277.85,
      "change_pct": -0.74,
      "turnover": 536000000.0,
-     "volume": 1929431.0,
+     "volume": 1929800.0,
      "volume_ratio": 0.49,
      "disclosures": []
     },
@@ -3043,7 +3043,7 @@
      "close": 279.66,
      "change_pct": -0.88,
      "turnover": 229000000.0,
-     "volume": 817721.0,
+     "volume": 817800.0,
      "volume_ratio": 0.37,
      "disclosures": []
     },
@@ -3053,9 +3053,9 @@
      "sector": "コミュニケーション",
      "close": 493.94,
      "change_pct": -1.03,
-     "turnover": 1386000000.0,
-     "volume": 2805179.0,
-     "volume_ratio": 0.5,
+     "turnover": 1412000000.0,
+     "volume": 2858600.0,
+     "volume_ratio": 0.51,
      "disclosures": []
     },
     {
@@ -3065,7 +3065,7 @@
      "close": 205.01,
      "change_pct": -1.08,
      "turnover": 635000000.0,
-     "volume": 3096440.0,
+     "volume": 3097400.0,
      "volume_ratio": 0.53,
      "disclosures": []
     },
@@ -3075,13 +3075,13 @@
      "sector": "情報技術",
      "close": 115.26,
      "change_pct": -2.08,
-     "turnover": 2425000000.0,
-     "volume": 21041960.0,
+     "turnover": 2431000000.0,
+     "volume": 21091600.0,
      "volume_ratio": 0.57,
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "big_pharma",
@@ -3096,8 +3096,8 @@
      "sector": "ヘルスケア",
      "close": 295.04,
      "change_pct": 0.62,
-     "turnover": 696000000.0,
-     "volume": 2358370.0,
+     "turnover": 701000000.0,
+     "volume": 2376400.0,
      "volume_ratio": 0.41,
      "disclosures": []
     },
@@ -3107,8 +3107,8 @@
      "sector": "ヘルスケア",
      "close": 476.59,
      "change_pct": 0.37,
-     "turnover": 641000000.0,
-     "volume": 1345519.0,
+     "turnover": 648000000.0,
+     "volume": 1358700.0,
      "volume_ratio": 0.48,
      "disclosures": []
     },
@@ -3118,8 +3118,8 @@
      "sector": "ヘルスケア",
      "close": 1350.39,
      "change_pct": 0.31,
-     "turnover": 1937000000.0,
-     "volume": 1434181.0,
+     "turnover": 1941000000.0,
+     "volume": 1437400.0,
      "volume_ratio": 0.49,
      "disclosures": []
     },
@@ -3129,8 +3129,8 @@
      "sector": "ヘルスケア",
      "close": 259.8,
      "change_pct": 0.26,
-     "turnover": 1152000000.0,
-     "volume": 4433100.0,
+     "turnover": 1154000000.0,
+     "volume": 4443500.0,
      "volume_ratio": 0.57,
      "disclosures": []
     },
@@ -3141,7 +3141,7 @@
      "close": 165.89,
      "change_pct": 0.18,
      "turnover": 770000000.0,
-     "volume": 4642231.0,
+     "volume": 4642400.0,
      "volume_ratio": 0.57,
      "disclosures": []
     },
@@ -3151,8 +3151,8 @@
      "sector": "ヘルスケア",
      "close": 138.08,
      "change_pct": -0.1,
-     "turnover": 917000000.0,
-     "volume": 6638616.0,
+     "turnover": 918000000.0,
+     "volume": 6646900.0,
      "volume_ratio": 0.57,
      "disclosures": []
     },
@@ -3163,7 +3163,7 @@
      "close": 26.67,
      "change_pct": -0.19,
      "turnover": 502000000.0,
-     "volume": 18817090.0,
+     "volume": 18821900.0,
      "volume_ratio": 0.48,
      "disclosures": []
     },
@@ -3174,7 +3174,7 @@
      "close": 151.08,
      "change_pct": -0.55,
      "turnover": 106000000.0,
-     "volume": 702997.0,
+     "volume": 703000.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -3184,8 +3184,8 @@
      "sector": null,
      "close": 40.31,
      "change_pct": -0.59,
-     "turnover": 250000000.0,
-     "volume": 6212546.0,
+     "turnover": 251000000.0,
+     "volume": 6215600.0,
      "volume_ratio": 0.6,
      "disclosures": []
     },
@@ -3196,7 +3196,7 @@
      "close": 176.7,
      "change_pct": -0.83,
      "turnover": 325000000.0,
-     "volume": 1837461.0,
+     "volume": 1837600.0,
      "volume_ratio": 0.95,
      "disclosures": []
     },
@@ -3206,13 +3206,13 @@
      "sector": "ヘルスケア",
      "close": 56.41,
      "change_pct": -0.91,
-     "turnover": 481000000.0,
-     "volume": 8522913.0,
-     "volume_ratio": 0.54,
+     "turnover": 484000000.0,
+     "volume": 8584500.0,
+     "volume_ratio": 0.55,
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   },
   {
    "key": "retail",
@@ -3228,7 +3228,7 @@
      "close": 197.85,
      "change_pct": 0.55,
      "turnover": 317000000.0,
-     "volume": 1599921.0,
+     "volume": 1599900.0,
      "volume_ratio": 0.51,
      "disclosures": []
     },
@@ -3238,8 +3238,8 @@
      "sector": "生活必需品",
      "close": 1056.83,
      "change_pct": 0.36,
-     "turnover": 1228000000.0,
-     "volume": 1161681.0,
+     "turnover": 1229000000.0,
+     "volume": 1163200.0,
      "volume_ratio": 0.51,
      "disclosures": []
     },
@@ -3250,7 +3250,7 @@
      "close": 141.18,
      "change_pct": 0.31,
      "turnover": 424000000.0,
-     "volume": 3002219.0,
+     "volume": 3002500.0,
      "volume_ratio": 0.43,
      "disclosures": []
     },
@@ -3260,9 +3260,9 @@
      "sector": "生活必需品",
      "close": 124.61,
      "change_pct": 0.23,
-     "turnover": 1489000000.0,
-     "volume": 11950506.0,
-     "volume_ratio": 0.49,
+     "turnover": 1492000000.0,
+     "volume": 11971700.0,
+     "volume_ratio": 0.5,
      "disclosures": []
     },
     {
@@ -3272,7 +3272,7 @@
      "close": 95.12,
      "change_pct": 0.15,
      "turnover": 167000000.0,
-     "volume": 1760368.0,
+     "volume": 1760400.0,
      "volume_ratio": 0.53,
      "disclosures": []
     },
@@ -3282,8 +3282,8 @@
      "sector": "一般消費財",
      "close": 273.99,
      "change_pct": -0.02,
-     "turnover": 5115000000.0,
-     "volume": 18669711.0,
+     "turnover": 5135000000.0,
+     "volume": 18740300.0,
      "volume_ratio": 0.47,
      "disclosures": []
     },
@@ -3294,7 +3294,7 @@
      "close": 161.96,
      "change_pct": -0.13,
      "turnover": 440000000.0,
-     "volume": 2718618.0,
+     "volume": 2719000.0,
      "volume_ratio": 0.68,
      "disclosures": []
     },
@@ -3304,9 +3304,9 @@
      "sector": "生活必需品",
      "close": 143.97,
      "change_pct": -0.31,
-     "turnover": 399000000.0,
-     "volume": 2772355.0,
-     "volume_ratio": 0.95,
+     "turnover": 471000000.0,
+     "volume": 3272800.0,
+     "volume_ratio": 1.12,
      "disclosures": []
     },
     {
@@ -3316,7 +3316,7 @@
      "close": 33.42,
      "change_pct": -0.8,
      "turnover": 565000000.0,
-     "volume": 16898219.0,
+     "volume": 16916000.0,
      "volume_ratio": 0.67,
      "disclosures": []
     },
@@ -3327,7 +3327,7 @@
      "close": 97.78,
      "change_pct": -1.31,
      "turnover": 247000000.0,
-     "volume": 2528602.0,
+     "volume": 2529300.0,
      "volume_ratio": 0.59,
      "disclosures": []
     },
@@ -3338,12 +3338,12 @@
      "close": 151.14,
      "change_pct": -1.59,
      "turnover": 183000000.0,
-     "volume": 1213780.0,
+     "volume": 1213800.0,
      "volume_ratio": 0.55,
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   },
   {
    "key": "travel",
@@ -3358,8 +3358,8 @@
      "sector": "一般消費財",
      "close": 408.67,
      "change_pct": 0.63,
-     "turnover": 303000000.0,
-     "volume": 740716.0,
+     "turnover": 305000000.0,
+     "volume": 745700.0,
      "volume_ratio": 0.46,
      "disclosures": []
     },
@@ -3370,7 +3370,7 @@
      "close": 303.38,
      "change_pct": 0.35,
      "turnover": 371000000.0,
-     "volume": 1223924.0,
+     "volume": 1224200.0,
      "volume_ratio": 0.62,
      "disclosures": []
     },
@@ -3381,7 +3381,7 @@
      "close": 358.21,
      "change_pct": -0.04,
      "turnover": 333000000.0,
-     "volume": 928421.0,
+     "volume": 928400.0,
      "volume_ratio": 0.33,
      "disclosures": []
     },
@@ -3392,7 +3392,7 @@
      "close": 182.12,
      "change_pct": -0.18,
      "turnover": 318000000.0,
-     "volume": 1743413.0,
+     "volume": 1744100.0,
      "volume_ratio": 0.39,
      "disclosures": []
     },
@@ -3403,7 +3403,7 @@
      "close": 107.88,
      "change_pct": -0.2,
      "turnover": 230000000.0,
-     "volume": 2129460.0,
+     "volume": 2129600.0,
      "volume_ratio": 0.58,
      "disclosures": []
     },
@@ -3414,7 +3414,7 @@
      "close": 29.85,
      "change_pct": -0.23,
      "turnover": 394000000.0,
-     "volume": 13187456.0,
+     "volume": 13190000.0,
      "volume_ratio": 0.67,
      "disclosures": []
     },
@@ -3425,7 +3425,7 @@
      "close": 232.53,
      "change_pct": -0.35,
      "turnover": 166000000.0,
-     "volume": 712218.0,
+     "volume": 712700.0,
      "volume_ratio": 0.54,
      "disclosures": []
     },
@@ -3436,7 +3436,7 @@
      "close": 83.14,
      "change_pct": -0.53,
      "turnover": 223000000.0,
-     "volume": 2682473.0,
+     "volume": 2683000.0,
      "volume_ratio": 0.49,
      "disclosures": []
     },
@@ -3446,8 +3446,8 @@
      "sector": "資本財",
      "close": 160.87,
      "change_pct": -0.54,
-     "turnover": 823000000.0,
-     "volume": 5114360.0,
+     "turnover": 828000000.0,
+     "volume": 5144200.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -3457,8 +3457,8 @@
      "sector": null,
      "close": 12.17,
      "change_pct": -0.65,
-     "turnover": 359000000.0,
-     "volume": 29525959.0,
+     "turnover": 360000000.0,
+     "volume": 29546500.0,
      "volume_ratio": 0.56,
      "disclosures": []
     },
@@ -3469,12 +3469,12 @@
      "close": 149.19,
      "change_pct": -1.58,
      "turnover": 529000000.0,
-     "volume": 3544083.0,
+     "volume": 3544500.0,
      "volume_ratio": 0.54,
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 1
   },
   {
    "key": "regional_banks",
@@ -3490,7 +3490,7 @@
      "close": 203.3,
      "change_pct": 0.08,
      "turnover": 286000000.0,
-     "volume": 1406674.0,
+     "volume": 1406800.0,
      "volume_ratio": 0.6,
      "disclosures": []
     },
@@ -3512,7 +3512,7 @@
      "close": 55.75,
      "change_pct": -0.11,
      "turnover": 121000000.0,
-     "volume": 2174481.0,
+     "volume": 2174500.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -3522,8 +3522,8 @@
      "sector": "金融",
      "close": 18.12,
      "change_pct": -0.17,
-     "turnover": 131000000.0,
-     "volume": 7252473.0,
+     "turnover": 133000000.0,
+     "volume": 7341700.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -3534,7 +3534,7 @@
      "close": 191.4,
      "change_pct": -0.23,
      "turnover": 119000000.0,
-     "volume": 623623.0,
+     "volume": 623600.0,
      "volume_ratio": 0.56,
      "disclosures": []
     },
@@ -3545,7 +3545,7 @@
      "close": 24.5,
      "change_pct": -0.24,
      "turnover": 165000000.0,
-     "volume": 6740216.0,
+     "volume": 6741100.0,
      "volume_ratio": 0.54,
      "disclosures": []
     },
@@ -3555,9 +3555,9 @@
      "sector": "金融",
      "close": 53.32,
      "change_pct": -0.28,
-     "turnover": 278000000.0,
-     "volume": 5221979.0,
-     "volume_ratio": 0.6,
+     "turnover": 282000000.0,
+     "volume": 5286800.0,
+     "volume_ratio": 0.61,
      "disclosures": []
     },
     {
@@ -3566,9 +3566,9 @@
      "sector": "金融",
      "close": 13.44,
      "change_pct": -0.3,
-     "turnover": 187000000.0,
-     "volume": 13891606.0,
-     "volume_ratio": 0.43,
+     "turnover": 189000000.0,
+     "volume": 14083900.0,
+     "volume_ratio": 0.44,
      "disclosures": []
     },
     {
@@ -3578,7 +3578,7 @@
      "close": 114.64,
      "change_pct": -0.3,
      "turnover": 103000000.0,
-     "volume": 898409.0,
+     "volume": 898400.0,
      "volume_ratio": 0.7,
      "disclosures": []
     },
@@ -3589,7 +3589,7 @@
      "close": 47.06,
      "change_pct": -0.32,
      "turnover": 172000000.0,
-     "volume": 3654400.0,
+     "volume": 3654500.0,
      "volume_ratio": 0.51,
      "disclosures": []
     },
@@ -3600,7 +3600,7 @@
      "close": 56.22,
      "change_pct": -0.32,
      "turnover": 56000000.0,
-     "volume": 987844.0,
+     "volume": 987800.0,
      "volume_ratio": 0.48,
      "disclosures": []
     },
@@ -3610,9 +3610,9 @@
      "sector": null,
      "close": 20.35,
      "change_pct": -0.44,
-     "turnover": 88000000.0,
-     "volume": 4320000.0,
-     "volume_ratio": 0.53,
+     "turnover": 91000000.0,
+     "volume": 4495000.0,
+     "volume_ratio": 0.55,
      "disclosures": []
     },
     {
@@ -3622,7 +3622,7 @@
      "close": 62.94,
      "change_pct": -1.44,
      "turnover": 49000000.0,
-     "volume": 775225.0,
+     "volume": 775200.0,
      "volume_ratio": 0.56,
      "disclosures": []
     }
@@ -3642,8 +3642,8 @@
      "sector": "金融",
      "close": 311.19,
      "change_pct": -0.07,
-     "turnover": 1624000000.0,
-     "volume": 5217601.0,
+     "turnover": 1625000000.0,
+     "volume": 5222400.0,
      "volume_ratio": 0.61,
      "disclosures": []
     },
@@ -3653,8 +3653,8 @@
      "sector": "金融",
      "close": 47.19,
      "change_pct": -0.08,
-     "turnover": 836000000.0,
-     "volume": 17719605.0,
+     "turnover": 837000000.0,
+     "volume": 17732300.0,
      "volume_ratio": 0.39,
      "disclosures": []
     },
@@ -3665,7 +3665,7 @@
      "close": 94.92,
      "change_pct": -0.29,
      "turnover": 329000000.0,
-     "volume": 3470529.0,
+     "volume": 3470800.0,
      "volume_ratio": 0.33,
      "disclosures": []
     },
@@ -3675,8 +3675,8 @@
      "sector": "金融",
      "close": 111.68,
      "change_pct": -0.33,
-     "turnover": 537000000.0,
-     "volume": 4812138.0,
+     "turnover": 538000000.0,
+     "volume": 4815100.0,
      "volume_ratio": 0.41,
      "disclosures": []
     },
@@ -3686,9 +3686,9 @@
      "sector": "金融",
      "close": 79.33,
      "change_pct": -0.35,
-     "turnover": 599000000.0,
-     "volume": 7548336.0,
-     "volume_ratio": 0.55,
+     "turnover": 633000000.0,
+     "volume": 7985600.0,
+     "volume_ratio": 0.58,
      "disclosures": []
     },
     {
@@ -3697,8 +3697,8 @@
      "sector": "金融",
      "close": 813.62,
      "change_pct": -0.46,
-     "turnover": 1037000000.0,
-     "volume": 1274875.0,
+     "turnover": 1039000000.0,
+     "volume": 1276400.0,
      "volume_ratio": 0.62,
      "disclosures": []
     },
@@ -3708,13 +3708,13 @@
      "sector": "金融",
      "close": 166.79,
      "change_pct": -0.69,
-     "turnover": 664000000.0,
-     "volume": 3983453.0,
+     "turnover": 665000000.0,
+     "volume": 3988700.0,
      "volume_ratio": 0.64,
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 3
   },
   {
    "key": "space",
@@ -3730,7 +3730,7 @@
      "close": 4.02,
      "change_pct": 2.55,
      "turnover": 5000000.0,
-     "volume": 1230881.0,
+     "volume": 1230900.0,
      "volume_ratio": 0.45,
      "disclosures": []
     },
@@ -3741,7 +3741,7 @@
      "close": 17.14,
      "change_pct": 0.94,
      "turnover": 13000000.0,
-     "volume": 738323.0,
+     "volume": 739200.0,
      "volume_ratio": 0.66,
      "disclosures": []
     },
@@ -3751,8 +3751,8 @@
      "sector": null,
      "close": 154.5,
      "change_pct": 0.02,
-     "turnover": 13092000000.0,
-     "volume": 84736323.0,
+     "turnover": 13110000000.0,
+     "volume": 84853400.0,
      "volume_ratio": 0.76,
      "disclosures": []
     },
@@ -3762,8 +3762,8 @@
      "sector": null,
      "close": 26.47,
      "change_pct": -0.11,
-     "turnover": 414000000.0,
-     "volume": 15642723.0,
+     "turnover": 415000000.0,
+     "volume": 15667000.0,
      "volume_ratio": 0.94,
      "disclosures": []
     },
@@ -3774,7 +3774,7 @@
      "close": 6.14,
      "change_pct": -0.16,
      "turnover": 77000000.0,
-     "volume": 12504816.0,
+     "volume": 12524600.0,
      "volume_ratio": 1.11,
      "disclosures": []
     },
@@ -3785,7 +3785,7 @@
      "close": 37.03,
      "change_pct": -0.78,
      "turnover": 40000000.0,
-     "volume": 1084827.0,
+     "volume": 1084800.0,
      "volume_ratio": 0.41,
      "disclosures": []
     },
@@ -3795,9 +3795,9 @@
      "sector": null,
      "close": 53.67,
      "change_pct": -0.99,
-     "turnover": 687000000.0,
-     "volume": 12796933.0,
-     "volume_ratio": 0.77,
+     "turnover": 690000000.0,
+     "volume": 12859500.0,
+     "volume_ratio": 0.78,
      "disclosures": []
     },
     {
@@ -3807,7 +3807,7 @@
      "close": 18.98,
      "change_pct": -1.17,
      "turnover": 38000000.0,
-     "volume": 2000305.0,
+     "volume": 2001200.0,
      "volume_ratio": 0.74,
      "disclosures": []
     },
@@ -3818,8 +3818,8 @@
      "close": 11.9,
      "change_pct": -1.9,
      "turnover": 82000000.0,
-     "volume": 6905616.0,
-     "volume_ratio": 0.54,
+     "volume": 6926400.0,
+     "volume_ratio": 0.55,
      "disclosures": []
     },
     {
@@ -3828,13 +3828,13 @@
      "sector": null,
      "close": 9.32,
      "change_pct": -2.1,
-     "turnover": 66000000.0,
-     "volume": 7116525.0,
+     "turnover": 67000000.0,
+     "volume": 7167200.0,
      "volume_ratio": 0.88,
      "disclosures": []
     }
    ],
-   "news_count": 3
+   "news_count": 1
   },
   {
    "key": "ev_autonomy",
@@ -3850,7 +3850,7 @@
      "close": 9.31,
      "change_pct": 2.65,
      "turnover": 115000000.0,
-     "volume": 12381985.0,
+     "volume": 12402500.0,
      "volume_ratio": 1.27,
      "disclosures": []
     },
@@ -3860,8 +3860,8 @@
      "sector": null,
      "close": 12.8,
      "change_pct": 0.71,
-     "turnover": 306000000.0,
-     "volume": 23906473.0,
+     "turnover": 307000000.0,
+     "volume": 23947600.0,
      "volume_ratio": 0.73,
      "disclosures": []
     },
@@ -3872,7 +3872,7 @@
      "close": 12.09,
      "change_pct": 0.5,
      "turnover": 39000000.0,
-     "volume": 3195650.0,
+     "volume": 3195700.0,
      "volume_ratio": 0.81,
      "disclosures": []
     },
@@ -3883,7 +3883,7 @@
      "close": 90.62,
      "change_pct": -0.23,
      "turnover": 324000000.0,
-     "volume": 3572566.0,
+     "volume": 3575700.0,
      "volume_ratio": 0.32,
      "disclosures": []
     },
@@ -3893,9 +3893,9 @@
      "sector": "一般消費財",
      "close": 12.52,
      "change_pct": -0.24,
-     "turnover": 307000000.0,
-     "volume": 24557170.0,
-     "volume_ratio": 0.43,
+     "turnover": 308000000.0,
+     "volume": 24593600.0,
+     "volume_ratio": 0.44,
      "disclosures": []
     },
     {
@@ -3905,7 +3905,7 @@
      "close": 2.53,
      "change_pct": -0.39,
      "turnover": 155000000.0,
-     "volume": 61144704.0,
+     "volume": 61227500.0,
      "volume_ratio": 1.09,
      "disclosures": []
     },
@@ -3915,9 +3915,9 @@
      "sector": "一般消費財",
      "close": 384.24,
      "change_pct": -0.41,
-     "turnover": 5977000000.0,
-     "volume": 15555832.0,
-     "volume_ratio": 0.46,
+     "turnover": 6009000000.0,
+     "volume": 15639800.0,
+     "volume_ratio": 0.47,
      "disclosures": []
     },
     {
@@ -3927,7 +3927,7 @@
      "close": 2.82,
      "change_pct": -1.4,
      "turnover": 26000000.0,
-     "volume": 9328720.0,
+     "volume": 9356500.0,
      "volume_ratio": 0.77,
      "disclosures": []
     },
@@ -3938,7 +3938,7 @@
      "close": 4.76,
      "change_pct": -2.26,
      "turnover": 60000000.0,
-     "volume": 12665067.0,
+     "volume": 12665900.0,
      "volume_ratio": 1.75,
      "disclosures": []
     },
@@ -3949,7 +3949,7 @@
      "close": 58.86,
      "change_pct": -3.29,
      "turnover": 1233000000.0,
-     "volume": 20944218.0,
+     "volume": 20955800.0,
      "volume_ratio": 0.94,
      "disclosures": []
     }
@@ -3970,7 +3970,7 @@
      "close": 2.29,
      "change_pct": 3.15,
      "turnover": 11000000.0,
-     "volume": 4966352.0,
+     "volume": 4980100.0,
      "volume_ratio": 0.88,
      "disclosures": []
     },
@@ -3980,9 +3980,9 @@
      "sector": "資本財",
      "close": 164.95,
      "change_pct": 0.11,
-     "turnover": 202000000.0,
-     "volume": 1223775.0,
-     "volume_ratio": 0.4,
+     "turnover": 204000000.0,
+     "volume": 1236500.0,
+     "volume_ratio": 0.41,
      "disclosures": []
     },
     {
@@ -3991,9 +3991,9 @@
      "sector": "資本財",
      "close": 404.16,
      "change_pct": -0.19,
-     "turnover": 148000000.0,
-     "volume": 366782.0,
-     "volume_ratio": 0.39,
+     "turnover": 154000000.0,
+     "volume": 381400.0,
+     "volume_ratio": 0.4,
      "disclosures": []
     },
     {
@@ -4002,9 +4002,9 @@
      "sector": null,
      "close": 48.99,
      "change_pct": -0.39,
-     "turnover": 63000000.0,
-     "volume": 1294488.0,
-     "volume_ratio": 0.62,
+     "turnover": 65000000.0,
+     "volume": 1319400.0,
+     "volume_ratio": 0.64,
      "disclosures": []
     },
     {
@@ -4014,7 +4014,7 @@
      "close": 332.21,
      "change_pct": -0.69,
      "turnover": 74000000.0,
-     "volume": 223695.0,
+     "volume": 223700.0,
      "volume_ratio": 0.58,
      "disclosures": []
     },
@@ -4025,7 +4025,7 @@
      "close": 432.49,
      "change_pct": -0.9,
      "turnover": 670000000.0,
-     "volume": 1549318.0,
+     "volume": 1550100.0,
      "volume_ratio": 0.7,
      "disclosures": []
     },
@@ -4036,7 +4036,7 @@
      "close": 32.71,
      "change_pct": -1.56,
      "turnover": 59000000.0,
-     "volume": 1796273.0,
+     "volume": 1797000.0,
      "volume_ratio": 0.58,
      "disclosures": []
     },
@@ -4046,8 +4046,8 @@
      "sector": "情報技術",
      "close": 220.31,
      "change_pct": -3.4,
-     "turnover": 588000000.0,
-     "volume": 2669332.0,
+     "turnover": 589000000.0,
+     "volume": 2671600.0,
      "volume_ratio": 0.84,
      "disclosures": []
     }
@@ -4067,9 +4067,9 @@
      "sector": "一般消費財",
      "close": 220.0,
      "change_pct": 0.12,
-     "turnover": 453000000.0,
-     "volume": 2058070.0,
-     "volume_ratio": 0.74,
+     "turnover": 459000000.0,
+     "volume": 2086700.0,
+     "volume_ratio": 0.75,
      "disclosures": []
     },
     {
@@ -4079,7 +4079,7 @@
      "close": 46.79,
      "change_pct": 0.09,
      "turnover": 103000000.0,
-     "volume": 2193494.0,
+     "volume": 2193700.0,
      "volume_ratio": 1.03,
      "disclosures": []
     },
@@ -4090,7 +4090,7 @@
      "close": 113.43,
      "change_pct": -0.33,
      "turnover": 129000000.0,
-     "volume": 1138190.0,
+     "volume": 1138200.0,
      "volume_ratio": 0.55,
      "disclosures": []
     },
@@ -4100,8 +4100,8 @@
      "sector": "一般消費財",
      "close": 330.36,
      "change_pct": -0.36,
-     "turnover": 984000000.0,
-     "volume": 2979795.0,
+     "turnover": 985000000.0,
+     "volume": 2982300.0,
      "volume_ratio": 0.72,
      "disclosures": []
     },
@@ -4112,7 +4112,7 @@
      "close": 130.99,
      "change_pct": -0.43,
      "turnover": 105000000.0,
-     "volume": 801157.0,
+     "volume": 802100.0,
      "volume_ratio": 0.53,
      "disclosures": []
     },
@@ -4122,9 +4122,9 @@
      "sector": "一般消費財",
      "close": 130.48,
      "change_pct": -0.56,
-     "turnover": 197000000.0,
-     "volume": 1510645.0,
-     "volume_ratio": 0.59,
+     "turnover": 205000000.0,
+     "volume": 1573700.0,
+     "volume_ratio": 0.62,
      "disclosures": []
     },
     {
@@ -4134,7 +4134,7 @@
      "close": 39.93,
      "change_pct": -0.57,
      "turnover": 59000000.0,
-     "volume": 1466893.0,
+     "volume": 1467000.0,
      "volume_ratio": 0.91,
      "disclosures": []
     },
@@ -4145,7 +4145,7 @@
      "close": 63.29,
      "change_pct": -1.05,
      "turnover": 219000000.0,
-     "volume": 3465512.0,
+     "volume": 3468000.0,
      "volume_ratio": 0.56,
      "disclosures": []
     },
@@ -4155,9 +4155,9 @@
      "sector": "一般消費財",
      "close": 4770.17,
      "change_pct": -1.55,
-     "turnover": 137000000.0,
-     "volume": 28647.0,
-     "volume_ratio": 0.72,
+     "turnover": 139000000.0,
+     "volume": 29100.0,
+     "volume_ratio": 0.73,
      "disclosures": []
     }
    ],
@@ -4176,8 +4176,8 @@
      "sector": "一般消費財",
      "close": 273.99,
      "change_pct": -0.02,
-     "turnover": 5115000000.0,
-     "volume": 18669711.0,
+     "turnover": 5135000000.0,
+     "volume": 18740300.0,
      "volume_ratio": 0.47,
      "disclosures": []
     },
@@ -4187,8 +4187,8 @@
      "sector": "情報技術",
      "close": 343.4,
      "change_pct": -0.1,
-     "turnover": 7058000000.0,
-     "volume": 20554218.0,
+     "turnover": 7096000000.0,
+     "volume": 20664300.0,
      "volume_ratio": 0.48,
      "disclosures": []
     },
@@ -4198,8 +4198,8 @@
      "sector": "情報技術",
      "close": 461.84,
      "change_pct": -0.41,
-     "turnover": 5412000000.0,
-     "volume": 11717714.0,
+     "turnover": 5421000000.0,
+     "volume": 11737300.0,
      "volume_ratio": 0.43,
      "disclosures": []
     },
@@ -4209,9 +4209,9 @@
      "sector": "一般消費財",
      "close": 384.24,
      "change_pct": -0.41,
-     "turnover": 5977000000.0,
-     "volume": 15555832.0,
-     "volume_ratio": 0.46,
+     "turnover": 6009000000.0,
+     "volume": 15639800.0,
+     "volume_ratio": 0.47,
      "disclosures": []
     },
     {
@@ -4220,8 +4220,8 @@
      "sector": "コミュニケーション",
      "close": 722.07,
      "change_pct": -0.97,
-     "turnover": 5546000000.0,
-     "volume": 7680668.0,
+     "turnover": 5561000000.0,
+     "volume": 7700800.0,
      "volume_ratio": 0.55,
      "disclosures": []
     },
@@ -4231,8 +4231,8 @@
      "sector": "情報技術",
      "close": 140.11,
      "change_pct": -1.23,
-     "turnover": 18904000000.0,
-     "volume": 134924561.0,
+     "turnover": 18974000000.0,
+     "volume": 135419300.0,
      "volume_ratio": 0.52,
      "disclosures": []
     },
@@ -4242,8 +4242,8 @@
      "sector": "コミュニケーション",
      "close": 285.55,
      "change_pct": -1.59,
-     "turnover": 6454000000.0,
-     "volume": 22603504.0,
+     "turnover": 6540000000.0,
+     "volume": 22901800.0,
      "volume_ratio": 0.67,
      "disclosures": []
     }
@@ -4264,7 +4264,7 @@
      "close": 10.88,
      "change_pct": 2.54,
      "turnover": 111000000.0,
-     "volume": 10210296.0,
+     "volume": 10215000.0,
      "volume_ratio": 1.11,
      "disclosures": []
     },
@@ -4275,7 +4275,7 @@
      "close": 278.82,
      "change_pct": 1.37,
      "turnover": 833000000.0,
-     "volume": 2986379.0,
+     "volume": 2987300.0,
      "volume_ratio": 0.78,
      "disclosures": []
     },
@@ -4285,8 +4285,8 @@
      "sector": null,
      "close": 445.02,
      "change_pct": 0.07,
-     "turnover": 319000000.0,
-     "volume": 717370.0,
+     "turnover": 320000000.0,
+     "volume": 718300.0,
      "volume_ratio": 0.78,
      "disclosures": []
     },
@@ -4297,7 +4297,7 @@
      "close": 146.81,
      "change_pct": -0.8,
      "turnover": 391000000.0,
-     "volume": 2661877.0,
+     "volume": 2662400.0,
      "volume_ratio": 0.58,
      "disclosures": []
     },
@@ -4308,7 +4308,7 @@
      "close": 78.14,
      "change_pct": -1.0,
      "turnover": 51000000.0,
-     "volume": 647631.0,
+     "volume": 648400.0,
      "volume_ratio": 0.74,
      "disclosures": []
     },
@@ -4318,8 +4318,8 @@
      "sector": null,
      "close": 20.23,
      "change_pct": -1.03,
-     "turnover": 164000000.0,
-     "volume": 8123061.0,
+     "turnover": 165000000.0,
+     "volume": 8138900.0,
      "volume_ratio": 0.93,
      "disclosures": []
     },
@@ -4330,7 +4330,7 @@
      "close": 139.17,
      "change_pct": -1.07,
      "turnover": 87000000.0,
-     "volume": 622629.0,
+     "volume": 625000.0,
      "volume_ratio": 0.52,
      "disclosures": []
     },
@@ -4340,9 +4340,9 @@
      "sector": null,
      "close": 66.29,
      "change_pct": -1.18,
-     "turnover": 132000000.0,
-     "volume": 1994726.0,
-     "volume_ratio": 0.74,
+     "turnover": 134000000.0,
+     "volume": 2022500.0,
+     "volume_ratio": 0.75,
      "disclosures": []
     },
     {
@@ -4352,8 +4352,8 @@
      "close": 7.28,
      "change_pct": -1.22,
      "turnover": 25000000.0,
-     "volume": 3403581.0,
-     "volume_ratio": 0.57,
+     "volume": 3484700.0,
+     "volume_ratio": 0.58,
      "disclosures": []
     },
     {
@@ -4363,7 +4363,7 @@
      "close": 7.8,
      "change_pct": -1.52,
      "turnover": 19000000.0,
-     "volume": 2422286.0,
+     "volume": 2424700.0,
      "volume_ratio": 0.88,
      "disclosures": []
     },
@@ -4374,7 +4374,7 @@
      "close": 3.0,
      "change_pct": -1.64,
      "turnover": 102000000.0,
-     "volume": 33925570.0,
+     "volume": 33983300.0,
      "volume_ratio": 1.01,
      "disclosures": []
     },
@@ -4385,7 +4385,7 @@
      "close": 5.77,
      "change_pct": -3.35,
      "turnover": 54000000.0,
-     "volume": 9343747.0,
+     "volume": 9346400.0,
      "volume_ratio": 0.7,
      "disclosures": []
     }
@@ -4406,7 +4406,7 @@
      "close": 278.82,
      "change_pct": 1.37,
      "turnover": 833000000.0,
-     "volume": 2986379.0,
+     "volume": 2987300.0,
      "volume_ratio": 0.78,
      "disclosures": []
     },
@@ -4416,8 +4416,8 @@
      "sector": null,
      "close": 445.02,
      "change_pct": 0.07,
-     "turnover": 319000000.0,
-     "volume": 717370.0,
+     "turnover": 320000000.0,
+     "volume": 718300.0,
      "volume_ratio": 0.78,
      "disclosures": []
     },
@@ -4427,8 +4427,8 @@
      "sector": "資本財",
      "close": 669.21,
      "change_pct": 0.01,
-     "turnover": 325000000.0,
-     "volume": 485902.0,
+     "turnover": 328000000.0,
+     "volume": 490700.0,
      "volume_ratio": 0.35,
      "disclosures": []
     },
@@ -4439,7 +4439,7 @@
      "close": 253.77,
      "change_pct": 0.01,
      "turnover": 237000000.0,
-     "volume": 935669.0,
+     "volume": 935700.0,
      "volume_ratio": 0.2,
      "disclosures": []
     },
@@ -4450,7 +4450,7 @@
      "close": 107.61,
      "change_pct": -0.1,
      "turnover": 172000000.0,
-     "volume": 1602324.0,
+     "volume": 1602400.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -4460,8 +4460,8 @@
      "sector": "資本財",
      "close": 445.43,
      "change_pct": -0.46,
-     "turnover": 87000000.0,
-     "volume": 194255.0,
+     "turnover": 86000000.0,
+     "volume": 193824.0,
      "volume_ratio": 0.42,
      "disclosures": []
     },
@@ -4472,7 +4472,7 @@
      "close": 146.81,
      "change_pct": -0.8,
      "turnover": 391000000.0,
-     "volume": 2661877.0,
+     "volume": 2662400.0,
      "volume_ratio": 0.58,
      "disclosures": []
     },
@@ -4482,8 +4482,8 @@
      "sector": "資本財",
      "close": 809.29,
      "change_pct": -0.83,
-     "turnover": 1465000000.0,
-     "volume": 1810498.0,
+     "turnover": 1471000000.0,
+     "volume": 1817100.0,
      "volume_ratio": 0.57,
      "disclosures": []
     },
@@ -4494,7 +4494,7 @@
      "close": 333.16,
      "change_pct": -0.87,
      "turnover": 440000000.0,
-     "volume": 1320470.0,
+     "volume": 1321300.0,
      "volume_ratio": 0.49,
      "disclosures": []
     },
@@ -4504,9 +4504,9 @@
      "sector": null,
      "close": 119.76,
      "change_pct": -1.04,
-     "turnover": 116000000.0,
-     "volume": 968247.0,
-     "volume_ratio": 0.41,
+     "turnover": 118000000.0,
+     "volume": 986800.0,
+     "volume_ratio": 0.42,
      "disclosures": []
     },
     {
@@ -4516,7 +4516,7 @@
      "close": 183.45,
      "change_pct": -2.2,
      "turnover": 491000000.0,
-     "volume": 2675486.0,
+     "volume": 2679000.0,
      "volume_ratio": 0.52,
      "disclosures": []
     },
@@ -4526,9 +4526,9 @@
      "sector": "資本財",
      "close": 208.51,
      "change_pct": -2.63,
-     "turnover": 1487000000.0,
-     "volume": 7131463.0,
-     "volume_ratio": 0.53,
+     "turnover": 1493000000.0,
+     "volume": 7158600.0,
+     "volume_ratio": 0.54,
      "disclosures": []
     },
     {
@@ -4538,7 +4538,7 @@
      "close": 161.62,
      "change_pct": -2.72,
      "turnover": 48000000.0,
-     "volume": 298892.0,
+     "volume": 299000.0,
      "volume_ratio": 0.48,
      "disclosures": []
     }
@@ -4559,7 +4559,7 @@
      "close": 82.13,
      "change_pct": 0.45,
      "turnover": 157000000.0,
-     "volume": 1916380.0,
+     "volume": 1916400.0,
      "volume_ratio": 0.27,
      "disclosures": []
     },
@@ -4569,9 +4569,9 @@
      "sector": "ヘルスケア",
      "close": 105.3,
      "change_pct": -0.09,
-     "turnover": 175000000.0,
-     "volume": 1660117.0,
-     "volume_ratio": 0.43,
+     "turnover": 180000000.0,
+     "volume": 1712400.0,
+     "volume_ratio": 0.45,
      "disclosures": []
     },
     {
@@ -4580,9 +4580,9 @@
      "sector": "ヘルスケア",
      "close": 93.36,
      "change_pct": -0.21,
-     "turnover": 365000000.0,
-     "volume": 3914495.0,
-     "volume_ratio": 0.43,
+     "turnover": 382000000.0,
+     "volume": 4093400.0,
+     "volume_ratio": 0.45,
      "disclosures": []
     },
     {
@@ -4592,7 +4592,7 @@
      "close": 106.98,
      "change_pct": -0.5,
      "turnover": 473000000.0,
-     "volume": 4425141.0,
+     "volume": 4425200.0,
      "volume_ratio": 0.63,
      "disclosures": []
     },
@@ -4603,7 +4603,7 @@
      "close": 79.96,
      "change_pct": -0.55,
      "turnover": 124000000.0,
-     "volume": 1550989.0,
+     "volume": 1551000.0,
      "volume_ratio": 0.48,
      "disclosures": []
     },
@@ -4614,7 +4614,7 @@
      "close": 105.34,
      "change_pct": -0.65,
      "turnover": 133000000.0,
-     "volume": 1262117.0,
+     "volume": 1262100.0,
      "volume_ratio": 0.66,
      "disclosures": []
     },
@@ -4625,7 +4625,7 @@
      "close": 432.49,
      "change_pct": -0.9,
      "turnover": 670000000.0,
-     "volume": 1549318.0,
+     "volume": 1550100.0,
      "volume_ratio": 0.7,
      "disclosures": []
     },
@@ -4635,9 +4635,9 @@
      "sector": "ヘルスケア",
      "close": 295.67,
      "change_pct": -1.19,
-     "turnover": 654000000.0,
-     "volume": 2211976.0,
-     "volume_ratio": 0.82,
+     "turnover": 670000000.0,
+     "volume": 2266300.0,
+     "volume_ratio": 0.84,
      "disclosures": []
     },
     {
@@ -4647,7 +4647,7 @@
      "close": 46.01,
      "change_pct": -2.19,
      "turnover": 465000000.0,
-     "volume": 10115918.0,
+     "volume": 10117200.0,
      "volume_ratio": 0.68,
      "disclosures": []
     },
@@ -4658,7 +4658,7 @@
      "close": 139.4,
      "change_pct": -3.1,
      "turnover": 101000000.0,
-     "volume": 723468.0,
+     "volume": 723500.0,
      "volume_ratio": 0.51,
      "disclosures": []
     }
@@ -4678,8 +4678,8 @@
      "sector": "ヘルスケア",
      "close": 476.59,
      "change_pct": 0.37,
-     "turnover": 641000000.0,
-     "volume": 1345519.0,
+     "turnover": 648000000.0,
+     "volume": 1358700.0,
      "volume_ratio": 0.48,
      "disclosures": []
     },
@@ -4689,8 +4689,8 @@
      "sector": "ヘルスケア",
      "close": 1350.39,
      "change_pct": 0.31,
-     "turnover": 1937000000.0,
-     "volume": 1434181.0,
+     "turnover": 1941000000.0,
+     "volume": 1437400.0,
      "volume_ratio": 0.49,
      "disclosures": []
     },
@@ -4701,7 +4701,7 @@
      "close": 28.2,
      "change_pct": -0.56,
      "turnover": 54000000.0,
-     "volume": 1910666.0,
+     "volume": 1911400.0,
      "volume_ratio": 0.32,
      "disclosures": []
     },
@@ -4711,8 +4711,8 @@
      "sector": null,
      "close": 40.31,
      "change_pct": -0.59,
-     "turnover": 250000000.0,
-     "volume": 6212546.0,
+     "turnover": 251000000.0,
+     "volume": 6215600.0,
      "volume_ratio": 0.6,
      "disclosures": []
     },
@@ -4723,7 +4723,7 @@
      "close": 12.6,
      "change_pct": -1.79,
      "turnover": 96000000.0,
-     "volume": 7633316.0,
+     "volume": 7643700.0,
      "volume_ratio": 0.73,
      "disclosures": []
     },
@@ -4734,7 +4734,7 @@
      "close": 13.61,
      "change_pct": -3.27,
      "turnover": 7000000.0,
-     "volume": 493010.0,
+     "volume": 493000.0,
      "volume_ratio": 0.56,
      "disclosures": []
     }
@@ -4755,7 +4755,7 @@
      "close": 5.39,
      "change_pct": 5.69,
      "turnover": 1000000.0,
-     "volume": 120116.0,
+     "volume": 120100.0,
      "volume_ratio": 1.13,
      "disclosures": []
     },
@@ -4766,7 +4766,7 @@
      "close": 17.74,
      "change_pct": 5.53,
      "turnover": 3000000.0,
-     "volume": 157328.0,
+     "volume": 157300.0,
      "volume_ratio": 0.54,
      "disclosures": []
     },
@@ -4777,7 +4777,7 @@
      "close": 18.72,
      "change_pct": 3.77,
      "turnover": 78000000.0,
-     "volume": 4155215.0,
+     "volume": 4155300.0,
      "volume_ratio": 1.6,
      "disclosures": []
     },
@@ -4788,7 +4788,7 @@
      "close": 17.48,
      "change_pct": 3.07,
      "turnover": 1000000.0,
-     "volume": 46730.0,
+     "volume": 46700.0,
      "volume_ratio": 0.29,
      "disclosures": []
     },
@@ -4799,7 +4799,7 @@
      "close": 4.02,
      "change_pct": 2.55,
      "turnover": 5000000.0,
-     "volume": 1230881.0,
+     "volume": 1230900.0,
      "volume_ratio": 0.45,
      "disclosures": []
     },
@@ -4810,7 +4810,7 @@
      "close": 10.88,
      "change_pct": 2.54,
      "turnover": 111000000.0,
-     "volume": 10210296.0,
+     "volume": 10215000.0,
      "volume_ratio": 1.11,
      "disclosures": []
     },
@@ -4821,7 +4821,7 @@
      "close": 8.11,
      "change_pct": 2.27,
      "turnover": 4000000.0,
-     "volume": 544341.0,
+     "volume": 544300.0,
      "volume_ratio": 1.05,
      "disclosures": []
     },
@@ -4832,7 +4832,7 @@
      "close": 38.35,
      "change_pct": 2.1,
      "turnover": 25000000.0,
-     "volume": 659998.0,
+     "volume": 660000.0,
      "volume_ratio": 0.39,
      "disclosures": []
     },
@@ -4840,10 +4840,10 @@
      "code": "GENB",
      "name": "Generate Biomedicines",
      "sector": null,
-     "close": 12.24,
-     "change_pct": 2.04,
+     "close": 12.25,
+     "change_pct": 2.08,
      "turnover": 5000000.0,
-     "volume": 445792.0,
+     "volume": 445800.0,
      "volume_ratio": 0.51,
      "disclosures": []
     },
@@ -4854,7 +4854,7 @@
      "close": 18.78,
      "change_pct": 1.51,
      "turnover": 1000000.0,
-     "volume": 51266.0,
+     "volume": 51300.0,
      "volume_ratio": 0.31,
      "disclosures": []
     },
@@ -4865,7 +4865,7 @@
      "close": 13.77,
      "change_pct": 1.32,
      "turnover": 3000000.0,
-     "volume": 197128.0,
+     "volume": 197400.0,
      "volume_ratio": 0.92,
      "disclosures": []
     },
@@ -4876,7 +4876,7 @@
      "close": 23.25,
      "change_pct": 1.22,
      "turnover": 14000000.0,
-     "volume": 591406.0,
+     "volume": 591400.0,
      "volume_ratio": 1.29,
      "disclosures": []
     },
@@ -4887,7 +4887,7 @@
      "close": 22.76,
      "change_pct": 0.93,
      "turnover": 10000000.0,
-     "volume": 427120.0,
+     "volume": 427500.0,
      "volume_ratio": 0.91,
      "disclosures": []
     },
@@ -4898,7 +4898,7 @@
      "close": 12.9,
      "change_pct": 0.78,
      "turnover": 15000000.0,
-     "volume": 1141639.0,
+     "volume": 1141600.0,
      "volume_ratio": 1.01,
      "disclosures": []
     },
@@ -4909,7 +4909,7 @@
      "close": 5.3,
      "change_pct": 0.76,
      "turnover": 0.0,
-     "volume": 82099.0,
+     "volume": 82100.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -4920,7 +4920,7 @@
      "close": 26.09,
      "change_pct": 0.73,
      "turnover": 5000000.0,
-     "volume": 205477.0,
+     "volume": 205500.0,
      "volume_ratio": 1.14,
      "disclosures": []
     },
@@ -4931,7 +4931,7 @@
      "close": 28.58,
      "change_pct": 0.67,
      "turnover": 1000000.0,
-     "volume": 22613.0,
+     "volume": 22600.0,
      "volume_ratio": 0.3,
      "disclosures": []
     },
@@ -4942,7 +4942,7 @@
      "close": 15.97,
      "change_pct": 0.57,
      "turnover": 7000000.0,
-     "volume": 467963.0,
+     "volume": 468000.0,
      "volume_ratio": 0.41,
      "disclosures": []
     },
@@ -4953,7 +4953,7 @@
      "close": 7.66,
      "change_pct": 0.52,
      "turnover": 3000000.0,
-     "volume": 334516.0,
+     "volume": 334600.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -4964,7 +4964,7 @@
      "close": 14.5,
      "change_pct": 0.49,
      "turnover": 13000000.0,
-     "volume": 915915.0,
+     "volume": 915900.0,
      "volume_ratio": 0.95,
      "disclosures": []
     },
@@ -4975,7 +4975,7 @@
      "close": 29.4,
      "change_pct": 0.48,
      "turnover": 41000000.0,
-     "volume": 1403982.0,
+     "volume": 1404000.0,
      "volume_ratio": 0.55,
      "disclosures": []
     },
@@ -4986,7 +4986,7 @@
      "close": 27.38,
      "change_pct": 0.44,
      "turnover": 17000000.0,
-     "volume": 615813.0,
+     "volume": 615800.0,
      "volume_ratio": 1.51,
      "disclosures": []
     },
@@ -5008,7 +5008,7 @@
      "close": 23.4,
      "change_pct": 0.3,
      "turnover": 5000000.0,
-     "volume": 202875.0,
+     "volume": 202900.0,
      "volume_ratio": 0.59,
      "disclosures": []
     },
@@ -5019,8 +5019,8 @@
      "close": 20.94,
      "change_pct": 0.24,
      "turnover": 6000000.0,
-     "volume": 267207.0,
-     "volume_ratio": 0.47,
+     "volume": 268900.0,
+     "volume_ratio": 0.48,
      "disclosures": []
     },
     {
@@ -5030,7 +5030,7 @@
      "close": 26.26,
      "change_pct": 0.23,
      "turnover": 1000000.0,
-     "volume": 32925.0,
+     "volume": 32900.0,
      "volume_ratio": 0.24,
      "disclosures": []
     },
@@ -5041,7 +5041,7 @@
      "close": 14.13,
      "change_pct": 0.14,
      "turnover": 12000000.0,
-     "volume": 867568.0,
+     "volume": 867600.0,
      "volume_ratio": 0.91,
      "disclosures": []
     },
@@ -5052,7 +5052,7 @@
      "close": 7.79,
      "change_pct": 0.13,
      "turnover": 1000000.0,
-     "volume": 142852.0,
+     "volume": 142900.0,
      "volume_ratio": 0.79,
      "disclosures": []
     },
@@ -5063,7 +5063,7 @@
      "close": 48.7,
      "change_pct": 0.1,
      "turnover": 11000000.0,
-     "volume": 219380.0,
+     "volume": 219400.0,
      "volume_ratio": 0.47,
      "disclosures": []
     },
@@ -5074,7 +5074,7 @@
      "close": 38.22,
      "change_pct": 0.05,
      "turnover": 14000000.0,
-     "volume": 368318.0,
+     "volume": 368300.0,
      "volume_ratio": 0.32,
      "disclosures": []
     },
@@ -5084,8 +5084,8 @@
      "sector": null,
      "close": 154.5,
      "change_pct": 0.02,
-     "turnover": 13092000000.0,
-     "volume": 84736323.0,
+     "turnover": 13110000000.0,
+     "volume": 84853400.0,
      "volume_ratio": 0.76,
      "disclosures": []
     },
@@ -5096,7 +5096,7 @@
      "close": 46.0,
      "change_pct": 0.0,
      "turnover": 8000000.0,
-     "volume": 184503.0,
+     "volume": 184500.0,
      "volume_ratio": 0.28,
      "disclosures": []
     },
@@ -5106,9 +5106,9 @@
      "sector": null,
      "close": 36.48,
      "change_pct": -0.05,
-     "turnover": 167000000.0,
-     "volume": 4590961.0,
-     "volume_ratio": 1.57,
+     "turnover": 169000000.0,
+     "volume": 4635900.0,
+     "volume_ratio": 1.58,
      "disclosures": []
     },
     {
@@ -5118,7 +5118,7 @@
      "close": 12.13,
      "change_pct": -0.16,
      "turnover": 6000000.0,
-     "volume": 518413.0,
+     "volume": 518400.0,
      "volume_ratio": 0.62,
      "disclosures": []
     },
@@ -5129,7 +5129,7 @@
      "close": 148.84,
      "change_pct": -0.16,
      "turnover": 58000000.0,
-     "volume": 392654.0,
+     "volume": 392700.0,
      "volume_ratio": 0.72,
      "disclosures": []
     },
@@ -5140,7 +5140,7 @@
      "close": 8.39,
      "change_pct": -0.24,
      "turnover": 16000000.0,
-     "volume": 1957001.0,
+     "volume": 1958000.0,
      "volume_ratio": 0.54,
      "disclosures": []
     },
@@ -5151,7 +5151,7 @@
      "close": 16.93,
      "change_pct": -0.24,
      "turnover": 106000000.0,
-     "volume": 6237296.0,
+     "volume": 6237900.0,
      "volume_ratio": 0.71,
      "disclosures": []
     },
@@ -5162,7 +5162,7 @@
      "close": 15.36,
      "change_pct": -0.26,
      "turnover": 14000000.0,
-     "volume": 898585.0,
+     "volume": 898600.0,
      "volume_ratio": 0.35,
      "disclosures": []
     },
@@ -5173,7 +5173,7 @@
      "close": 18.49,
      "change_pct": -0.27,
      "turnover": 24000000.0,
-     "volume": 1319438.0,
+     "volume": 1319400.0,
      "volume_ratio": 1.58,
      "disclosures": []
     },
@@ -5184,7 +5184,7 @@
      "close": 17.25,
      "change_pct": -0.29,
      "turnover": 10000000.0,
-     "volume": 586453.0,
+     "volume": 586500.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -5195,7 +5195,7 @@
      "close": 33.8,
      "change_pct": -0.5,
      "turnover": 35000000.0,
-     "volume": 1050141.0,
+     "volume": 1050200.0,
      "volume_ratio": 0.37,
      "disclosures": []
     },
@@ -5206,7 +5206,7 @@
      "close": 34.8,
      "change_pct": -0.51,
      "turnover": 17000000.0,
-     "volume": 490912.0,
+     "volume": 490900.0,
      "volume_ratio": 0.54,
      "disclosures": []
     },
@@ -5217,7 +5217,7 @@
      "close": 5.05,
      "change_pct": -0.59,
      "turnover": 11000000.0,
-     "volume": 2194017.0,
+     "volume": 2194000.0,
      "volume_ratio": 4.67,
      "disclosures": []
     },
@@ -5228,7 +5228,7 @@
      "close": 12.24,
      "change_pct": -0.65,
      "turnover": 2000000.0,
-     "volume": 125099.0,
+     "volume": 125100.0,
      "volume_ratio": 0.47,
      "disclosures": []
     },
@@ -5239,7 +5239,7 @@
      "close": 21.49,
      "change_pct": -0.69,
      "turnover": 16000000.0,
-     "volume": 743471.0,
+     "volume": 743600.0,
      "volume_ratio": 0.4,
      "disclosures": []
     },
@@ -5250,7 +5250,7 @@
      "close": 26.98,
      "change_pct": -0.7,
      "turnover": 102000000.0,
-     "volume": 3780868.0,
+     "volume": 3780900.0,
      "volume_ratio": 1.23,
      "disclosures": []
     },
@@ -5261,7 +5261,7 @@
      "close": 17.46,
      "change_pct": -0.8,
      "turnover": 26000000.0,
-     "volume": 1477392.0,
+     "volume": 1477400.0,
      "volume_ratio": 0.59,
      "disclosures": []
     },
@@ -5272,7 +5272,7 @@
      "close": 42.64,
      "change_pct": -0.88,
      "turnover": 132000000.0,
-     "volume": 3084160.0,
+     "volume": 3084300.0,
      "volume_ratio": 0.82,
      "disclosures": []
     },
@@ -5283,7 +5283,7 @@
      "close": 32.25,
      "change_pct": -0.95,
      "turnover": 10000000.0,
-     "volume": 312556.0,
+     "volume": 312600.0,
      "volume_ratio": 0.43,
      "disclosures": []
     },
@@ -5294,7 +5294,7 @@
      "close": 20.63,
      "change_pct": -0.96,
      "turnover": 5000000.0,
-     "volume": 255675.0,
+     "volume": 255700.0,
      "volume_ratio": 0.72,
      "disclosures": []
     },
@@ -5305,7 +5305,7 @@
      "close": 35.65,
      "change_pct": -0.97,
      "turnover": 86000000.0,
-     "volume": 2421745.0,
+     "volume": 2421700.0,
      "volume_ratio": 1.39,
      "disclosures": []
     },
@@ -5316,7 +5316,7 @@
      "close": 10.4,
      "change_pct": -1.14,
      "turnover": 4000000.0,
-     "volume": 338115.0,
+     "volume": 338100.0,
      "volume_ratio": 0.92,
      "disclosures": []
     },
@@ -5327,7 +5327,7 @@
      "close": 58.68,
      "change_pct": -1.15,
      "turnover": 214000000.0,
-     "volume": 3642456.0,
+     "volume": 3647000.0,
      "volume_ratio": 0.87,
      "disclosures": []
     },
@@ -5338,7 +5338,7 @@
      "close": 8.42,
      "change_pct": -1.17,
      "turnover": 13000000.0,
-     "volume": 1506226.0,
+     "volume": 1506200.0,
      "volume_ratio": 0.97,
      "disclosures": []
     },
@@ -5349,7 +5349,7 @@
      "close": 55.87,
      "change_pct": -1.25,
      "turnover": 127000000.0,
-     "volume": 2266569.0,
+     "volume": 2266600.0,
      "volume_ratio": 1.18,
      "disclosures": []
     },
@@ -5359,9 +5359,9 @@
      "sector": null,
      "close": 19.96,
      "change_pct": -1.43,
-     "turnover": 55000000.0,
-     "volume": 2762861.0,
-     "volume_ratio": 0.65,
+     "turnover": 57000000.0,
+     "volume": 2832000.0,
+     "volume_ratio": 0.67,
      "disclosures": []
     },
     {
@@ -5371,7 +5371,7 @@
      "close": 13.33,
      "change_pct": -1.48,
      "turnover": 3000000.0,
-     "volume": 196198.0,
+     "volume": 196200.0,
      "volume_ratio": 0.39,
      "disclosures": []
     },
@@ -5382,7 +5382,7 @@
      "close": 18.27,
      "change_pct": -1.67,
      "turnover": 3000000.0,
-     "volume": 183318.0,
+     "volume": 183300.0,
      "volume_ratio": 0.56,
      "disclosures": []
     },
@@ -5393,7 +5393,7 @@
      "close": 16.52,
      "change_pct": -1.9,
      "turnover": 13000000.0,
-     "volume": 757998.0,
+     "volume": 758000.0,
      "volume_ratio": 1.22,
      "disclosures": []
     },
@@ -5404,7 +5404,7 @@
      "close": 13.16,
      "change_pct": -2.01,
      "turnover": 3000000.0,
-     "volume": 249878.0,
+     "volume": 249900.0,
      "volume_ratio": 0.59,
      "disclosures": []
     },
@@ -5415,8 +5415,8 @@
      "close": 17.81,
      "change_pct": -2.41,
      "turnover": 9000000.0,
-     "volume": 479860.0,
-     "volume_ratio": 1.8,
+     "volume": 479900.0,
+     "volume_ratio": 1.81,
      "disclosures": []
     },
     {
@@ -5425,9 +5425,9 @@
      "sector": null,
      "close": 150.34,
      "change_pct": -2.48,
-     "turnover": 16664000000.0,
-     "volume": 110841056.0,
-     "volume_ratio": 0.63,
+     "turnover": 16816000000.0,
+     "volume": 111855400.0,
+     "volume_ratio": 0.64,
      "disclosures": []
     },
     {
@@ -5437,7 +5437,7 @@
      "close": 15.38,
      "change_pct": -2.53,
      "turnover": 58000000.0,
-     "volume": 3753542.0,
+     "volume": 3753500.0,
      "volume_ratio": 0.8,
      "disclosures": []
     },
@@ -5448,7 +5448,7 @@
      "close": 18.2,
      "change_pct": -2.59,
      "turnover": 34000000.0,
-     "volume": 1872084.0,
+     "volume": 1872100.0,
      "volume_ratio": 0.55,
      "disclosures": []
     },
@@ -5459,7 +5459,7 @@
      "close": 10.44,
      "change_pct": -2.7,
      "turnover": 4000000.0,
-     "volume": 429883.0,
+     "volume": 429900.0,
      "volume_ratio": 0.94,
      "disclosures": []
     },
@@ -5470,7 +5470,7 @@
      "close": 16.47,
      "change_pct": -3.17,
      "turnover": 4000000.0,
-     "volume": 244057.0,
+     "volume": 244100.0,
      "volume_ratio": 0.58,
      "disclosures": []
     },
@@ -5481,7 +5481,7 @@
      "close": 13.61,
      "change_pct": -3.27,
      "turnover": 7000000.0,
-     "volume": 493010.0,
+     "volume": 493000.0,
      "volume_ratio": 0.56,
      "disclosures": []
     },
@@ -5491,8 +5491,8 @@
      "sector": null,
      "close": 30.51,
      "change_pct": -3.36,
-     "turnover": 51000000.0,
-     "volume": 1687077.0,
+     "turnover": 52000000.0,
+     "volume": 1691500.0,
      "volume_ratio": 0.52,
      "disclosures": []
     },
@@ -5502,9 +5502,9 @@
      "sector": null,
      "close": 117.32,
      "change_pct": -3.42,
-     "turnover": 2056000000.0,
-     "volume": 17520620.0,
-     "volume_ratio": 1.04,
+     "turnover": 2063000000.0,
+     "volume": 17582200.0,
+     "volume_ratio": 1.05,
      "disclosures": []
     },
     {
@@ -5514,8 +5514,8 @@
      "close": 14.25,
      "change_pct": -3.78,
      "turnover": 8000000.0,
-     "volume": 550877.0,
-     "volume_ratio": 1.02,
+     "volume": 567500.0,
+     "volume_ratio": 1.05,
      "disclosures": []
     },
     {
@@ -5525,7 +5525,7 @@
      "close": 22.84,
      "change_pct": -3.79,
      "turnover": 178000000.0,
-     "volume": 7782330.0,
+     "volume": 7785800.0,
      "volume_ratio": 1.19,
      "disclosures": []
     },
@@ -5536,7 +5536,7 @@
      "close": 21.73,
      "change_pct": -3.89,
      "turnover": 4000000.0,
-     "volume": 188867.0,
+     "volume": 188900.0,
      "volume_ratio": 0.8,
      "disclosures": []
     },
@@ -5547,7 +5547,7 @@
      "close": 36.11,
      "change_pct": -3.99,
      "turnover": 11000000.0,
-     "volume": 316661.0,
+     "volume": 316700.0,
      "volume_ratio": 0.6,
      "disclosures": []
     },
@@ -5558,7 +5558,7 @@
      "close": 11.78,
      "change_pct": -4.07,
      "turnover": 3000000.0,
-     "volume": 241019.0,
+     "volume": 241000.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -5569,7 +5569,7 @@
      "close": 3.53,
      "change_pct": -4.08,
      "turnover": 6000000.0,
-     "volume": 1561677.0,
+     "volume": 1561800.0,
      "volume_ratio": 0.79,
      "disclosures": []
     },
@@ -5580,7 +5580,7 @@
      "close": 17.19,
      "change_pct": -4.23,
      "turnover": 7000000.0,
-     "volume": 428003.0,
+     "volume": 428000.0,
      "volume_ratio": 0.87,
      "disclosures": []
     },
@@ -5590,8 +5590,8 @@
      "sector": null,
      "close": 118.96,
      "change_pct": -4.49,
-     "turnover": 540000000.0,
-     "volume": 4540826.0,
+     "turnover": 542000000.0,
+     "volume": 4552700.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -5602,7 +5602,7 @@
      "close": 19.1,
      "change_pct": -4.69,
      "turnover": 35000000.0,
-     "volume": 1818374.0,
+     "volume": 1818400.0,
      "volume_ratio": 1.28,
      "disclosures": []
     },
@@ -5613,7 +5613,7 @@
      "close": 12.4,
      "change_pct": -4.83,
      "turnover": 7000000.0,
-     "volume": 593941.0,
+     "volume": 593900.0,
      "volume_ratio": 0.82,
      "disclosures": []
     },
@@ -5624,7 +5624,7 @@
      "close": 17.52,
      "change_pct": -5.96,
      "turnover": 6000000.0,
-     "volume": 363626.0,
+     "volume": 363600.0,
      "volume_ratio": 1.04,
      "disclosures": []
     },
@@ -5635,7 +5635,7 @@
      "close": 5.21,
      "change_pct": -6.13,
      "turnover": 1000000.0,
-     "volume": 228793.0,
+     "volume": 228800.0,
      "volume_ratio": 0.6,
      "disclosures": []
     },
@@ -5646,7 +5646,7 @@
      "close": 8.96,
      "change_pct": -6.96,
      "turnover": 4000000.0,
-     "volume": 451793.0,
+     "volume": 451800.0,
      "volume_ratio": 0.69,
      "disclosures": []
     },
@@ -5657,7 +5657,7 @@
      "close": 20.69,
      "change_pct": -9.33,
      "turnover": 2000000.0,
-     "volume": 120619.0,
+     "volume": 120600.0,
      "volume_ratio": 0.26,
      "disclosures": []
     }
@@ -5677,8 +5677,8 @@
      "sector": null,
      "close": 42.77,
      "change_pct": 1.62,
-     "turnover": 828000000.0,
-     "volume": 19359964.0,
+     "turnover": 829000000.0,
+     "volume": 19378700.0,
      "volume_ratio": 1.53,
      "disclosures": []
     },
@@ -5688,9 +5688,9 @@
      "sector": null,
      "close": 252.98,
      "change_pct": -0.52,
-     "turnover": 79000000.0,
-     "volume": 310558.0,
-     "volume_ratio": 0.47,
+     "turnover": 80000000.0,
+     "volume": 314500.0,
+     "volume_ratio": 0.48,
      "disclosures": []
     },
     {
@@ -5700,7 +5700,7 @@
      "close": 81.61,
      "change_pct": -1.21,
      "turnover": 165000000.0,
-     "volume": 2015829.0,
+     "volume": 2016100.0,
      "volume_ratio": 0.92,
      "disclosures": []
     },
@@ -5711,7 +5711,7 @@
      "close": 140.91,
      "change_pct": -1.32,
      "turnover": 114000000.0,
-     "volume": 808773.0,
+     "volume": 808800.0,
      "volume_ratio": 0.49,
      "disclosures": []
     },
@@ -5721,9 +5721,9 @@
      "sector": "素材",
      "close": 50.77,
      "change_pct": -1.36,
-     "turnover": 346000000.0,
-     "volume": 6823536.0,
-     "volume_ratio": 0.53,
+     "turnover": 351000000.0,
+     "volume": 6910300.0,
+     "volume_ratio": 0.54,
      "disclosures": []
     },
     {
@@ -5732,8 +5732,8 @@
      "sector": "素材",
      "close": 106.37,
      "change_pct": -1.49,
-     "turnover": 301000000.0,
-     "volume": 2833006.0,
+     "turnover": 302000000.0,
+     "volume": 2835200.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -5743,9 +5743,9 @@
      "sector": null,
      "close": 134.06,
      "change_pct": -1.51,
-     "turnover": 115000000.0,
-     "volume": 855716.0,
-     "volume_ratio": 0.62,
+     "turnover": 120000000.0,
+     "volume": 893100.0,
+     "volume_ratio": 0.65,
      "disclosures": []
     },
     {
@@ -5754,9 +5754,9 @@
      "sector": null,
      "close": 35.01,
      "change_pct": -1.52,
-     "turnover": 246000000.0,
-     "volume": 7021752.0,
-     "volume_ratio": 0.64,
+     "turnover": 260000000.0,
+     "volume": 7412500.0,
+     "volume_ratio": 0.68,
      "disclosures": []
     },
     {
@@ -5765,9 +5765,9 @@
      "sector": null,
      "close": 18.2,
      "change_pct": -1.78,
-     "turnover": 89000000.0,
-     "volume": 4874398.0,
-     "volume_ratio": 0.66,
+     "turnover": 92000000.0,
+     "volume": 5027600.0,
+     "volume_ratio": 0.68,
      "disclosures": []
     },
     {
@@ -5776,13 +5776,13 @@
      "sector": null,
      "close": 166.67,
      "change_pct": -1.9,
-     "turnover": 315000000.0,
-     "volume": 1887716.0,
-     "volume_ratio": 1.02,
+     "turnover": 318000000.0,
+     "volume": 1908500.0,
+     "volume_ratio": 1.03,
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 1
   },
   {
    "key": "china_adr",
@@ -5798,7 +5798,7 @@
      "close": 9.31,
      "change_pct": 2.65,
      "turnover": 115000000.0,
-     "volume": 12381985.0,
+     "volume": 12402500.0,
      "volume_ratio": 1.27,
      "disclosures": []
     },
@@ -5809,7 +5809,7 @@
      "close": 12.09,
      "change_pct": 0.5,
      "turnover": 39000000.0,
-     "volume": 3195650.0,
+     "volume": 3195700.0,
      "volume_ratio": 0.81,
      "disclosures": []
     },
@@ -5820,7 +5820,7 @@
      "close": 2.53,
      "change_pct": -0.39,
      "turnover": 155000000.0,
-     "volume": 61144704.0,
+     "volume": 61227500.0,
      "volume_ratio": 1.09,
      "disclosures": []
     },
@@ -5831,7 +5831,7 @@
      "close": 110.09,
      "change_pct": -0.82,
      "turnover": 66000000.0,
-     "volume": 602770.0,
+     "volume": 602800.0,
      "volume_ratio": 0.78,
      "disclosures": []
     },
@@ -5841,9 +5841,9 @@
      "sector": null,
      "close": 88.15,
      "change_pct": -1.33,
-     "turnover": 279000000.0,
-     "volume": 3169734.0,
-     "volume_ratio": 0.43,
+     "turnover": 292000000.0,
+     "volume": 3308700.0,
+     "volume_ratio": 0.45,
      "disclosures": []
     },
     {
@@ -5853,7 +5853,7 @@
      "close": 18.54,
      "change_pct": -1.54,
      "turnover": 73000000.0,
-     "volume": 3931441.0,
+     "volume": 3931400.0,
      "volume_ratio": 0.88,
      "disclosures": []
     },
@@ -5863,9 +5863,9 @@
      "sector": null,
      "close": 81.68,
      "change_pct": -1.9,
-     "turnover": 725000000.0,
-     "volume": 8873720.0,
-     "volume_ratio": 1.08,
+     "turnover": 738000000.0,
+     "volume": 9032500.0,
+     "volume_ratio": 1.1,
      "disclosures": []
     },
     {
@@ -5875,7 +5875,7 @@
      "close": 41.86,
      "change_pct": -1.99,
      "turnover": 70000000.0,
-     "volume": 1673495.0,
+     "volume": 1673600.0,
      "volume_ratio": 0.64,
      "disclosures": []
     },
@@ -5886,7 +5886,7 @@
      "close": 59.39,
      "change_pct": -2.48,
      "turnover": 181000000.0,
-     "volume": 3051234.0,
+     "volume": 3055100.0,
      "volume_ratio": 1.15,
      "disclosures": []
     },
@@ -5896,9 +5896,9 @@
      "sector": null,
      "close": 26.68,
      "change_pct": -2.68,
-     "turnover": 204000000.0,
-     "volume": 7653516.0,
-     "volume_ratio": 1.03,
+     "turnover": 207000000.0,
+     "volume": 7762400.0,
+     "volume_ratio": 1.04,
      "disclosures": []
     },
     {
@@ -5908,12 +5908,12 @@
      "close": 11.64,
      "change_pct": -5.37,
      "turnover": 59000000.0,
-     "volume": 5033563.0,
+     "volume": 5039400.0,
      "volume_ratio": 1.29,
      "disclosures": []
     }
    ],
-   "news_count": 2
+   "news_count": 3
   },
   {
    "key": "internet_media",
@@ -5928,8 +5928,8 @@
      "sector": null,
      "close": 624.92,
      "change_pct": 0.87,
-     "turnover": 503000000.0,
-     "volume": 805409.0,
+     "turnover": 510000000.0,
+     "volume": 816700.0,
      "volume_ratio": 0.69,
      "disclosures": []
     },
@@ -5939,9 +5939,9 @@
      "sector": null,
      "close": 78.98,
      "change_pct": 0.64,
-     "turnover": 417000000.0,
-     "volume": 5277635.0,
-     "volume_ratio": 0.45,
+     "turnover": 757000000.0,
+     "volume": 9579700.0,
+     "volume_ratio": 0.82,
      "disclosures": []
     },
     {
@@ -5950,9 +5950,9 @@
      "sector": "コミュニケーション",
      "close": 135.5,
      "change_pct": 0.15,
-     "turnover": 666000000.0,
-     "volume": 4917959.0,
-     "volume_ratio": 0.38,
+     "turnover": 691000000.0,
+     "volume": 5096700.0,
+     "volume_ratio": 0.4,
      "disclosures": []
     },
     {
@@ -5961,8 +5961,8 @@
      "sector": "コミュニケーション",
      "close": 722.07,
      "change_pct": -0.97,
-     "turnover": 5546000000.0,
-     "volume": 7680668.0,
+     "turnover": 5561000000.0,
+     "volume": 7700800.0,
      "volume_ratio": 0.55,
      "disclosures": []
     },
@@ -5973,7 +5973,7 @@
      "close": 5.58,
      "change_pct": -1.41,
      "turnover": 142000000.0,
-     "volume": 25431326.0,
+     "volume": 25447200.0,
      "volume_ratio": 0.86,
      "disclosures": []
     },
@@ -5983,8 +5983,8 @@
      "sector": "コミュニケーション",
      "close": 285.55,
      "change_pct": -1.59,
-     "turnover": 6454000000.0,
-     "volume": 22603504.0,
+     "turnover": 6540000000.0,
+     "volume": 22901800.0,
      "volume_ratio": 0.67,
      "disclosures": []
     },
@@ -5994,9 +5994,9 @@
      "sector": "コミュニケーション",
      "close": 63.03,
      "change_pct": -2.43,
-     "turnover": 2060000000.0,
-     "volume": 32682566.0,
-     "volume_ratio": 0.81,
+     "turnover": 2109000000.0,
+     "volume": 33457700.0,
+     "volume_ratio": 0.83,
      "disclosures": []
     },
     {
@@ -6006,8 +6006,8 @@
      "close": 14.79,
      "change_pct": -2.95,
      "turnover": 138000000.0,
-     "volume": 9305634.0,
-     "volume_ratio": 0.61,
+     "volume": 9313600.0,
+     "volume_ratio": 0.62,
      "disclosures": []
     },
     {
@@ -6017,7 +6017,7 @@
      "close": 19.85,
      "change_pct": -3.22,
      "turnover": 120000000.0,
-     "volume": 6031041.0,
+     "volume": 6031200.0,
      "volume_ratio": 0.46,
      "disclosures": []
     },
@@ -6027,8 +6027,8 @@
      "sector": "コミュニケーション",
      "close": 107.67,
      "change_pct": -3.93,
-     "turnover": 558000000.0,
-     "volume": 5180228.0,
+     "turnover": 559000000.0,
+     "volume": 5193000.0,
      "volume_ratio": 1.21,
      "disclosures": []
     }
@@ -6048,8 +6048,8 @@
      "sector": "金融",
      "close": 683.18,
      "change_pct": 0.17,
-     "turnover": 1655000000.0,
-     "volume": 2422911.0,
+     "turnover": 1666000000.0,
+     "volume": 2438000.0,
      "volume_ratio": 0.85,
      "disclosures": []
     },
@@ -6059,8 +6059,8 @@
      "sector": "金融",
      "close": 446.89,
      "change_pct": -0.04,
-     "turnover": 1816000000.0,
-     "volume": 4064330.0,
+     "turnover": 1819000000.0,
+     "volume": 4069600.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -6070,8 +6070,8 @@
      "sector": "金融",
      "close": 56.49,
      "change_pct": -0.56,
-     "turnover": 272000000.0,
-     "volume": 4822954.0,
+     "turnover": 273000000.0,
+     "volume": 4825500.0,
      "volume_ratio": 0.53,
      "disclosures": []
     },
@@ -6082,7 +6082,7 @@
      "close": 33.68,
      "change_pct": -1.09,
      "turnover": 132000000.0,
-     "volume": 3925597.0,
+     "volume": 3925800.0,
      "volume_ratio": 0.54,
      "disclosures": []
     },
@@ -6093,7 +6093,7 @@
      "close": 13.02,
      "change_pct": -1.59,
      "turnover": 419000000.0,
-     "volume": 32172729.0,
+     "volume": 32180200.0,
      "volume_ratio": 0.58,
      "disclosures": []
     },
@@ -6103,8 +6103,8 @@
      "sector": "金融",
      "close": 96.4,
      "change_pct": -1.71,
-     "turnover": 592000000.0,
-     "volume": 6137199.0,
+     "turnover": 594000000.0,
+     "volume": 6161800.0,
      "volume_ratio": 0.6,
      "disclosures": []
     },
@@ -6115,7 +6115,7 @@
      "close": 66.86,
      "change_pct": -2.19,
      "turnover": 149000000.0,
-     "volume": 2235893.0,
+     "volume": 2235900.0,
      "volume_ratio": 0.5,
      "disclosures": []
     },
@@ -6125,9 +6125,9 @@
      "sector": "金融",
      "close": 72.07,
      "change_pct": -2.38,
-     "turnover": 946000000.0,
-     "volume": 13122570.0,
-     "volume_ratio": 0.7,
+     "turnover": 951000000.0,
+     "volume": 13199000.0,
+     "volume_ratio": 0.71,
      "disclosures": []
     },
     {
@@ -6136,8 +6136,8 @@
      "sector": null,
      "close": 12.78,
      "change_pct": -2.81,
-     "turnover": 526000000.0,
-     "volume": 41149521.0,
+     "turnover": 527000000.0,
+     "volume": 41216900.0,
      "volume_ratio": 0.76,
      "disclosures": []
     },
@@ -6147,8 +6147,8 @@
      "sector": "金融",
      "close": 72.64,
      "change_pct": -2.87,
-     "turnover": 259000000.0,
-     "volume": 3566221.0,
+     "turnover": 260000000.0,
+     "volume": 3579900.0,
      "volume_ratio": 0.65,
      "disclosures": [
       {
@@ -6179,12 +6179,12 @@
      "close": 9.82,
      "change_pct": -3.63,
      "turnover": 7000000.0,
-     "volume": 709487.0,
+     "volume": 709500.0,
      "volume_ratio": 0.37,
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "semiconductor",
@@ -6199,8 +6199,8 @@
      "sector": "情報技術",
      "close": 163.08,
      "change_pct": -0.81,
-     "turnover": 668000000.0,
-     "volume": 4097980.0,
+     "turnover": 669000000.0,
+     "volume": 4101600.0,
      "volume_ratio": 0.4,
      "disclosures": []
     },
@@ -6211,7 +6211,7 @@
      "close": 67.37,
      "change_pct": -0.98,
      "turnover": 446000000.0,
-     "volume": 6626075.0,
+     "volume": 6626200.0,
      "volume_ratio": 0.42,
      "disclosures": []
     },
@@ -6222,7 +6222,7 @@
      "close": 269.14,
      "change_pct": -1.03,
      "turnover": 592000000.0,
-     "volume": 2198876.0,
+     "volume": 2199400.0,
      "volume_ratio": 0.47,
      "disclosures": []
     },
@@ -6233,7 +6233,7 @@
      "close": 358.64,
      "change_pct": -1.05,
      "turnover": 711000000.0,
-     "volume": 1982286.0,
+     "volume": 1982500.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -6243,9 +6243,9 @@
      "sector": "情報技術",
      "close": 292.01,
      "change_pct": -1.08,
-     "turnover": 863000000.0,
-     "volume": 2955540.0,
-     "volume_ratio": 0.41,
+     "turnover": 892000000.0,
+     "volume": 3054200.0,
+     "volume_ratio": 0.42,
      "disclosures": []
     },
     {
@@ -6254,8 +6254,8 @@
      "sector": "情報技術",
      "close": 140.11,
      "change_pct": -1.23,
-     "turnover": 18904000000.0,
-     "volume": 134924561.0,
+     "turnover": 18974000000.0,
+     "volume": 135419300.0,
      "volume_ratio": 0.52,
      "disclosures": []
     },
@@ -6266,7 +6266,7 @@
      "close": 1426.06,
      "change_pct": -1.29,
      "turnover": 544000000.0,
-     "volume": 381788.0,
+     "volume": 381800.0,
      "volume_ratio": 0.49,
      "disclosures": []
     },
@@ -6276,8 +6276,8 @@
      "sector": "情報技術",
      "close": 159.62,
      "change_pct": -1.41,
-     "turnover": 1831000000.0,
-     "volume": 11468260.0,
+     "turnover": 1836000000.0,
+     "volume": 11503800.0,
      "volume_ratio": 0.45,
      "disclosures": []
     },
@@ -6287,8 +6287,8 @@
      "sector": "情報技術",
      "close": 476.95,
      "change_pct": -1.48,
-     "turnover": 5171000000.0,
-     "volume": 10841717.0,
+     "turnover": 5191000000.0,
+     "volume": 10882800.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -6298,8 +6298,8 @@
      "sector": "情報技術",
      "close": 397.98,
      "change_pct": -1.52,
-     "turnover": 5255000000.0,
-     "volume": 13202966.0,
+     "turnover": 5274000000.0,
+     "volume": 13252500.0,
      "volume_ratio": 0.39,
      "disclosures": []
     },
@@ -6309,8 +6309,8 @@
      "sector": null,
      "close": 342.59,
      "change_pct": -1.56,
-     "turnover": 2746000000.0,
-     "volume": 8016449.0,
+     "turnover": 2754000000.0,
+     "volume": 8040200.0,
      "volume_ratio": 0.63,
      "disclosures": []
     },
@@ -6320,8 +6320,8 @@
      "sector": "情報技術",
      "close": 57.5,
      "change_pct": -1.61,
-     "turnover": 3382000000.0,
-     "volume": 58823705.0,
+     "turnover": 3391000000.0,
+     "volume": 58975600.0,
      "volume_ratio": 0.64,
      "disclosures": []
     },
@@ -6332,7 +6332,7 @@
      "close": 67.55,
      "change_pct": -2.37,
      "turnover": 331000000.0,
-     "volume": 4897580.0,
+     "volume": 4899100.0,
      "volume_ratio": 0.56,
      "disclosures": []
     },
@@ -6342,8 +6342,8 @@
      "sector": null,
      "close": 179.79,
      "change_pct": -3.92,
-     "turnover": 513000000.0,
-     "volume": 2851738.0,
+     "turnover": 514000000.0,
+     "volume": 2857400.0,
      "volume_ratio": 0.52,
      "disclosures": []
     },
@@ -6353,13 +6353,13 @@
      "sector": "情報技術",
      "close": 712.35,
      "change_pct": -4.54,
-     "turnover": 20268000000.0,
-     "volume": 28452799.0,
+     "turnover": 20429000000.0,
+     "volume": 28677700.0,
      "volume_ratio": 0.76,
      "disclosures": []
     }
    ],
-   "news_count": 12
+   "news_count": 11
   },
   {
    "key": "optical",
@@ -6374,8 +6374,8 @@
      "sector": "情報技術",
      "close": 134.95,
      "change_pct": 2.08,
-     "turnover": 2833000000.0,
-     "volume": 20991807.0,
+     "turnover": 2837000000.0,
+     "volume": 21024400.0,
      "volume_ratio": 0.66,
      "disclosures": []
     },
@@ -6385,8 +6385,8 @@
      "sector": "情報技術",
      "close": 264.99,
      "change_pct": -0.5,
-     "turnover": 469000000.0,
-     "volume": 1771417.0,
+     "turnover": 470000000.0,
+     "volume": 1772400.0,
      "volume_ratio": 0.54,
      "disclosures": []
     },
@@ -6396,9 +6396,9 @@
      "sector": "情報技術",
      "close": 232.72,
      "change_pct": -0.84,
-     "turnover": 1143000000.0,
-     "volume": 4913368.0,
-     "volume_ratio": 0.65,
+     "turnover": 1165000000.0,
+     "volume": 5004400.0,
+     "volume_ratio": 0.66,
      "disclosures": []
     },
     {
@@ -6407,8 +6407,8 @@
      "sector": "情報技術",
      "close": 626.93,
      "change_pct": -1.04,
-     "turnover": 1803000000.0,
-     "volume": 2876449.0,
+     "turnover": 1805000000.0,
+     "volume": 2878700.0,
      "volume_ratio": 0.77,
      "disclosures": []
     },
@@ -6418,8 +6418,8 @@
      "sector": "情報技術",
      "close": 105.91,
      "change_pct": -1.08,
-     "turnover": 392000000.0,
-     "volume": 3704617.0,
+     "turnover": 393000000.0,
+     "volume": 3713100.0,
      "volume_ratio": 0.54,
      "disclosures": []
     },
@@ -6429,9 +6429,9 @@
      "sector": "情報技術",
      "close": 248.2,
      "change_pct": -1.51,
-     "turnover": 756000000.0,
-     "volume": 3045939.0,
-     "volume_ratio": 0.42,
+     "turnover": 808000000.0,
+     "volume": 3255300.0,
+     "volume_ratio": 0.45,
      "disclosures": []
     },
     {
@@ -6441,7 +6441,7 @@
      "close": 340.45,
      "change_pct": -2.37,
      "turnover": 146000000.0,
-     "volume": 429396.0,
+     "volume": 429600.0,
      "volume_ratio": 0.49,
      "disclosures": []
     },
@@ -6451,9 +6451,9 @@
      "sector": null,
      "close": 30.82,
      "change_pct": -3.23,
-     "turnover": 177000000.0,
-     "volume": 5732330.0,
-     "volume_ratio": 0.63,
+     "turnover": 178000000.0,
+     "volume": 5782500.0,
+     "volume_ratio": 0.64,
      "disclosures": []
     },
     {
@@ -6462,8 +6462,8 @@
      "sector": null,
      "close": 89.53,
      "change_pct": -4.08,
-     "turnover": 493000000.0,
-     "volume": 5510122.0,
+     "turnover": 495000000.0,
+     "volume": 5526400.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -6473,8 +6473,8 @@
      "sector": null,
      "close": 197.75,
      "change_pct": -5.31,
-     "turnover": 568000000.0,
-     "volume": 2874236.0,
+     "turnover": 570000000.0,
+     "volume": 2882900.0,
      "volume_ratio": 0.65,
      "disclosures": []
     }
@@ -6495,7 +6495,7 @@
      "close": 201.59,
      "change_pct": 0.43,
      "turnover": 192000000.0,
-     "volume": 950123.0,
+     "volume": 950100.0,
      "volume_ratio": 0.44,
      "disclosures": []
     },
@@ -6505,8 +6505,8 @@
      "sector": "情報技術",
      "close": 602.76,
      "change_pct": -0.62,
-     "turnover": 1616000000.0,
-     "volume": 2681447.0,
+     "turnover": 1617000000.0,
+     "volume": 2682700.0,
      "volume_ratio": 0.7,
      "disclosures": []
     },
@@ -6516,9 +6516,9 @@
      "sector": "情報技術",
      "close": 86.52,
      "change_pct": -1.35,
-     "turnover": 6003000000.0,
-     "volume": 69382669.0,
-     "volume_ratio": 0.64,
+     "turnover": 6028000000.0,
+     "volume": 69672700.0,
+     "volume_ratio": 0.65,
      "disclosures": []
     },
     {
@@ -6527,9 +6527,9 @@
      "sector": "情報技術",
      "close": 350.88,
      "change_pct": -2.12,
-     "turnover": 1234000000.0,
-     "volume": 3516563.0,
-     "volume_ratio": 0.55,
+     "turnover": 1264000000.0,
+     "volume": 3602500.0,
+     "volume_ratio": 0.56,
      "disclosures": []
     },
     {
@@ -6539,7 +6539,7 @@
      "close": 152.34,
      "change_pct": -2.69,
      "turnover": 107000000.0,
-     "volume": 699983.0,
+     "volume": 701700.0,
      "volume_ratio": 0.96,
      "disclosures": []
     },
@@ -6549,13 +6549,13 @@
      "sector": "情報技術",
      "close": 712.35,
      "change_pct": -4.54,
-     "turnover": 20268000000.0,
-     "volume": 28452799.0,
+     "turnover": 20429000000.0,
+     "volume": 28677700.0,
      "volume_ratio": 0.76,
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 5
   },
   {
    "key": "ai_infra",
@@ -6570,8 +6570,8 @@
      "sector": null,
      "close": 228.64,
      "change_pct": 0.21,
-     "turnover": 656000000.0,
-     "volume": 2867229.0,
+     "turnover": 657000000.0,
+     "volume": 2874600.0,
      "volume_ratio": 1.21,
      "disclosures": []
     },
@@ -6581,8 +6581,8 @@
      "sector": "情報技術",
      "close": 357.18,
      "change_pct": -0.13,
-     "turnover": 1184000000.0,
-     "volume": 3313457.0,
+     "turnover": 1186000000.0,
+     "volume": 3319300.0,
      "volume_ratio": 0.46,
      "disclosures": []
     },
@@ -6592,9 +6592,9 @@
      "sector": "情報技術",
      "close": 232.72,
      "change_pct": -0.84,
-     "turnover": 1143000000.0,
-     "volume": 4913368.0,
-     "volume_ratio": 0.65,
+     "turnover": 1165000000.0,
+     "volume": 5004400.0,
+     "volume_ratio": 0.66,
      "disclosures": []
     },
     {
@@ -6603,8 +6603,8 @@
      "sector": "情報技術",
      "close": 140.11,
      "change_pct": -1.23,
-     "turnover": 18904000000.0,
-     "volume": 134924561.0,
+     "turnover": 18974000000.0,
+     "volume": 135419300.0,
      "volume_ratio": 0.52,
      "disclosures": []
     },
@@ -6614,8 +6614,8 @@
      "sector": "情報技術",
      "close": 26.34,
      "change_pct": -1.46,
-     "turnover": 413000000.0,
-     "volume": 15666466.0,
+     "turnover": 419000000.0,
+     "volume": 15899800.0,
      "volume_ratio": 0.52,
      "disclosures": []
     },
@@ -6625,8 +6625,8 @@
      "sector": "情報技術",
      "close": 397.98,
      "change_pct": -1.52,
-     "turnover": 5255000000.0,
-     "volume": 13202966.0,
+     "turnover": 5274000000.0,
+     "volume": 13252500.0,
      "volume_ratio": 0.39,
      "disclosures": []
     },
@@ -6637,7 +6637,7 @@
      "close": 49.1,
      "change_pct": -1.64,
      "turnover": 322000000.0,
-     "volume": 6556289.0,
+     "volume": 6559200.0,
      "volume_ratio": 0.36,
      "disclosures": []
     },
@@ -6648,7 +6648,7 @@
      "close": 11.69,
      "change_pct": -1.85,
      "turnover": 273000000.0,
-     "volume": 23365307.0,
+     "volume": 23390200.0,
      "volume_ratio": 0.85,
      "disclosures": []
     },
@@ -6658,8 +6658,8 @@
      "sector": "情報技術",
      "close": 115.26,
      "change_pct": -2.08,
-     "turnover": 2425000000.0,
-     "volume": 21041960.0,
+     "turnover": 2431000000.0,
+     "volume": 21091600.0,
      "volume_ratio": 0.57,
      "disclosures": []
     },
@@ -6669,9 +6669,9 @@
      "sector": null,
      "close": 56.46,
      "change_pct": -2.3,
-     "turnover": 1968000000.0,
-     "volume": 34861150.0,
-     "volume_ratio": 0.68,
+     "turnover": 1973000000.0,
+     "volume": 34945000.0,
+     "volume_ratio": 0.69,
      "disclosures": []
     },
     {
@@ -6680,9 +6680,9 @@
      "sector": null,
      "close": 91.11,
      "change_pct": -2.93,
-     "turnover": 989000000.0,
-     "volume": 10856578.0,
-     "volume_ratio": 0.51,
+     "turnover": 1005000000.0,
+     "volume": 11029500.0,
+     "volume_ratio": 0.52,
      "disclosures": []
     },
     {
@@ -6691,8 +6691,8 @@
      "sector": null,
      "close": 89.53,
      "change_pct": -4.08,
-     "turnover": 493000000.0,
-     "volume": 5510122.0,
+     "turnover": 495000000.0,
+     "volume": 5526400.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -6702,13 +6702,13 @@
      "sector": null,
      "close": 197.75,
      "change_pct": -5.31,
-     "turnover": 568000000.0,
-     "volume": 2874236.0,
+     "turnover": 570000000.0,
+     "volume": 2882900.0,
      "volume_ratio": 0.65,
      "disclosures": []
     }
    ],
-   "news_count": 0
+   "news_count": 2
   },
   {
    "key": "semi_equipment",
@@ -6724,7 +6724,7 @@
      "close": 287.1,
      "change_pct": -1.57,
      "turnover": 39000000.0,
-     "volume": 136784.0,
+     "volume": 136800.0,
      "volume_ratio": 0.53,
      "disclosures": []
     },
@@ -6734,8 +6734,8 @@
      "sector": "情報技術",
      "close": 139.43,
      "change_pct": -1.64,
-     "turnover": 785000000.0,
-     "volume": 5630031.0,
+     "turnover": 790000000.0,
+     "volume": 5664600.0,
      "volume_ratio": 0.52,
      "disclosures": []
     },
@@ -6745,9 +6745,9 @@
      "sector": null,
      "close": 1375.28,
      "change_pct": -1.91,
-     "turnover": 1152000000.0,
-     "volume": 837842.0,
-     "volume_ratio": 0.5,
+     "turnover": 1255000000.0,
+     "volume": 912500.0,
+     "volume_ratio": 0.55,
      "disclosures": []
     },
     {
@@ -6756,8 +6756,8 @@
      "sector": "情報技術",
      "close": 298.04,
      "change_pct": -1.96,
-     "turnover": 1394000000.0,
-     "volume": 4676706.0,
+     "turnover": 1396000000.0,
+     "volume": 4685500.0,
      "volume_ratio": 0.64,
      "disclosures": []
     },
@@ -6768,7 +6768,7 @@
      "close": 55.47,
      "change_pct": -2.32,
      "turnover": 17000000.0,
-     "volume": 303058.0,
+     "volume": 303100.0,
      "volume_ratio": 0.52,
      "disclosures": []
     },
@@ -6778,8 +6778,8 @@
      "sector": "情報技術",
      "close": 181.22,
      "change_pct": -2.53,
-     "turnover": 1447000000.0,
-     "volume": 7983055.0,
+     "turnover": 1448000000.0,
+     "volume": 7990000.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -6790,7 +6790,7 @@
      "close": 143.66,
      "change_pct": -2.62,
      "turnover": 273000000.0,
-     "volume": 1901514.0,
+     "volume": 1901500.0,
      "volume_ratio": 0.62,
      "disclosures": []
     },
@@ -6801,7 +6801,7 @@
      "close": 36.13,
      "change_pct": -2.88,
      "turnover": 15000000.0,
-     "volume": 427726.0,
+     "volume": 428100.0,
      "volume_ratio": 0.43,
      "disclosures": []
     },
@@ -6810,9 +6810,9 @@
      "name": "Amkor",
      "sector": null,
      "close": 30.24,
-     "change_pct": -2.94,
+     "change_pct": -2.92,
      "turnover": 76000000.0,
-     "volume": 2520758.0,
+     "volume": 2524900.0,
      "volume_ratio": 0.8,
      "disclosures": []
     },
@@ -6823,7 +6823,7 @@
      "close": 71.81,
      "change_pct": -3.05,
      "turnover": 52000000.0,
-     "volume": 718363.0,
+     "volume": 718400.0,
      "volume_ratio": 0.71,
      "disclosures": []
     },
@@ -6834,7 +6834,7 @@
      "close": 79.58,
      "change_pct": -3.13,
      "turnover": 31000000.0,
-     "volume": 388870.0,
+     "volume": 389000.0,
      "volume_ratio": 0.62,
      "disclosures": []
     },
@@ -6844,8 +6844,8 @@
      "sector": "情報技術",
      "close": 220.31,
      "change_pct": -3.4,
-     "turnover": 588000000.0,
-     "volume": 2669332.0,
+     "turnover": 589000000.0,
+     "volume": 2671600.0,
      "volume_ratio": 0.84,
      "disclosures": []
     },
@@ -6855,13 +6855,13 @@
      "sector": null,
      "close": 167.19,
      "change_pct": -4.46,
-     "turnover": 134000000.0,
-     "volume": 802576.0,
-     "volume_ratio": 0.98,
+     "turnover": 135000000.0,
+     "volume": 805600.0,
+     "volume_ratio": 0.99,
      "disclosures": []
     }
    ],
-   "news_count": 1
+   "news_count": 0
   },
   {
    "key": "crypto",
@@ -6876,9 +6876,9 @@
      "sector": null,
      "close": 14.12,
      "change_pct": 1.07,
-     "turnover": 932000000.0,
-     "volume": 66024448.0,
-     "volume_ratio": 0.87,
+     "turnover": 943000000.0,
+     "volume": 66812300.0,
+     "volume_ratio": 0.88,
      "disclosures": []
     },
     {
@@ -6887,8 +6887,8 @@
      "sector": null,
      "close": 62.61,
      "change_pct": -1.56,
-     "turnover": 1554000000.0,
-     "volume": 24817025.0,
+     "turnover": 1559000000.0,
+     "volume": 24895500.0,
      "volume_ratio": 0.64,
      "disclosures": []
     },
@@ -6898,8 +6898,8 @@
      "sector": "金融",
      "close": 96.4,
      "change_pct": -1.71,
-     "turnover": 592000000.0,
-     "volume": 6137199.0,
+     "turnover": 594000000.0,
+     "volume": 6161800.0,
      "volume_ratio": 0.6,
      "disclosures": []
     },
@@ -6909,9 +6909,9 @@
      "sector": null,
      "close": 17.81,
      "change_pct": -1.87,
-     "turnover": 142000000.0,
-     "volume": 7956192.0,
-     "volume_ratio": 0.52,
+     "turnover": 145000000.0,
+     "volume": 8136100.0,
+     "volume_ratio": 0.53,
      "disclosures": []
     },
     {
@@ -6921,7 +6921,7 @@
      "close": 57.48,
      "change_pct": -1.94,
      "turnover": 142000000.0,
-     "volume": 2465310.0,
+     "volume": 2468500.0,
      "volume_ratio": 0.57,
      "disclosures": []
     },
@@ -6931,9 +6931,9 @@
      "sector": "金融",
      "close": 72.07,
      "change_pct": -2.38,
-     "turnover": 946000000.0,
-     "volume": 13122570.0,
-     "volume_ratio": 0.7,
+     "turnover": 951000000.0,
+     "volume": 13199000.0,
+     "volume_ratio": 0.71,
      "disclosures": []
     },
     {
@@ -6942,9 +6942,9 @@
      "sector": null,
      "close": 45.03,
      "change_pct": -2.7,
-     "turnover": 291000000.0,
-     "volume": 6461383.0,
-     "volume_ratio": 0.61,
+     "turnover": 293000000.0,
+     "volume": 6499700.0,
+     "volume_ratio": 0.62,
      "disclosures": []
     },
     {
@@ -6954,7 +6954,7 @@
      "close": 11.38,
      "change_pct": -2.9,
      "turnover": 89000000.0,
-     "volume": 7825224.0,
+     "volume": 7825400.0,
      "volume_ratio": 0.54,
      "disclosures": []
     },
@@ -6965,7 +6965,7 @@
      "close": 3.53,
      "change_pct": -4.08,
      "turnover": 6000000.0,
-     "volume": 1561677.0,
+     "volume": 1561800.0,
      "volume_ratio": 0.79,
      "disclosures": []
     },
@@ -6976,7 +6976,7 @@
      "close": 4.74,
      "change_pct": -4.24,
      "turnover": 108000000.0,
-     "volume": 22796935.0,
+     "volume": 22885800.0,
      "volume_ratio": 0.65,
      "disclosures": []
     },
@@ -6987,7 +6987,7 @@
      "close": 5.1,
      "change_pct": -4.49,
      "turnover": 69000000.0,
-     "volume": 13496895.0,
+     "volume": 13505400.0,
      "volume_ratio": 0.68,
      "disclosures": []
     },
@@ -6998,7 +6998,7 @@
      "close": 9.98,
      "change_pct": -6.29,
      "turnover": 59000000.0,
-     "volume": 5865051.0,
+     "volume": 5871100.0,
      "volume_ratio": 0.64,
      "disclosures": []
     }
@@ -7025,8 +7025,8 @@
     "sector": "ヘルスケア",
     "close": 251.0,
     "change_pct": 6.89,
-    "turnover": 2103000000.0,
-    "volume": 8377269.0,
+    "turnover": 2105000000.0,
+    "volume": 8386700.0,
     "volume_ratio": 0.77,
     "disclosures": []
    },
@@ -7036,8 +7036,8 @@
     "sector": "情報技術",
     "close": 242.5,
     "change_pct": 4.99,
-    "turnover": 651000000.0,
-    "volume": 2685375.0,
+    "turnover": 653000000.0,
+    "volume": 2694700.0,
     "volume_ratio": 0.71,
     "disclosures": []
    },
@@ -7047,8 +7047,8 @@
     "sector": "情報技術",
     "close": 122.0,
     "change_pct": 4.02,
-    "turnover": 466000000.0,
-    "volume": 3823313.0,
+    "turnover": 467000000.0,
+    "volume": 3825900.0,
     "volume_ratio": 0.67,
     "disclosures": []
    },
@@ -7058,9 +7058,9 @@
     "sector": "エネルギー",
     "close": 377.71,
     "change_pct": 3.18,
-    "turnover": 721000000.0,
-    "volume": 1907804.0,
-    "volume_ratio": 0.69,
+    "turnover": 736000000.0,
+    "volume": 1949100.0,
+    "volume_ratio": 0.71,
     "disclosures": []
    },
    {
@@ -7070,7 +7070,7 @@
     "close": 261.85,
     "change_pct": 3.11,
     "turnover": 464000000.0,
-    "volume": 1771859.0,
+    "volume": 1772200.0,
     "volume_ratio": 0.54,
     "disclosures": []
    },
@@ -7080,8 +7080,8 @@
     "sector": "エネルギー",
     "close": 376.57,
     "change_pct": 3.06,
-    "turnover": 543000000.0,
-    "volume": 1442868.0,
+    "turnover": 544000000.0,
+    "volume": 1443700.0,
     "volume_ratio": 0.52,
     "disclosures": []
    },
@@ -7091,9 +7091,9 @@
     "sector": "情報技術",
     "close": 208.01,
     "change_pct": 2.57,
-    "turnover": 890000000.0,
-    "volume": 4279713.0,
-    "volume_ratio": 0.65,
+    "turnover": 899000000.0,
+    "volume": 4321200.0,
+    "volume_ratio": 0.66,
     "disclosures": []
    },
    {
@@ -7102,8 +7102,8 @@
     "sector": "情報技術",
     "close": 87.39,
     "change_pct": 2.39,
-    "turnover": 494000000.0,
-    "volume": 5654850.0,
+    "turnover": 495000000.0,
+    "volume": 5658700.0,
     "volume_ratio": 1.05,
     "disclosures": [
      {
@@ -7135,7 +7135,7 @@
     "close": 33.33,
     "change_pct": 2.36,
     "turnover": 209000000.0,
-    "volume": 6260350.0,
+    "volume": 6261900.0,
     "volume_ratio": 0.66,
     "disclosures": []
    },
@@ -7145,9 +7145,9 @@
     "sector": "一般消費財",
     "close": 133.83,
     "change_pct": 2.29,
-    "turnover": 477000000.0,
-    "volume": 3566580.0,
-    "volume_ratio": 1.29,
+    "turnover": 483000000.0,
+    "volume": 3606000.0,
+    "volume_ratio": 1.31,
     "disclosures": []
    }
   ],
@@ -7158,8 +7158,8 @@
     "sector": "情報技術",
     "close": 712.35,
     "change_pct": -4.54,
-    "turnover": 20268000000.0,
-    "volume": 28452799.0,
+    "turnover": 20429000000.0,
+    "volume": 28677700.0,
     "volume_ratio": 0.76,
     "disclosures": []
    },
@@ -7169,8 +7169,8 @@
     "sector": "コミュニケーション",
     "close": 107.67,
     "change_pct": -3.93,
-    "turnover": 558000000.0,
-    "volume": 5180228.0,
+    "turnover": 559000000.0,
+    "volume": 5193000.0,
     "volume_ratio": 1.21,
     "disclosures": []
    },
@@ -7180,8 +7180,8 @@
     "sector": "情報技術",
     "close": 220.31,
     "change_pct": -3.4,
-    "turnover": 588000000.0,
-    "volume": 2669332.0,
+    "turnover": 589000000.0,
+    "volume": 2671600.0,
     "volume_ratio": 0.84,
     "disclosures": []
    },
@@ -7192,7 +7192,7 @@
     "close": 58.86,
     "change_pct": -3.29,
     "turnover": 1233000000.0,
-    "volume": 20944218.0,
+    "volume": 20955800.0,
     "volume_ratio": 0.94,
     "disclosures": []
    },
@@ -7203,7 +7203,7 @@
     "close": 139.4,
     "change_pct": -3.1,
     "turnover": 101000000.0,
-    "volume": 723468.0,
+    "volume": 723500.0,
     "volume_ratio": 0.51,
     "disclosures": []
    },
@@ -7213,8 +7213,8 @@
     "sector": "金融",
     "close": 72.64,
     "change_pct": -2.87,
-    "turnover": 259000000.0,
-    "volume": 3566221.0,
+    "turnover": 260000000.0,
+    "volume": 3579900.0,
     "volume_ratio": 0.65,
     "disclosures": [
      {
@@ -7245,7 +7245,7 @@
     "close": 42.67,
     "change_pct": -2.69,
     "turnover": 273000000.0,
-    "volume": 6401982.0,
+    "volume": 6402000.0,
     "volume_ratio": 0.45,
     "disclosures": []
    },
@@ -7256,7 +7256,7 @@
     "close": 8.68,
     "change_pct": -2.69,
     "turnover": 164000000.0,
-    "volume": 18854920.0,
+    "volume": 18861200.0,
     "volume_ratio": 0.82,
     "disclosures": []
    },
@@ -7266,9 +7266,9 @@
     "sector": "資本財",
     "close": 208.51,
     "change_pct": -2.63,
-    "turnover": 1487000000.0,
-    "volume": 7131463.0,
-    "volume_ratio": 0.53,
+    "turnover": 1493000000.0,
+    "volume": 7158600.0,
+    "volume_ratio": 0.54,
     "disclosures": []
    },
    {
@@ -7278,7 +7278,7 @@
     "close": 15.22,
     "change_pct": -2.62,
     "turnover": 316000000.0,
-    "volume": 20737831.0,
+    "volume": 20751600.0,
     "volume_ratio": 0.4,
     "disclosures": []
    }
@@ -7290,8 +7290,8 @@
     "sector": "情報技術",
     "close": 712.35,
     "change_pct": -4.54,
-    "turnover": 20268000000.0,
-    "volume": 28452799.0,
+    "turnover": 20429000000.0,
+    "volume": 28677700.0,
     "volume_ratio": 0.76,
     "disclosures": []
    },
@@ -7301,8 +7301,8 @@
     "sector": "情報技術",
     "close": 140.11,
     "change_pct": -1.23,
-    "turnover": 18904000000.0,
-    "volume": 134924561.0,
+    "turnover": 18974000000.0,
+    "volume": 135419300.0,
     "volume_ratio": 0.52,
     "disclosures": []
    },
@@ -7312,8 +7312,8 @@
     "sector": "情報技術",
     "close": 343.4,
     "change_pct": -0.1,
-    "turnover": 7058000000.0,
-    "volume": 20554218.0,
+    "turnover": 7096000000.0,
+    "volume": 20664300.0,
     "volume_ratio": 0.48,
     "disclosures": []
    },
@@ -7323,8 +7323,8 @@
     "sector": "コミュニケーション",
     "close": 285.55,
     "change_pct": -1.59,
-    "turnover": 6454000000.0,
-    "volume": 22603504.0,
+    "turnover": 6540000000.0,
+    "volume": 22901800.0,
     "volume_ratio": 0.67,
     "disclosures": []
    },
@@ -7334,9 +7334,9 @@
     "sector": "情報技術",
     "close": 86.52,
     "change_pct": -1.35,
-    "turnover": 6003000000.0,
-    "volume": 69382669.0,
-    "volume_ratio": 0.64,
+    "turnover": 6028000000.0,
+    "volume": 69672700.0,
+    "volume_ratio": 0.65,
     "disclosures": []
    },
    {
@@ -7345,9 +7345,9 @@
     "sector": "一般消費財",
     "close": 384.24,
     "change_pct": -0.41,
-    "turnover": 5977000000.0,
-    "volume": 15555832.0,
-    "volume_ratio": 0.46,
+    "turnover": 6009000000.0,
+    "volume": 15639800.0,
+    "volume_ratio": 0.47,
     "disclosures": []
    },
    {
@@ -7356,8 +7356,8 @@
     "sector": "コミュニケーション",
     "close": 722.07,
     "change_pct": -0.97,
-    "turnover": 5546000000.0,
-    "volume": 7680668.0,
+    "turnover": 5561000000.0,
+    "volume": 7700800.0,
     "volume_ratio": 0.55,
     "disclosures": []
    },
@@ -7367,8 +7367,8 @@
     "sector": "情報技術",
     "close": 461.84,
     "change_pct": -0.41,
-    "turnover": 5412000000.0,
-    "volume": 11717714.0,
+    "turnover": 5421000000.0,
+    "volume": 11737300.0,
     "volume_ratio": 0.43,
     "disclosures": []
    },
@@ -7378,8 +7378,8 @@
     "sector": "情報技術",
     "close": 397.98,
     "change_pct": -1.52,
-    "turnover": 5255000000.0,
-    "volume": 13202966.0,
+    "turnover": 5274000000.0,
+    "volume": 13252500.0,
     "volume_ratio": 0.39,
     "disclosures": []
    },
@@ -7389,8 +7389,8 @@
     "sector": "情報技術",
     "close": 476.95,
     "change_pct": -1.48,
-    "turnover": 5171000000.0,
-    "volume": 10841717.0,
+    "turnover": 5191000000.0,
+    "volume": 10882800.0,
     "volume_ratio": 0.44,
     "disclosures": []
    }
@@ -7403,8 +7403,19 @@
     "close": 79.76,
     "change_pct": -0.2,
     "turnover": 814000000.0,
-    "volume": 10199388.0,
+    "volume": 10199700.0,
     "volume_ratio": 1.38,
+    "disclosures": []
+   },
+   {
+    "code": "DOC",
+    "name": "Healthpeak Properties",
+    "sector": "不動産",
+    "close": 20.77,
+    "change_pct": -0.76,
+    "turnover": 183000000.0,
+    "volume": 8828300.0,
+    "volume_ratio": 1.34,
     "disclosures": []
    },
    {
@@ -7413,9 +7424,9 @@
     "sector": "一般消費財",
     "close": 133.83,
     "change_pct": 2.29,
-    "turnover": 477000000.0,
-    "volume": 3566580.0,
-    "volume_ratio": 1.29,
+    "turnover": 483000000.0,
+    "volume": 3606000.0,
+    "volume_ratio": 1.31,
     "disclosures": []
    },
    {
@@ -7424,9 +7435,9 @@
     "sector": "資本財",
     "close": 251.84,
     "change_pct": 0.41,
-    "turnover": 432000000.0,
-    "volume": 1716429.0,
-    "volume_ratio": 1.22,
+    "turnover": 447000000.0,
+    "volume": 1775400.0,
+    "volume_ratio": 1.26,
     "disclosures": []
    },
    {
@@ -7435,8 +7446,8 @@
     "sector": "コミュニケーション",
     "close": 107.67,
     "change_pct": -3.93,
-    "turnover": 558000000.0,
-    "volume": 5180228.0,
+    "turnover": 559000000.0,
+    "volume": 5193000.0,
     "volume_ratio": 1.21,
     "disclosures": []
    },
@@ -7447,8 +7458,19 @@
     "close": 62.71,
     "change_pct": -1.68,
     "turnover": 260000000.0,
-    "volume": 4149620.0,
+    "volume": 4150000.0,
     "volume_ratio": 1.18,
+    "disclosures": []
+   },
+   {
+    "code": "DG",
+    "name": "Dollar General",
+    "sector": "生活必需品",
+    "close": 143.97,
+    "change_pct": -0.31,
+    "turnover": 471000000.0,
+    "volume": 3272800.0,
+    "volume_ratio": 1.12,
     "disclosures": []
    },
    {
@@ -7457,8 +7479,8 @@
     "sector": "情報技術",
     "close": 87.39,
     "change_pct": 2.39,
-    "turnover": 494000000.0,
-    "volume": 5654850.0,
+    "turnover": 495000000.0,
+    "volume": 5658700.0,
     "volume_ratio": 1.05,
     "disclosures": [
      {
@@ -7489,74 +7511,63 @@
     "sector": "一般消費財",
     "close": 17.61,
     "change_pct": -1.62,
-    "turnover": 280000000.0,
-    "volume": 15926300.0,
+    "turnover": 281000000.0,
+    "volume": 15931300.0,
     "volume_ratio": 1.02,
     "disclosures": []
    },
    {
-    "code": "ECHO",
-    "name": "EchoStar",
-    "sector": "コミュニケーション",
-    "close": 101.77,
-    "change_pct": 1.85,
-    "turnover": 342000000.0,
-    "volume": 3364244.0,
-    "volume_ratio": 0.99,
-    "disclosures": []
-   },
-   {
-    "code": "CLX",
-    "name": "Clorox",
-    "sector": "生活必需品",
-    "close": 104.24,
-    "change_pct": 0.35,
-    "turnover": 203000000.0,
-    "volume": 1944678.0,
-    "volume_ratio": 0.98,
-    "disclosures": []
-   },
-   {
-    "code": "UHS",
-    "name": "Universal Health Services",
-    "sector": "ヘルスケア",
-    "close": 198.31,
-    "change_pct": -0.05,
-    "turnover": 142000000.0,
-    "volume": 716506.0,
-    "volume_ratio": 0.98,
+    "code": "IEX",
+    "name": "IDEX",
+    "sector": "資本財",
+    "close": 231.72,
+    "change_pct": 0.32,
+    "turnover": 155000000.0,
+    "volume": 668900.0,
+    "volume_ratio": 1.0,
     "disclosures": []
    }
   ]
  },
  "news": [
   {
-   "title": "マイクロンが７日続落 メモリー半導体のスーパーサイクルのピークアウト警戒＝米国株個別(株探ニュース)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVlZWdENJXzRWc1gtUWgtWFBVR0RNRURKX3lLRzJnNzlkZnZvQTBheU8zRm5HWHFBb2ZJY2xZVEJtV0FTdHdOTFladTVRdFVmbkxhb0FBcndQRnBqLXluTmtKaGdTeERHQVBIbDlWc3pvTGVCV3ZobzdpNmh6VTdYVVlXMXN6QU0?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-29T19:57:45Z",
+   "title": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTW1kZHhoZGVuSzBjN2ZDd2JaMnROX3drek1QQ0JGbEk5cWZ2cVM3STMxVVg2eUVCd0JNaTBlLUprZWVDUkpjZFNjQ1dKX1FCTk92X0JoSFk4TjJDV3drRXh1SnlGbGk5eXFyZkhITkliMXZmT01fUTJLc1ZCRlUtcWhwZFZQSVZ3UnZqWHcwQ092aHczUFRZeC16TzdUbTFhaHc?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-12-30T06:06:00Z",
    "tags": [
     "semiconductor",
+    "megabanks",
+    "retail"
+   ]
+  },
+  {
+   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-30T06:23:11Z",
+   "tags": [
+    "semiconductor",
+    "ai_software"
+   ]
+  },
+  {
+   "title": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-30T03:41:36Z",
+   "tags": [
+    "semiconductor",
+    "china_adr"
+   ]
+  },
+  {
+   "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGlhb2Voc2pOMU1tZ19HSC01ZEtFYU43MzBGNjh0bGl5WC0zZHphOFdDRkZyd1ZQbXUwblk2V3ZOQnphRmlieF9ieEVBNjJqWE53SG1Wa3g3cFdFNG1EWU9lNnBoMDF0VURWTDVxM2N6cEtRb0tEaFRTV1pzckwwOGl2WXFNRTVMQy13S3lHR25Eb1Fk?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-12-29T23:40:08Z",
+   "tags": [
     "memory"
-   ]
-  },
-  {
-   "title": "【米国株動向】エヌビディア［NVDA］でもTSMC［TSM］でもない。AI半導体の製造に不可欠な装置を牛耳るオランダ企業：ASMLホールディング［ASML］",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05eVVxWDVrWHpvUEhib0NkdGxXMVJiQXJfNGU3Yk5xWk5LdGdzZ3FnaG5MLU9lbXF3RXdmZjFsTkJXZ1ZBdEJlRjFwZzA5aEJvamhOZdIBV0FVX3lxTE91NEZUREtGMWhvWHFlU2lNZ1JnUGp6U3pOZUlsbVI2OC01dkhmWjhQTUxKcmR0SmVPWjdkNlpEU0VhcVNzazlIM3dxQ2tmWmd1Y2JDOThNZw?oc=5",
-   "source": "マネクリ",
-   "published_at": "2026-12-29T02:50:00Z",
-   "tags": [
-    "semiconductor",
-    "semi_equipment"
-   ]
-  },
-  {
-   "title": "上場インデックスファンド米国株式(S&P500)【1547】：株価・株式情報（夜間PTS含む）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HekxwX1ctNnY1Wi11ZzBnV3N6UWtGRm41OVkybzBMN3M2bDJhbEJmczFLYmdlVUdtZm4tRmN4Z0VWaEROTXVYWGc1a1JxS1dBdUE?oc=5",
-   "source": "Yahoo! JAPAN",
-   "published_at": "2026-12-29T17:42:50Z",
-   "tags": [
-    "ipo"
    ]
   },
   {
@@ -7570,63 +7581,62 @@
    ]
   },
   {
-   "title": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0gxb1k0QmlfcUYzRWxjblZsYXBKX25iMG9yOXNjTjNjTmwwWTlaNUVqSjNrLUpJeE5MZE1CczJJMmF0aFQ4ay1iVFNxSkx2UUZ1eV9rQ2g3RFNjNnpCdFJWQm56VzR3S2VpeXIyYnJHQnk2ZTg2dC1HbUVmVHpGelFTS0xHVDZhQzBZSHhJcEM?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-29T05:20:00Z",
-   "tags": [
-    "space"
-   ]
-  },
-  {
-   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-   "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
    "source": "CNBC Top News",
-   "published_at": "2026-12-29T04:42:42Z",
+   "published_at": "2026-12-30T07:49:43Z",
+   "tags": []
+  },
+  {
+   "title": "5 AI Infrastructure Stocks With Massive Upside in 2027",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQU40X2lTMzF0bzJZYUdIZXBRd2lQQXJ2dF9vVWoxWWNnSG5aWW94S2ZPRXgxYm1tQjE1SlhzNExiN1pXcklMTUlYaWF0dVVwWi0wbWQyRndvQ1dGWW5MTFROSHhwN1dkSks0bUR3NlFZRTF5Z2pWbkJKUVVUMkdSM2RrX0g?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-30T07:20:00Z",
    "tags": [
-    "semiconductor",
-    "china_adr"
+    "ai_infra"
    ]
   },
   {
-   "title": "【最も動いた米国株ETF】Direxion デイリー 半導体株 ベア 3倍 ETFは5.99%高",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZkd4Uzh2cUJpLVlpX0ZxZjd1cHNCTFMzcXVhLTFHNXlhd2pDaTBRU1pOdXdjRmlpZU53bnRhVG1NSkIzTTRlanhZYU5KeHFqaWlMLUpMeXVKRGprb0lXUGd2VVl1TXJhUHB1UHJoLTlVVUlPNWhDbU1vclIxaXd0bGY4d294bzJfUXJCMW8wYVphNnlVU3dBQjc3TzZzYzFkRFNEN1k2d0NvRU16VUE?oc=5",
-   "source": "Moomoo",
-   "published_at": "2026-12-29T21:33:22Z",
+   "title": "5 Stocks I Like More Than Nvidia for 2027",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSeVdWdjhnVlZtX0hUY2VMRVg0bFVYRElUNFNtZTNaX2NuSmZIV2tpM0JJSHFXSnhTTWFsZTR5aFlEOXdheGV2bE8tOFJpTjlFWXVzRXo0aFdzLUVCNW83czB1ZEFvSEhDZ0lR?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-30T05:20:00Z",
    "tags": [
     "semiconductor"
    ]
   },
   {
-   "title": "ダウ平均は小幅安 ナスダックは下落 キューバ空爆はひとまず消化＝米国株概況",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HSi1RNmxsQ01jSjJPU2x4YXB0Q19ycFRBNUVpMDRjOE1vd0pJRVY0Tk9kNzMyT0RJQkZuUWV6QklnN1NNejRqTzc2Ul9GYmR6Y3c?oc=5",
-   "source": "株探",
-   "published_at": "2026-12-29T21:31:00Z",
-   "tags": []
+   "title": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-30T03:31:19Z",
+   "tags": [
+    "ipo"
+   ]
   },
   {
    "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
    "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
    "source": "MarketWatch",
-   "published_at": "2026-12-29T21:12:00Z",
+   "published_at": "2026-12-30T01:33:00Z",
    "tags": []
   },
   {
-   "title": "スペースＸ、月面通信向けの衛星ネットワーク構築を申請＝米国株個別(株探ニュース)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS0FPVjVpYjZ0akFqTWxYOXYyXzR6ZUlWV0NldjItVE0wejdkT2xvVHRkUUVVVjVtSDFEYTdNZjJvZF9kXzc0eDNhRGhkcnlpejh0TmFnQ24ycGV2WFQxVXZwdm1NdDBCc1lhRFo4U1k3dDdsczU5bWpzNmt4T2h6TFVvX2E2UUE?oc=5",
-   "source": "Yahoo! JAPAN",
-   "published_at": "2026-12-29T18:27:47Z",
+   "title": "Stocks Pressured by Chipmaker Weakness and Rising Bond Yields",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2JqU0g2Nnl4aFlEVjFQUWRSbng1TWROR3dnRDd3NWNVYWJPMVZGbVpBekdNeTNiSVJzNEFjQloybWJ2OTVhc2NlUlV2SFE4UWwwX1BnNGdLVVpxekNoVzJmV3NpUGlZSEM5UmZwQzdBa0JpNEctbWcydW56bUF5YWhlc1pHdlVDZmxZcThnOERhckg0?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-30T00:41:00Z",
    "tags": [
-    "space"
+    "semiconductor"
    ]
   },
   {
-   "title": "Stocks Fall as Chipmakers Slide and Bond Yields Climb",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTGZMN0FpUzNob2FYXzFTYldlNDJqMGRLbnhyUWhDX2R5RW5SQXBIR2VSanJLS0haV3Y3LTllblQ3aUxlMmQ4SXJ3QjJsQkxPVUhDRDFLSTFhWWZCWVFZZld1MEMzSF93SUt3azJCUlRMTHUteGRoSEw4Vmw3cUR2UE1KNE9lOE9XRVE?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-29T18:14:00Z",
+   "title": "Gold Climbs as Dollar Consolidates Ahead of Fed Meeting Minutes",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-29T23:32:32Z",
    "tags": [
-    "semiconductor"
+    "metals_mining"
    ]
   },
   {
@@ -7639,116 +7649,6 @@
    ]
   },
   {
-   "title": "Stocks Pressured by Chipmaker Weakness and Rising Bond Yields",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2JqU0g2Nnl4aFlEVjFQUWRSbng1TWROR3dnRDd3NWNVYWJPMVZGbVpBekdNeTNiSVJzNEFjQloybWJ2OTVhc2NlUlV2SFE4UWwwX1BnNGdLVVpxekNoVzJmV3NpUGlZSEM5UmZwQzdBa0JpNEctbWcydW56bUF5YWhlc1pHdlVDZmxZcThnOERhckg0?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-29T17:02:00Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "Tuesday Sector Leaders: Shipping, Oil & Gas Refining & Marketing Stocks",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZjdaRnVQVktNLUE4QlBsOWlRUE43dlB3VG1HckQ4dnFLV0RqYkRYTUN5WHRpdFd4TlpwUGxGQ0xSZmZLeG5ERS16SzVqNW1JREVsSjJlUnNvaEJLakYzWWRzVzVwMy1ETFUyNUNIU2tjbmxpSW5QeXFZUnZRZ1JwaXRBNFpXbi1xQ2l4ekpueXo5b3JtUmJZYWZuWFNPUQ?oc=5",
-   "source": "Nasdaq",
-   "published_at": "2026-12-29T17:00:00Z",
-   "tags": [
-    "oil_gas"
-   ]
-  },
-  {
-   "title": "ライフゾーン・メタルズが下落 タンザニアのニッケル鉱山権益を売却へ＝米国株個別(株探ニュース)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdGZtdmU0SzA2M3VMLTZRUGxqa3M1cW55OTRNQ2doaE1NVHhCWWNaczRnRE1QazJsaGh1RU1NTmNmbFA1RjNJaTZod1ZFTHBMS3ZjWXRNVVpXVXgzOVk2bEd0MHQ1TkU2bW1nNzg4NXB4ZkNILUtib2Q2UHo0dzEzUGF6Q1pabms?oc=5",
-   "source": "Yahoo! JAPAN",
-   "published_at": "2026-12-29T16:33:32Z",
-   "tags": [
-    "metals_mining"
-   ]
-  },
-  {
-   "title": "ダウ平均、ナスダックとも上値の重い展開 キューバの地政学リスクはひとまず消化＝米国株序盤",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OTGF0c05Jc3dMaDlnS3JzWm1hQll2RlFRdXpiTVhsUHdaNll5UzhRYWUxT0Z6Ui0tQ2tGVTRRZkYyY3dZUGxmeFhadGl4cXg0S2ZRRE9EcVFsbVVoLXdJbg?oc=5",
-   "source": "株探",
-   "published_at": "2026-12-29T15:42:00Z",
-   "tags": []
-  },
-  {
-   "title": "〔米株式〕ダウ、ナスダックとも小動き（29日午前）（時事通信）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDQ3NKVTZEcFZQZ1c1ZWVRdzZyLUgyRGliMXFCbzBLbGNRbUdPbUN1d1BnT3VYZ0ZjMUprcGM0eHdod0NuZWh2Sk5rQ1g3V0RFZUhKbVp3V1p1dFIyZjEzRFQ5WVpqZ3ZEaHhYWlIwcW9XLVpGU1JqNzhYT0xmdEk?oc=5",
-   "source": "Yahoo!ニュース",
-   "published_at": "2026-12-29T15:37:50Z",
-   "tags": []
-  },
-  {
-   "title": "米国株相場、小安い ダウ平均は47ドル安・ナスダックは0.09％安",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaYk8xenBXMlliNE1VRW5RUU43TUZJRld1cWgwM1N1aUMtbUtlcGRMZXh1VmtwU3dVUHRuVjVJajdDUko3QnJ2X1JQUDFkemkxTjFpbE5yckRSSUNqYVMtd0tBTDczWnpUTW12X05Id2M?oc=5",
-   "source": "TradingView",
-   "published_at": "2026-12-29T15:20:34Z",
-   "tags": []
-  },
-  {
-   "title": "◎〔米株式〕ダウ、ナスダックとも小動き（２９日午前）",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjSjl4MFpuRlRIMm81b1FhV3JxNFczenc0S0VNSHpfYTJ6dzBINjVXVDl1THRjR19xRm5vVW9vcXpGNTVyOUU4T010VmxKUERieFlNZg?oc=5",
-   "source": "時事通信ニュース",
-   "published_at": "2026-12-29T15:05:00Z",
-   "tags": []
-  },
-  {
-   "title": "米国株三大指数が小幅安で寄り付き、半導体株が総じて軟調―インテルなど1%超下落",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MSUR4MjJhdzRNdzZwRnA2UDdOeEVTcjZGUEdyWHFkLTU0Q0dDVUhPZWpVM2M5RjBIbXFvVkNxVzd4SGpUeDNSR1MtWl9yYlBFS2JFTjdJWTdmV2dwUFRMUlFhOHpZT1laZWplVU5pTElMVjdW?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-29T14:55:00Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "〔米株式〕ダウ、ナスダックとも小動き（29日朝）(時事通信)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaWFweGNzam9LN2l0MXYxbEFxNkRKbmRDem45M1phc1VHeGk5VkZNamVFb1V4SDNYekI3Mkw5Nnk5b01HWkVhalFnT3hZSC1YSVJiLU12UVBwdHBwbXZHNWxhNER5SVFpcTZfWk0zUi1YU2s5SzhndmpNLXZkYWg3MlpOOUdSSTQ?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-29T14:39:33Z",
-   "tags": []
-  },
-  {
-   "title": "グーグル、ジェミニのクラウド試験環境に不正アクセス＝米国株個別(株探ニュース)",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaUxpN2c4ZGthUWdSd2dVVFZxVTZ6UHFuZVJ0X0NtYjJla0o4cE8tVW1ORzg1X2RIVGM0TzZESjR4Yk9sb3JmMjJIQk83VDVFaTdRZW5UaTBoNDFfZllDcVEzZk00Um8xaE5xVjZTTV96RVpIYUJVWVF0bmY3ZjRmelBVSGI1Zm8?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-29T14:34:32Z",
-   "tags": [
-    "software"
-   ]
-  },
-  {
-   "title": "ダウ、ナスダックとも横ばいで始まる＝米国株オープン",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yZGhSUnIxb2phdVNJNkZhb21ncDluNVV1Y2FiY3B0c3pJZWRvanNSMVd2WUlhSG5UNW5ha2E1ckRDOVItWEE4LWtJYUFMMEdBcUE?oc=5",
-   "source": "株探",
-   "published_at": "2026-12-29T14:32:00Z",
-   "tags": []
-  },
-  {
-   "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-29T13:41:04Z",
-   "tags": []
-  },
-  {
-   "title": "Stock Market Today: Major Index Futures Tick Lower After Losing Ground to Start the Week; Chip Stocks Fall",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWE0wZkgtWk1UcEtSZ1hHNnVfaEo3cHQ0SU96cW1oTnA3NmRHZk9MYi04eXNrQUhLRVFZcGZtSHZsQXRxM1hOcnAzbUxBWklzU25EN1pOQnZnbnhIX0JmMUwxVTdTam16dVR4d0F3Q0VZWkc2clN1MFRXWF9FZi1rZ2hwRkVrTmhCaEp3VVNlcnFRcW90OFN3UThoRQ?oc=5",
-   "source": "Yahoo Finance",
-   "published_at": "2026-12-29T13:38:48Z",
-   "tags": [
-    "semiconductor"
-   ]
-  },
-  {
-   "title": "ダウ先物が軟調 ナスダック１００も小幅安＝米国株",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jVGxxcndob3pYSFFpUXJ4bkZUOWh1bFNXaVhnZ3ltNGtBQXpOdVhKUzV6aUxueUVGZldJQXpPNk5wdzk3RW0wcXZ0dEt0VXV5OVVtQjV2QUgtN0ktTWJyVldB?oc=5",
-   "source": "株探",
-   "published_at": "2026-12-29T13:17:00Z",
-   "tags": []
-  },
-  {
    "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
    "url": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
    "source": "Bloomberg Markets",
@@ -7758,56 +7658,137 @@
    ]
   },
   {
-   "title": "米国株の時間外取引で大手テック株の動きが分かれる、AI・暗号資産関連株は概ね上昇",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxbnp1WExhYmZpTkY0OTI0WWxXdXhJR05Pd0JtYnhPaGZ4c1UtMUF2bmtLMkwtUnBPQmphZkpJUTg0ZXRUZmhMYVVKcUYzY2N1MEZudDFRZFZ6VnlsYnB3X0VaYTBRQWhPeEdib3RvemlFci01?oc=5",
-   "source": "BigGo ファイナンス",
-   "published_at": "2026-12-29T10:25:00Z",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "title": "ゆうちょ銀行・郵便局では「S&P500」が再び人気に？ 下落に強さを見せたバランス型も健闘（Finasee）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44UGhFVUtLV2oxaWpWZkUwc0FVVlpJdkYxaFMzVkdmTHN2clFCUndZZTNQNEdqUUE1VzN4Q2tGcGthXy10b1ZLbjd0Q0dHSUJvMDU1Zlgzd3YzZS1YMF96U0g5WTZqaldfM3B1ZzZ2WkZESkZ6NFk5VjNjaXZZcEU?oc=5",
-   "source": "Yahoo!ニュース",
-   "published_at": "2026-12-29T02:50:40Z",
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-30T07:50:23Z",
    "tags": [
     "megabanks"
    ]
   },
   {
-   "title": "S&P500・オルカン 最新情報。29日は小幅安、米国のキューバ攻撃や対中半導体規制によって",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nbmpoNW9UQW1jb2VwcGdTenNfRzdsTFpFR0txd3E4R2hnZi1CeWVFU0J1WE51aWRVYWI2VkUzSHItMl9lc3pTa0xfeTJwcGVlaVF6cWIyRHBMQXh6QnB3UnctbURiUkJUM0NQX3VFNGJDREVNMVlXa3dYc0dMZWs?oc=5",
-   "source": "Business Insider Japan",
-   "published_at": "2026-12-29T01:50:00Z",
+   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-30T06:44:35Z",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV24xakN4TmJKNXplVnpOSW80TTJudTJZc2ZLX0ZqdDR3c1pKTHFUZDZLYXFXU2FJdUxoa0hOeGJLRGRhQnJxa3lnS3Q5UzhqbnlCck9SZjVLcU14ajNGazBZMldheEFzUnJ1bXB5OEx3ampodVhBTEpRUURKeC1pX3NLREFFc3VLTEl0dUpTNXYwQkt3SXNlYTRrMmlBNnc?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-30T06:20:00Z",
    "tags": [
     "semiconductor"
    ]
   },
   {
-   "title": "Gold Declines as Treasury Yields Climb Over Cuba Attack",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
-   "source": "Bloomberg Markets",
-   "published_at": "2026-12-29T00:07:45Z",
+   "title": "IBM To Collaborate With California To Advance Quantum Computing Development",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVDZoc0NfMnFMX2VtaDE1aTEzRUhWY1NvUlFoX2ExMjZkMHlQY0ZNeFRDcTM1eDh2SC1qLU1FTjA5ZlJpZXpteTBiZF8wTUpLZDQycUpuZk5OQWZOb1I0NjlRZ2VZZE52bXo4SlN1ZmZYRHp2V1NibmJDWU1semIxVHl2ckdMQnBoMEJIQkx1dnBFaUFTdWFkV1I2UkQ?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-30T05:41:00Z",
    "tags": [
-    "metals_mining"
+    "quantum"
    ]
   },
   {
-   "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-   "source": "CNBC Top News",
-   "published_at": "2026-12-29T21:31:47Z",
+   "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-30T05:12:39Z",
    "tags": [
     "china_adr"
    ]
   },
   {
-   "title": "NYダウ、続落し25ドル安 金利上昇を嫌気しハイテク株に売り",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03UENxX3lUSVN1TkVCaDB3dE5RazA4bmMtRTdLbHZzd2hPSmhQYU1ka2NETk9ZRWtPS1JEVW5hU1lTZzUyNzhHWDZYOXRReVF4SlRGSjdZQzQ1aXItcTR0X2l4OVMxS2lrZ1NGcg?oc=5",
-   "source": "日本経済新聞",
-   "published_at": "2026-12-29T21:16:19Z",
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-30T04:51:27Z",
+   "tags": [
+    "china_adr"
+   ]
+  },
+  {
+   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-30T04:37:33Z",
+   "tags": [
+    "ai_software"
+   ]
+  },
+  {
+   "title": "商品11時30分 原油が下げ幅拡大、NY相場下落で ゴムは2011年2月以来の高値",
+   "url": "https://www.nikkei.com/article/DGXZQOFL3007M0Q6A231C2000000/",
+   "source": "日経速報",
+   "published_at": "2026-12-30T02:51:14Z",
+   "tags": [
+    "oil_gas"
+   ]
+  },
+  {
+   "title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-30T02:30:58Z",
+   "tags": [
+    "big_pharma"
+   ]
+  },
+  {
+   "title": "Prediction: A $10,000 Investment in Nvidia Right Now Could Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYm8wd2pyVUlncGVPMThMdElPd1Z3dlVwOVB0bDYxTmJ4ZGwzVXlPakdERDhTSHBtTDJ5cmFxM0k1c0dSSWtmR0N0SXRocnJZem44NUVRYVhHTEc1Sk4tQXZqU0FUdGp4ZGZfTHk5bk1BMDJRNUdWNXFXLVBEZmtyQ0tnRWdmXzZ2TEZ3SXhGUEhQNkM2eHNtR1hiOXpmRFlVUnZ6NFljMnBpZEpoU1N2N3VZN1V2dw?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-30T01:32:00Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History.",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVW5LdFVqSGNpTjR3LXRWU2lJVWJtNkF2ZFdxT2ZIaHBlc1JVMDF5WGVjOUpJMUxzNnAwcThIeGQwMTdvMFY1YmZyY0xudlhkRGFLQy1tQUZfNmRhNU9ORkR0dWh1dDVRbF9FSjdGak1rRWJoTUkyZWNHQU1hNWVQYXNqaF94M2xtaXB3SlpvcUZqcXFzSUxWdmZ6RUZ5U2c?oc=5",
+   "source": "Yahoo Finance",
+   "published_at": "2026-12-30T00:20:00Z",
    "tags": []
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Dec. 30",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+   "source": "Bloomberg Markets",
+   "published_at": "2026-12-29T23:13:09Z",
+   "tags": [
+    "oil_gas"
+   ]
+  },
+  {
+   "title": "Stock Market Today, Dec. 29: Rigetti Rises on Deployment of India's Largest Working Quantum System",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWEVaMnhic18wWHRaN3EyVEh5U2RxMTgxRXk1ZDVlb1FsZEpuT1FnWXp1YkZwMHlMd0RlLUo1a3BOWnh5Yk1WVU52Mm80WlNoajFnaXNIbHFNYnVMV3ZHQWg3dG5MbGMyX1JnOGFJcVljLXNXb0ZXeUliVzk2dTlqcVpYcnNvOS1lcFRTd3JyR25UcGJWc1JzMmpDMTU2UUQzUnNoOGdaUUs5SGpTZVhNMzZELU5ENVpkZ2R5dy1HNUtLMzk5QlpJOEFwbF9RVktTWXZsMUxfWW5CdDZicDBib3hYM1N4eW5sa0FnRw?oc=5",
+   "source": "The Motley Fool",
+   "published_at": "2026-12-29T22:18:59Z",
+   "tags": [
+    "quantum"
+   ]
+  },
+  {
+   "title": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
+   "source": "The Independent",
+   "published_at": "2026-12-29T22:16:00Z",
+   "tags": [
+    "defense"
+   ]
+  },
+  {
+   "title": "Why HudBay Minerals (HBM) Dipped More Than Broader Market Today",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeXpKMFh0UDduQVU3X2Z0cDY3UXdpOC1XTVhBaVZXVlV4eG1JLXR1T1R3SXZkZnZxN3RhMVF1QjdNOFdNeFNNX3VIeU81RmJTamxkaVhsdVEyWV95Rl9ScThBUFNqM3NOQ0w4STI1bnk4VlBSSXlLMXlyTjNBN2kwYWVma2tRUE1sMDFHdDNUQk5wOUpp?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-29T22:15:00Z",
+   "tags": [
+    "memory"
+   ]
   },
   {
    "title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
@@ -7835,38 +7816,74 @@
    ]
   },
   {
-   "title": "米半導体株、24年ぶりの乱高下 AI投資に揺れぬアナログ半導体に脚光",
-   "url": "https://www.nikkei.com/article/DGXZQOGN290S10Z21C26A2000000/",
-   "source": "日経速報",
-   "published_at": "2026-12-29T20:47:37Z",
+   "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnc3NFpOZVp2ZTQtTnFiZU94Zk91NlBYZV9BanMzRERGVE4zZF9RZlBJeUlQYTdVQjlSeW1PQTRmZFU1LTVmbl9SLU5SdGgzYVpRY0I1dUw0STdYTlB6VEhKTkhKNFE5OTZXa2NSTVVXUXd2bDBSX1NKdnN3Q050ZGdpc2p6QTdRRmo0LXZmQUItZm1iRy1F?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-29T20:36:00Z",
    "tags": [
     "semiconductor"
    ]
   },
   {
-   "title": "NY商品、原油続落 需給緩和の思惑根強く 金は続落",
-   "url": "https://www.nikkei.com/article/DGXZQOFL293M60Z21C26A2000000/",
-   "source": "日経速報",
-   "published_at": "2026-12-29T20:33:10Z",
-   "tags": [
-    "oil_gas"
-   ]
-  },
-  {
-   "title": "ソーファイ・テクノロジーズ【SOFI】：株価・株式情報",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CN3M2My1udE1kY1l2NDZRdVJaTUU1ekRIcVJ5UEpFelgzZExGaWxwR0dYR3JFQXo1dnVpcmZJcVBIQmdVeHpNYWRIbzl1WFk?oc=5",
-   "source": "Yahoo!ファイナンス",
-   "published_at": "2026-12-29T20:29:14Z",
-   "tags": [
-    "fintech"
-   ]
-  },
-  {
    "title": "3 Reasons Why You Should Not Buy the S&P 500 in 2027",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRlJmSmFYVEhuZU9ISU1ZN3l2S1ZDdEtsVjNfS3NMX042YjR3TGEySXhaYlo3Ri0yakhXVmVENlB5cGZ3NFpDcndQX0NPTi1DTFg1SzBRRVB2T1V1N0E2SGl0QTl0VnNTcFBUN1RHUmczcHZ1T0piQ3k1dkV0WmF2U20xNktvNVNnblVCTWZiNA?oc=5",
-   "source": "Yahoo Finance",
-   "published_at": "2026-12-29T20:20:02Z",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRDBLQ3RCTk4tX2FNOEtSekVhRzJ3UUF4YU9CV1ZuZGNvb3RFTnlnaXhaYm14c2xpQUQ2V3otMUlEOWYxVmJGaVZWM0h0Wnk0cmJjdDR0c2ZTUzIycE1nblN5MUMya3BoZXp1RXpGQTRwMXJuaHFVR2djY0w4RUwwTHl3?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-29T20:20:00Z",
    "tags": []
+  },
+  {
+   "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-29T19:27:36Z",
+   "tags": [
+    "memory"
+   ]
+  },
+  {
+   "title": "Micron vs. SanDisk: One AI Stock Could Soar Higher in 2027",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHc2ampGZ3pLbm5TaFhicGV6R1l5Z0VPWFdGR095WGkzX2dnU3o3T0N0YW1rRUh0NjVQR3VITVl2Zk92VzVOTk9mWnc1TXhuN1UwMVJpMzV5eS1aVzZzRFAwdjBObnBoWlI5Rl95aThWbDdKZ05wQm12TnFmbmJQTllQNngtbDAzdlVZUktn?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-29T19:00:00Z",
+   "tags": [
+    "memory"
+   ]
+  },
+  {
+   "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+   "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-29T17:56:37Z",
+   "tags": [
+    "ai_infra"
+   ]
+  },
+  {
+   "title": "Prediction: Sandisk Stock Will Be Worth This Much by Year-end 2027.",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQWRRN1VRSTlOUHIwck56TWlvUU9ESnk1T1dLSGhrTDJmMXA4RUlpSjYtUEdISkxUWEZSRHh1dDdsNzk5R1ZJYmk2U1R5X2JLWkRLVmx3dk5kYjRBbXB0U28xbWRQRl9GaHdMRkVTMXFwT3BIMkdjam5WNkhNZ09nQktGaXlrY3A2WFk5Wk1nX2xTSk0?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-29T16:50:00Z",
+   "tags": [
+    "memory"
+   ]
+  },
+  {
+   "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14?",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdTZaeVhTYTM5X3BCbG1YVGNMamtlZXpJbWtSLVVoLUlGbDcwTXk4M3hScjZ1S2lHaDhIcjcyT29xOUJBeXc5NTdTUGdXbXhFZmVIeER2bHUwZXh6QXM1aFh3aHBZZHZqMVhXbjlvNVJTaUdjQ0xYUzJzOFJPVHJwRmkxN2dlRnc?oc=5",
+   "source": "Nasdaq",
+   "published_at": "2026-12-29T16:35:00Z",
+   "tags": [
+    "semiconductor"
+   ]
+  },
+  {
+   "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "source": "CNBC Top News",
+   "published_at": "2026-12-29T11:19:30Z",
+   "tags": [
+    "travel"
+   ]
   }
  ],
  "disclosures_session": [
@@ -7959,7 +7976,7 @@
     "その他の重要事項"
    ],
    "tone": "neutral",
-   "move_pct": -0.81,
+   "move_pct": -0.79,
    "move_basis": "day",
    "ah_price": null,
    "ah_time": null
@@ -8004,7 +8021,7 @@
    "move_pct": -0.0,
    "move_basis": "ah",
    "ah_price": 429.63,
-   "ah_time": "2026-12-29T16:25:00-05:00"
+   "ah_time": "2026-12-29T17:25:00-05:00"
   },
   {
    "code": "GL",
@@ -8022,7 +8039,7 @@
    "move_pct": -0.0,
    "move_basis": "ah",
    "ah_price": 142.97,
-   "ah_time": "2026-12-29T16:40:00-05:00"
+   "ah_time": "2026-12-29T17:10:00-05:00"
   },
   {
    "code": "PODD",
@@ -8056,10 +8073,10 @@
     "役員の異動"
    ],
    "tone": "neutral",
-   "move_pct": -0.18,
+   "move_pct": 0.0,
    "move_basis": "ah",
-   "ah_price": 3.52,
-   "ah_time": "2026-12-29T16:25:00-05:00"
+   "ah_price": 3.53,
+   "ah_time": "2026-12-29T19:55:00-05:00"
   },
   {
    "code": "SYM",
@@ -8076,10 +8093,10 @@
     "その他の重要事項"
    ],
    "tone": "neutral",
-   "move_pct": 0.12,
+   "move_pct": 0.09,
    "move_basis": "ah",
-   "ah_price": 32.75,
-   "ah_time": "2026-12-29T17:00:01-05:00"
+   "ah_price": 32.74,
+   "ah_time": "2026-12-29T19:55:00-05:00"
   },
   {
    "code": "SIND",
